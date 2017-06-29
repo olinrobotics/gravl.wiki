@@ -1,5 +1,7 @@
+## Overview
 The tractor is currently being outfitted with a FLIR thermal camera. Since this camera only has an analog output, we need to use a Diamond VC500 video capture card which seems to play nicely with linux and ROS.
 
+## FAQ
 **_Q: Why is the output a green block with some static?_**
 
 _A: You probably need to change the udev rules. Try the following:_
