@@ -1,0 +1,3 @@
+- Research c class inheritance; can E-stop and switch be related?
+- Hang fixed wings
+- Clean old build plates
