@@ -29,12 +29,12 @@ Goal: Set up Roboclaw Motor Controller to drive a linear actuator and a DC motor
 10. Ran motor speed test using PWM settings screen to determine QPPS value and set in Velocity settings screen
   - Velocity actuator: max 160 in + dir, neg. dir behaved funky
   - Steering actuator: TODO
+11. Auto-calibrated Velocity
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
 2. Install BMSerial library from Github; Move BMSerial folder to Arduino libraries folder ([link](https://github.com/KurtE/Orion/tree/master/Libraries/BMSerial))
 3. Wire Arduino Rx, Tx, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
 4. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
-5. Download code on Roboclaw user manual page 67-68 to Arduino Uno
-6. 
+5. Start running code from Arduino Examples
 
-* Connor Novak last edited on 17/07/21* <br/>
+*Connor Novak last edited on 17/07/21* <br/>
