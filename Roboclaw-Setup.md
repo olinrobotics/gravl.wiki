@@ -36,3 +36,5 @@ Goal: Set up Roboclaw Motor Controller to drive a linear actuator and a DC motor
 4. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
 5. Download code on Roboclaw user manual page 67-68 to Arduino Uno
 6. 
+
+* Connor Novak last edited on 17/07/21* <br/>
