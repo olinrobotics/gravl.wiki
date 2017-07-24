@@ -30,6 +30,8 @@ Goal: Set up Roboclaw Motor Controller to drive a linear actuator and a DC motor
   - Velocity actuator: max 160 in + dir, neg. dir behaved funky
   - Steering actuator: TODO
 11. Auto-calibrated Velocity
+12. Set P,W,&M values from velocity to 0; left new QPPS & 10 (set by software)
+13. Followed instructions on p. 83 of RoboClaw User Manual
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
 2. Install BMSerial library from Github; Move BMSerial folder to Arduino libraries folder ([link](https://github.com/KurtE/Orion/tree/master/Libraries/BMSerial))
