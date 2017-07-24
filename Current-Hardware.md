@@ -8,7 +8,7 @@ Hardware documentation for the tractor as of 17/07/20.
 - [Hemisphere Vector V103 GPS](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)
 - [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
 ### Actuation
-- [Sabertooth 2x25](https://www.dimensionengineering.com/products/sabertooth2x25) powering:
+  - Roboclaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html))
   - [Steering actuator](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/)
   - Bourns Precision Steering Potentiometer ([reference](http://www.mouser.com/ProductDetail/Bourns/3590S-2-502L/?qs=JZ1tlzCDhS47cLqw8eUQ3w%3D%3D))
   - [Linear actuator](https://www.servocity.com/hda4-2)
@@ -19,6 +19,8 @@ Hardware documentation for the tractor as of 17/07/20.
   - [FLIR VUE 436-0012-00](http://www.flir.com/suas/vue/)
   - [Diamond VC500](http://www.diamondmm.com/diamond-vc500-one-touch-video-capture-edit-stream.html)
 - [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
+### Deprecated
+  - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
 
 *Carl Moser last edited on 17/06/28* <br/>
 *Connor Novak last edited on 17/07/20* <br/>
