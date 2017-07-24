@@ -23,4 +23,4 @@ Hardware documentation for the tractor as of 17/07/20.
   - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
 
 *Carl Moser last edited on 17/06/28* <br/>
-*Connor Novak last edited on 17/07/20* <br/>
+*Connor Novak last edited on 17/07/24* <br/>
