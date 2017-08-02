@@ -39,5 +39,6 @@ Goal: Set up Roboclaw Motor Controller to drive a linear actuator and a DC motor
 3. Wire Arduino Rx, Tx, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
 4. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
 5. Start running code from Arduino Examples
+6. Useful link: https://www.pjrc.com/teensy/td_uart.html
 
-*Connor Novak last edited on 17/07/21* <br/>
+*Connor Novak last edited on 17/08/02* <br/>
