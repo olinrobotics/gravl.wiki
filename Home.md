@@ -1,3 +1,5 @@
+![Stuff. Things. Yep.](https://github.com/olinrobotics/Tractor/blob/master/images/170607_RhinoAndTrailer.JPG)
+
 # **GRAVL**: Ground Robotic Autonomous Vehicle Lab
 
 ## Overview
