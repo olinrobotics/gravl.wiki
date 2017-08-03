@@ -1,5 +1,7 @@
 ## Overview
-Kubo drives via Ackermann Steering, controlled via a linear actuator on the velocity pedal and a rotational actuator on the steering wheel.
+&nbsp;&nbsp;&nbsp;&nbsp;Kubo drives via Ackermann Steering, controlled via a linear actuator on the velocity pedal and a rotational actuator on the steering wheel. The basic concept behind Ackermann steering is that the inner wheel in a turn turns a greater angle than the outer wheel to prevent excess wear and increase steering effectiveness. For more on Ackermann steering, read the following RcTek article ([link](http://www.rctek.com/technical/handling/ackerman_steering_principle.html)).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ackermann steered vehicles function differently from differential-driver vehicles in that they cannot instantly reach a given heading, and must instead approach a heading by turning the wheels, driving forward for a certain period of time, then straightening the wheels. The OAK ([documentation](https://github.com/olinrobotics/oak/wiki)) hind-brain deals with Ackermann steering by taking in a ROS Ackermann steering message ([reference](http://docs.ros.org/api/ackermann_msgs/html/msg/AckermannDrive.html))
 
 ## Setup for Ackermann Steering Class
 
@@ -10,5 +12,4 @@ Kubo drives via Ackermann Steering, controlled via a linear actuator on the velo
 - Update the line to look like this:<img src="https://github.com/olinrobotics/Tractor/blob/master/images/170721_RosSerialSetupPic2.png" width="1150">
 
 
-### 
-*Connor Novak last edited this page 17/07/21* <br/>
+*Connor Novak last edited this page 17/08/02* <br/>
