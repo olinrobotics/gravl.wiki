@@ -9,7 +9,7 @@ If you want to see the statuses of the platforms, visit the Ground Vehicles tab 
 1. **General**
 - **Documenting**: A page detailing documentation structure and providing useful information on Markdown. ([documentation](https://github.com/olinrobotics/orcas/wiki/Documentation-Instructions))
 2. **Platforms**
-- **Kubo**: Robotic Kubota tractor with powered steering and a hydraulic drive system. Used both as an autonomous research platform and an operator-controlled transport vehicle. ([reference]())([documentation]())
+- **Kubo**: Robotic Kubota tractor with powered steering and a hydraulic drive system. Used both as an autonomous research platform and an operator-controlled transport vehicle. ([reference](http://www.tractordata.com/farm-tractors/001/8/6/1860-kubota-b7510.html))([documentation]())
 3. **Software**
 - **Ackermann Steering**: Explanation of Ackermann Steering and an install process for ROS AckermannSteering messages. ([documentation]())
 4. **Electronics**
