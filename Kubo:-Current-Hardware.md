@@ -1,5 +1,5 @@
 ## Overview
-Hardware documentation for the tractor as of 17/07/20.
+Documentation of autonomous hardware mounted on the tractor as of 17/08/08.
 
 ## Parts:
 - [Intel NUC 5i7RYH](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
@@ -9,9 +9,9 @@ Hardware documentation for the tractor as of 17/07/20.
 - [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
 ### Actuation
   - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
-  - [Steering actuator](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/)
-  - Bourns Precision Steering Potentiometer ([reference](http://www.mouser.com/ProductDetail/Bourns/3590S-2-502L/?qs=JZ1tlzCDhS47cLqw8eUQ3w%3D%3D))
-  - [Linear actuator](https://www.servocity.com/hda4-2)
+  - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
+  - Vishay Spectrol Precision Potentiometer 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
+  - 4" Stroke 25 lb Thrust Linear actuator ([reference](https://www.servocity.com/hda4-2))
 ### Camera
   - [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
   - [Fujifilm DF6HA-1B](http://www.fujifilmusa.com/products/optical_devices/machine-vision/1-2-15/df6ha-1b/)
@@ -22,6 +22,8 @@ Hardware documentation for the tractor as of 17/07/20.
 ### Deprecated
   - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
   - Roboclaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html))
+  - Bourns Precision Steering Potentiometer ([reference](http://www.mouser.com/ProductDetail/Bourns/3590S-2-502L/?qs=JZ1tlzCDhS47cLqw8eUQ3w%3D%3D))
+  - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
 *Connor Novak last edited on 17/08/08* <br/>
