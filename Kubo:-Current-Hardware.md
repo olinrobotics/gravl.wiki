@@ -10,7 +10,7 @@ Documentation of autonomous hardware mounted on the tractor as of 17/08/08.
 ### Actuation
   - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
   - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
-  - Vishay Spectrol Precision Potentiometer 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
+  - Vishay Spectrol Precision Potentiometer 1K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
   - 4" Stroke 25 lb Thrust Linear actuator ([reference](https://www.servocity.com/hda4-2))
 ### Camera
   - [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
