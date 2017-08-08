@@ -2,7 +2,7 @@
 Goal: Set up Roboclaw Motor Controller to drive a linear actuator and a DC motor. The linear actuator controls the velocity pedal of the tractor, while the dc motor controls the steering wheel. The Roboclaw will in turn be sent position commands by the Arduino Teensie.
 
 ## Parts
-- RoboClaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html)) ([documentation](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf))
+- RoboClaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
 - Servocity Linear Actuator ([reference](https://www.servocity.com/hda4-2))
 - Vishay Spectrol Precision Potentiometer 1K ([reference](https://www.digikey.com/product-detail/en/vishay-spectrol/533B1102JC/533B1102JC-ND/1287402))
 
