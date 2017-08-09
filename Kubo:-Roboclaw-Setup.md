@@ -1,5 +1,5 @@
 ## Overview
-Goal: Set up Roboclaw Motor Controller on Kubo to drive a linear actuator and a DC motor. The linear actuator (M1) controls the velocity pedal of the tractor, while the dc motor (M2) controls the steering wheel. The Roboclaw will in turn be sent position commands for M1 and M2by the Arduino Teensie.
+Goal: Set up Roboclaw Motor Controller on Kubo to drive a linear actuator and a DC motor. The linear actuator (M1) controls the velocity pedal of the tractor, while the dc motor (M2) controls the steering wheel. The Roboclaw will in turn be sent position commands for M1 and M2 by the Arduino Teensie.
 
 ## Parts
 *For specific information on these parts, please see the Kubo hardware documentation.* ([documentation](https://github.com/olinrobotics/Tractor/wiki/Kubo:-Current-Hardware))
@@ -27,7 +27,7 @@ Goal: Set up Roboclaw Motor Controller on Kubo to drive a linear actuator and a 
 ### Setup and Tuning of Potentiometers
 1. Choose resistors for potentiometers in actuators (see p. 81 of RoboClaw User Manual) ([link](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf))
   - **10K Velocity Potentiometer**: In-line resistor value 15K
-  - **1K Steering Potentiometer**: In-line resistor value 1.5K
+  - **10K Steering Potentiometer**: In-line resistor value 15K
 
 2. Solder resistors in-line with 5VDC POT line (see next step for identification tables)
 3. Plug encoders and motors into RoboClaw as shown on p. 81 of RoboClaw User Manual
