@@ -74,7 +74,7 @@ If the encoders are switched, check the box in the "General Settings" window lab
 5. Run motor speed test using PWM settings screen to determine QPPS value and set in Velocity settings screen
   - **WARNING: DON'T DRIVE THE STEERING MOTOR TO THE STOPS, IT CAN BREAK MANY THINGS**
   - **Velocity actuator**: max 160 in + dir, neg. dir behaved funky
-  - **Steering actuator**: max 350 when turning left to right
+  - **Steering actuator**: max 490 when turning left to right
 
 6. PID-Tune each motor velocity (instructions on p. 83 of RoboClaw User Manual) 
   - **Velocity actuator**:
@@ -100,7 +100,7 @@ If the encoders are switched, check the box in the "General Settings" window lab
 
 | P       | I       | D       | Min Pos | Max Pos |
 |---------|---------|---------|---------|---------|
-| _ | _ | _ | _ | _ |
+| 500.000 | 1.00000 | 20.0000 | 660     | 1300    |
 
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
