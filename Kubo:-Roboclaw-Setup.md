@@ -56,10 +56,9 @@ Goal: Set up Roboclaw Motor Controller on Kubo to drive a linear actuator and a 
 | Purpose | SIG | 5VDC | GND |
 
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_RoboClawDocs_1.jpeg" height="250">
-<img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_VelocityPotDocs_1.jpeg" height="250">
+<img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_VelocityPotDocs_1%20(1).jpeg" height="250">
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_SteeringPotDocs_1.jpeg" height="250">
 
-3. Plug encoders into RoboClaw as shown on p. 81 of RoboClaw User Manual (insert picture here)
 3. On General Settings page in Ion Studio, change Encoder Mode 1 & 2 to Absolute, save settings, and power cycle the RoboClaw (insert picture here)
 
 4. Ensure motor spins-actuates in correct direction corresponding to increasing encoder values (switch motor wires on RoboClaw ports if necessary)
