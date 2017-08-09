@@ -76,18 +76,31 @@ If the encoders are switched, check the box in the "General Settings" window lab
   - **Velocity actuator**: max 160 in + dir, neg. dir behaved funky
   - **Steering actuator**: max 350 when turning left to right
 
-6. PID-Tune each motor (instructions on p. 83 of RoboClaw User Manual) 
+6. PID-Tune each motor velocity (instructions on p. 83 of RoboClaw User Manual) 
   - **Velocity actuator**:
 
 | P       | I       | D       |
 |---------|---------|---------|
-| _._____ | _._____ | _._____ |
+| 0.95000 | 0.30000 | 0.00000 |
 
 - **Steering actuator**:
 
 | P       | I       | D       |
 |---------|---------|---------|
 | 0.95000 | 0.30000 | 0.00000 |
+
+7. PID-Tune each motor position (instructions on p. 83 of RoboClaw User Manual) 
+  - **Velocity actuator**:
+
+| P       | I       | D       | Min Pos | Max Pos |
+|---------|---------|---------|---------|---------|
+| 1000.00 | 40.0000 | 0.00000 | 190     | 2048    |
+
+- **Steering actuator**:
+
+| P       | I       | D       | Min Pos | Max Pos |
+|---------|---------|---------|---------|---------|
+| _ | _ | _ | _ | _ |
 
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
