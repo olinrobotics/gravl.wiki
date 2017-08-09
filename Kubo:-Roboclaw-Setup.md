@@ -113,5 +113,4 @@ If the encoders are switched, check the box in the "General Settings" window lab
 
 5. Useful link: https://www.pjrc.com/teensy/td_uart.html
 
-*This Github Wiki Page Under Construction* <br/>
 *Connor Novak last edited on 17/08/09* <br/>
