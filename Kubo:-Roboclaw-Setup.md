@@ -100,7 +100,7 @@ If the encoders are switched, check the box in the "General Settings" window lab
 
 | P       | I       | D       | Min Pos | Max Pos |
 |---------|---------|---------|---------|---------|
-| 500.000 | 1.00000 | 20.0000 | 660     | 1300    |
+| 500.000 | 1.00000 | 20.0000 | 600     | 1200    |
 
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
