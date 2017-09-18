@@ -4,7 +4,7 @@ The electronics box of the tractor contains an Intel NUC, a small form factor co
 1. To connect to the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC
 2. Then open a terminal and type `ssh -XY kubo@192.168.1.2`
 3. Enter the same password as earlier
-4. You are connected!
+4. Congrats! You are connected!
 5. Type `xterm` to get a terminal that is more useful
 
 ## Setting up an SSH key
