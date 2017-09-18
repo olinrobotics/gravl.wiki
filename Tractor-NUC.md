@@ -1,0 +1,40 @@
+The electronics box of the tractor contains an Intel NUC, a small form factor computer that is able to run ROS.
+
+## Connecting to the NUC
+1. To connect to the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC
+2. Then open a terminal and type `ssh -XY kubo@192.168.1.2`
+3. Enter the same password as earlier
+4. You are connected!
+5. Type `xterm` to get a terminal that is more useful
+
+## Setting up an SSH key
+This eliminates the need to put in a password when connecting to the NUC
+1. Try _cd_ing into the .ssh folder in home ```cd .ssh```
+2. If you are able to skip to step 4, otherwise continue
+3. Run `ssh-keygen -t rsa`
+```
+$ ssh-keygen -t rsa
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/demo/.ssh/id_rsa): 
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/demo/.ssh/id_rsa.
+Your public key has been saved in /home/demo/.ssh/id_rsa.pub.
+The key fingerprint is:
+4a:dd:0a:c6:35:4e:3f:ed:27:38:8c:74:44:4d:93:67 demo@a
+The key's randomart image is:
++--[ RSA 2048]----+
+|          .oo.   |
+|         .  o.E  |
+|        + .  o   |
+|     . = = .     |
+|      = S = .    |
+|     o + = +     |
+|      . o + o .  |
+|           . o   |
+|                 |
++-----------------+
+```
+4. Run `ssh-copy-id kubo@192.168.1.2`
+5. Input the password on the NUC
+6. Congrats! You have set up ssh keys on the NUC
