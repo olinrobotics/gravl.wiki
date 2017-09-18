@@ -7,7 +7,7 @@ The electronics box of the tractor contains an Intel NUC, a small form factor co
 4. Congrats! You are connected!
 5. Type `xterm` to get a terminal that is more useful
 
-## Setting up an SSH key
+## Setting up SSH Keys
 This eliminates the need to put in a password when connecting to the NUC
 1. Try _cd_ing into the .ssh folder in home ```cd .ssh```
 2. If you are able to skip to step 4, otherwise continue
