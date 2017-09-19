@@ -13,8 +13,8 @@ If you want to see the statuses of the platforms, visit the Ground Vehicles tab 
 2. **Platforms**
 - **Kubo**: Robotic Kubota tractor with powered steering and a hydraulic drive system. Used both as an autonomous research platform and an operator-controlled transport vehicle. ([reference](http://www.tractordata.com/farm-tractors/001/8/6/1860-kubota-b7510.html))([documentation]())
 3. **Software**
-- **Ackermann Steering**: Explanation of Ackermann Steering and an install process for ROS AckermannSteering messages. ([documentation]())
+- **Ackermann Steering**: Explanation of Ackermann Steering and an install process for ROS AckermannSteering messages. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
 4. **Electronics**
-- **RoboClaw Motor Controller**: Documentation of Roboclaw controller, setup, modes, and code usage. ([reference]())([documentation]())
+- **RoboClaw Motor Controller**: Documentation of Roboclaw controller, setup, modes, and code usage. ([reference]())([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Roboclaw-Setup))
 
 *Connor Novak last edited on 08/02/17.*
