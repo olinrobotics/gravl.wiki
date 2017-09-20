@@ -1,0 +1,56 @@
+## Setting up Arduino IDE
+1. Download Linux version of the [Arduino IDE](https://www.arduino.cc/en/main/software)
+2. Extract arduino folder to the downloads folder, then move it to /opt: 
+```
+cd Downloads/
+sudo mv arduino-#.#.# /opt
+```
+3. Run the install.sh executable inside the arduino folder: 
+```
+cd /opt/arduino-#.#.#/
+./install.sh
+```
+
+## Setting up for the Teensy
+1. Download Linux 64 bit version of [Teensyduino 1.39](https://www.pjrc.com/teensy/td_download.html)
+2. Navigate to Downloads folder and make the Teensyduino file an executable: 
+```
+cd Downloads/
+chmod +x TeensyduinoInstall.linux64
+```
+3. Run the executable and navigate the install window that follows: 
+```
+./TeensyduinoInstall.linux64
+```
+4. Upon being asked the location for install, select your newly installed arduino folder /opt/arduino-#.#.#:
+5. Go into oak/Teensy Patch and copy the resulting files into `/opt/<arduino>/hardware/teensy/avr/cores/teensy3 
+
+## Setting up Rosserial
+*Note: This process is necessary because Rosserial on Indigo has not been updated to allow class members to be callbacks for subscribers. A pull request has been submitted to fix the problem, and these commands may be deprecated in the future.*
+1. Clone [olinrobotics/rosserial](https://github.com/olinrobotics/rosserial) into your catkin workspace source directory: 
+```
+cd catkin_ws/src/
+git clone https://github.com/olinrobotics/rosserial.git
+```
+2. Remove your current version of rosserial, if you have it:
+```
+sudo apt-get remove ros-indigo-rosserial
+```
+3. Checkout the indigo devel branch within the rosserial directory that you just cloned. 
+```
+git checkout indigo-devel
+```
+4. Catkin make in your catkin workspace:
+```
+cd catkin_ws/
+catkin_make
+```
+5. Go to the libraries folder in your arduino install and remove the ros_lib folder: 
+```
+cd /opt/arduino-#.#.#/libraries/
+rm -rf ros_lib
+```
+6. Regenerate the ros_libfolder: 
+```
+rosrun rosserial_arduino make_libraries.py .
+```
