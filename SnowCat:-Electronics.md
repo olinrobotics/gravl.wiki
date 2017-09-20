@@ -1,0 +1,7 @@
+## Overview
+The Snowcat electronics are built to roughly mirror the template for GRAVL ground vehicles: Arduino Teensy controlling a RoboClaw motor controller as the hind brain.
+## Electronics
+- 1X Kyosho Perfex KS4031-06W Servo ([reference](https://www.amainhobbies.com/kyosho-perfex-ks403106w-servo-kyo82274/p445587?gclid=CjwKCAjwo4jOBRBmEiwABWNaMZb8NN_pZAXrDmFO4Dic1hWy_kbGxIKmqJw_ZUqk5_qYvYfuJyHtjBoCyS4QAvD_BwE))
+- 2X DC Motors
+- 1X RoboClaw 2X7A Motor Controller ([reference](https://www.pololu.com/product/2399))
+- 1X Arduino Teensy ([reference](https://www.sparkfun.com/products/14055))
