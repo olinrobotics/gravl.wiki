@@ -2,4 +2,4 @@
 ### Platforms
 - [Kubo: Autonomous Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)
 - [SnowCat: Autonomous Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)
-- [Racecar: Autonomous Racecar]
+- [RockCrawler: Autonomous RockCrawler](https://github.com/olinrobotics/tractor/wiki/RockCrawler:-Overview)
