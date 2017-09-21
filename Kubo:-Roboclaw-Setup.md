@@ -59,24 +59,24 @@ Goal: Set up Roboclaw Motor Controller on Kubo to drive a linear actuator and a 
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_VelocityPotDocs_1%20(1).jpeg" height="200">
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_SteeringPotDocs_1.jpeg" height="200">
 
-3. On General Settings page in Ion Studio:
+4. On General Settings page in Ion Studio:
   - Make sure "Control Mode" is set to "Packet Serial" and "PWM Mode" is set to "Locked Antiphase"
   - Change "Encoder 1 Mode" and "Encoder 2 Mode" to "Absolute"
   - Save settings and power cycle the RoboClaw 
 
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_IonmcDocs_1.jpg" width = "720">
 
-4. Using the "PWM Settings" window in Ion Studio, ensure motor spins-actuates in correct direction corresponding to increasing encoder values (switch motor wires on RoboClaw ports if necessary)
+5. Using the "PWM Settings" window in Ion Studio, ensure motor spins-actuates in correct direction corresponding to increasing encoder values (switch motor wires on RoboClaw ports if necessary)
   - **Velocity actuator**: RED = -, BLK = +
   - **Steering actuator**: RED = +, BLU = - <br/>
 If the encoders are switched, check the box in the "General Settings" window labeled "Encoder Channels - Swap Encoder Channels" (Kubo's encoder channels are switched)
 
-5. Run motor speed test using PWM settings screen to determine QPPS value and set in Velocity settings screen
+6. Run motor speed test using PWM settings screen to determine QPPS value and set in Velocity settings screen
   - **WARNING: DON'T DRIVE THE STEERING MOTOR TO THE STOPS, IT CAN BREAK MANY THINGS**
   - **Velocity actuator**: max 160 in + dir, neg. dir behaved funky
   - **Steering actuator**: max 490 when turning left to right
 
-6. PID-Tune each motor velocity (instructions on p. 83 of RoboClaw User Manual) 
+7. PID-Tune each motor velocity (instructions on p. 83 of RoboClaw User Manual) 
   - **Velocity actuator**:
 
 | P       | I       | D       |
@@ -89,7 +89,7 @@ If the encoders are switched, check the box in the "General Settings" window lab
 |---------|---------|---------|
 | 0.95000 | 0.30000 | 0.00000 |
 
-7. PID-Tune each motor position (instructions on p. 83 of RoboClaw User Manual) 
+8. PID-Tune each motor position (instructions on p. 83 of RoboClaw User Manual) 
   - **Velocity actuator**:
 
 | P       | I       | D       | Min Pos | Max Pos |
@@ -105,12 +105,14 @@ If the encoders are switched, check the box in the "General Settings" window lab
 ### Packet Serial Communication Setup
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
 
-2. Wire Arduino Rx, Tx, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
+2. Cut USB 5V Pad from Teensy 5V Pad ([link](https://www.pjrc.com/teensy/external_power.html))
 
-3. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
+3. Wire Arduino Rx, Tx, 5V, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
 
-4. Start running code from Arduino Examples
+4. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
 
-5. Useful link: https://www.pjrc.com/teensy/td_uart.html
+5. Start running code from Arduino Examples
 
-*Connor Novak last edited on 17/08/09* <br/>
+6. Useful link: https://www.pjrc.com/teensy/td_uart.html
+
+*Connor Novak last edited on 17/09/21* <br/>
