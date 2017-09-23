@@ -2,6 +2,10 @@
 Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using c++, ROS, and arduinos rather than LabView hardware and software.
 
 ### Documentation
+- Ackermann Steering: Overview of Ackermann steering and explanation of corresponding ROS data type ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
+- Hardware: List of the current navigational units, computational platforms, sensors, and other electrical hardware currently installed on Kubo as part of its autonomous system. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Current-Hardware))
+- NUC: Documentation on Kubo's mid-brain, its interface, and how to use it. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-NUC))
+- Roboclaw Setup: Steps taken to set up Roboclaw Motor Controller for Kubo hind-brain ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Roboclaw-Setup))
 
 ### Missions
 - **IMPACT-HCP**: Developing an autonomous supply chain for the army's front-line using autonomous ground and air vehicles to transport goods.
@@ -18,6 +22,6 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 |--------------|------------|--------|--------|----------|-----------|-------------|
 | **Function** | Vel. Pedal | Steer  | E-Stop | UnE-Stop | Auto Mode | Teleop Mode |
 
-5. Release the brakes; Verify that velocity pedal is released; Start the engine.
+5. Release the brakes; Verify that velocity pedal is released; Start the engine. <br/>
 *This Github Wiki Page Under Construction* <br/>
-*Connor Novak last edited on 09/02/17* <br/>
+*Connor Novak last edited on 09/23/17* <br/>
