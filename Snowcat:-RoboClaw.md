@@ -4,7 +4,7 @@ Goal: Set up Roboclaw Motor Controller on the Snowcat to drive each motor. The R
 ## Parts
 *For specific information on these parts, please see the Kubo hardware documentation.* ([documentation](https://github.com/olinrobotics/Tractor/wiki/Kubo:-Current-Hardware))
 - 2X45 RoboClaw Motor Controller
-- Left and Right track drive motors
+- Left and right track drive motors
 
 ## Procedure
 ### Initial Setup of RoboClaw
