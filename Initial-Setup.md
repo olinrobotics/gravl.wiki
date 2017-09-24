@@ -17,3 +17,5 @@ catkin_make
 Follow [[this tutorial|Arduino setup]]
 
 ## ROS Packages
+- [[Point Grey Camera setup|Point-Grey-Camera#installation]]
+- [[Swiftnav RTK GPS setup|Swift-Navigation-RTK-GPS#software-setup]]
