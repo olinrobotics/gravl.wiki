@@ -25,10 +25,12 @@ chmod +x TeensyduinoInstall.linux64
 4. Upon being asked the location for install, select your newly installed arduino folder /opt/arduino-#.#.#:
 5. Go into teensy_patch and copy the resulting files into /opt/<arduino>/hardware/teensy/avr/cores/teensy3/
 ```
+cd catkin_ws/src/tractor/teensy_patch
 cp * /opt/arduino-#.#.#/hardware/teensy/avr/cores/teensy3/
 ```
 6. Go into udev_rules and copy the resulting files into /etc/udev/rules.d/
 ```
+cd catkin_ws/src/tractor/udev_rules
 sudo cp * /etc/udev/rules.d/
 ```
 
