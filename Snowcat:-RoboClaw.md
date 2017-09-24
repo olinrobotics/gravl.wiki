@@ -24,6 +24,7 @@ Goal: Set up Roboclaw Motor Controller on the Snowcat to drive each motor. The R
 1. Install Roboclaw Arduino library & examples from Ionmc; Move resulting folder to Arduino libraries folder ([link](http://www.ionmc.com/downloads))
 
 2. Cut USB 5V Pad from Teensy 5V Pad ([link](https://www.pjrc.com/teensy/external_power.html))
+ - Refer to the Teensy 3.5 schematic 
 
 3. Wire Arduino Rx, Tx, 5V, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
 
