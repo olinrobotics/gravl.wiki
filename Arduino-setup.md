@@ -1,6 +1,6 @@
 ## Setting up Arduino IDE
 1. Download Linux version of the [Arduino IDE](https://www.arduino.cc/en/main/software)
-2. Extract arduino folder to the downloads folder, then move it to /opt:  _(eg: ```arduino-1.8.4``` is ```arduino-#.#.#``` for arduino 1.8.4)_
+2. Extract arduino folder to the downloads folder, then move it to /opt:  _(eg: ```arduino-#.#.#``` is ```arduino-1.8.4``` for arduino 1.8.4)_
 ```
 cd Downloads/
 sudo mv arduino-#.#.# /opt
