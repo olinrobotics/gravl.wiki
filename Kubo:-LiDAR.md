@@ -7,3 +7,6 @@ https://gbiggs.github.io/rtchokuyoaist/
 More Official Documentation
 https://sourceforge.net/p/urgnetwork/wiki/top_en/
 
+Old Olin Documentation:
+http://olinrobotics.wikidot.com/hokuyo-uxm-30lx-e-lidar
+
