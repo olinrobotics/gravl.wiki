@@ -9,4 +9,5 @@ https://sourceforge.net/p/urgnetwork/wiki/top_en/
 
 Old Olin Documentation:
 http://olinrobotics.wikidot.com/hokuyo-uxm-30lx-e-lidar
+http://olinrobotics.wdfiles.com/local--files/igvc/IGVC_2011_report.pdf
 
