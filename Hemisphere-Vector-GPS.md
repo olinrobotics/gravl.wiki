@@ -1,7 +1,10 @@
-### Installation
+## Installation
 
 - Install the ROS nmea_navsat_driver using the following command where `<ROS version>` is the version of ROS that you are using (eg. indigo, kinetic...)
 
 >```sudo apt-get install ros-<ROS version>-nmea-navsat-driver```
 
-- The documentation is given [here](http://wiki.ros.org/nmea_navsat_driver)
+## Documentation
+- Documentation on ROS nmea_navsat_driver is located on ROS wiki ([link](http://wiki.ros.org/nmea_navsat_driver))
+- Hemisphere data parser created by OARS ([link](https://github.com/olin-robotic-sailing/ors-enterprise/blob/8fa8a9a238bd67b550c830ab90daee50e059d1e5/fit_pc_pkg/scripts/sensors/hemisphere_parser.py))
+
