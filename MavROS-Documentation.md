@@ -7,3 +7,4 @@ In order to fullfill the IMPACT-HCP contract, the team needs the ability to send
 - ROS Wiki Mavros Overview: ([link](http://wiki.ros.org/mavros#Nodes))
 - PX4 Developers Guide MavROS Overview: ([link](https://dev.px4.io/en/ros/mavros_installation.html))
 - PX4 Developers Guide MavROS Example: ([link](https://dev.px4.io/en/ros/mavros_offboard.html))
+- MavROS Message & Service List: ([link](http://wiki.ros.org/mavros_msgs))
