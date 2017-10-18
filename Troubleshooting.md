@@ -16,4 +16,18 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **T4:** Tried to catkin_make mavros with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="mavros"`
 - **R4:** Invoking cmake failed; Produced error: <br/>
 `  Could not find a package configuration file provided by "libmavconn" with any of the following names: libmavconnConfig.cmake libmavconn-config.cmake`
-- **T5:** 
+- **T5:** Searched file system for above specified folders with `locate` command
+- **R5:** Found `/home/cnovak/catkin_ws/devel_isolated/libmavconn/share/libmavconn/cmake/libmavconnConfig.cmake` and `/home/cnovak/catkin_ws/build_isolated/libmavconn/catkin_generated/installspace/libmavconnConfig.cmake
+`
+- **T6:** Updated location of libmavconn by changing `libmavconn_DIR` in file `libmavconn-extras.cmake.installspace.in` to `~/catkin_ws/src/mavros` following instructions from T4 error ([reference](https://gitlab9.in.tum.de/pangerca/mavros/blob/c0b27bba333faed091db8dbcacd2acdd687b366b/libmavconn/cmake/libmavconn-extras.cmake.installspace.in))
+- **R6:** Same as R4.
+- **T7:** Changed `libmavconn_DIR` to `/home/cnovak/catkin_ws/devel_isolated/libmavconn/share/libmavconn/cmake` (same link as T6)
+- **R7:** Same as R4.
+- **T8:** Changed `libmavconn_DIR` to `/home/cnovak/catkin_ws/devel_isolated` (same link as T6)
+**R8:** Same as R4.
+**T9:** Tried to catkin_make libmavconn with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="libmavconn"`
+**R9:** Invoking cmake failed; Produced error: <br/>
+  `Could not find a package configuration file provided by "mavlink" with any of the following names: mavlinkConfig.cmake mavlink-config.cmake`
+**T10:** Tried to catkin_make libmavconn with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="mavlink"`
+**R10:** mavlink package is a plain cmake file, according to resulting error. Not a catkin package.
+**T11:** 
