@@ -10,9 +10,10 @@ Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/ur
 
 3. Plug in Lidar Ethernet cable and connect using connection created in Step 2.
 
-4. Open a new Terminal and run `roscore`, then in a new Terminal, connect to the Lidar by running `rosrun urg_node urg_node _ip_address:="192.165.1.10"`
+4. Open a new Terminal and run `roscore`, then in a new Terminal, connect to the Lidar by running `rosrun urg_node urg_node _ip_address:="192.168.1.10"` Alternately, run `roslaunch tractor lidar.launch`
 
 The IP address of the Lidar should be 192.168.1.10
+
 
 ## Mount 
 The CAD for the LIDAR mount is [here](https://cad.onshape.com/documents/c21e463bdceaf36611a657c6/w/5c7fc8288f20847ad44e317c/e/bbedc8a5e35e7df9a6678cf8)
