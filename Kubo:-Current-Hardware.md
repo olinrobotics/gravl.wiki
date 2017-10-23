@@ -1,12 +1,15 @@
-## Overview
-Documentation of autonomous hardware mounted on the tractor as of 17/08/08.
+### Overview
+Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
 
-## Parts:
+### Parts:
 - [Intel NUC 5i7RYH](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
 - [Mini-box DCDC-NUC Power Supply](http://www.mini-box.com/DCDC-NUC)
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
 - [Hemisphere Vector V103 GPS](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)
 - [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
+### Hindbrain
+- [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
+- [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
 ### Actuation
   - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
   - Steering Actuator - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
@@ -18,7 +21,6 @@ Documentation of autonomous hardware mounted on the tractor as of 17/08/08.
 ### Thermal Camera
   - [FLIR VUE 436-0012-00](http://www.flir.com/suas/vue/)
   - [Diamond VC500](http://www.diamondmm.com/diamond-vc500-one-touch-video-capture-edit-stream.html)
-- [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 ### Deprecated
   - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
   - Roboclaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html))
@@ -26,4 +28,4 @@ Documentation of autonomous hardware mounted on the tractor as of 17/08/08.
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
-*Connor Novak last edited on 17/08/08* <br/>
+*Connor Novak last edited on 17/10/23* <br/>
