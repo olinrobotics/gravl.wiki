@@ -24,10 +24,20 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **T7:** Changed `libmavconn_DIR` to `/home/cnovak/catkin_ws/devel_isolated/libmavconn/share/libmavconn/cmake` (same link as T6)
 - **R7:** Same as R4.
 - **T8:** Changed `libmavconn_DIR` to `/home/cnovak/catkin_ws/devel_isolated` (same link as T6)
-**R8:** Same as R4.
-**T9:** Tried to catkin_make libmavconn with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="libmavconn"`
-**R9:** Invoking cmake failed; Produced error: <br/>
+- **R8:** Same as R4.
+- **T9:** Tried to catkin_make libmavconn with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="libmavconn"`
+- **R9:** Invoking cmake failed; Produced error: <br/>
   `Could not find a package configuration file provided by "mavlink" with any of the following names: mavlinkConfig.cmake mavlink-config.cmake`
-**T10:** Tried to catkin_make libmavconn with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="mavlink"`
-**R10:** mavlink package is a plain cmake file, according to resulting error. Not a catkin package.
-**T11:** 
+- **T10:** Tried to catkin_make mavlink with command `catkin_make -DCATKIN_WHITELIST_PACKAGES="mavlink"`
+- **R10:** mavlink package is a plain cmake file, according to resulting error. Not a catkin package.
+- **T11:** Ran `catkin clean --all`
+- **T11:** Same as R10.
+- **T12:** `rm -rf` devel_isolated, devel, build_isolated, build folders, ran `catkin_build`. ([reference](https://github.com/mavlink/mavros/issues/454))
+- **R12:** Got error `catkin_build: command not found`
+- **T13:** Ran `sudo apt-get install python-catkin-tools`.
+- **R13:** Same as R13.
+- **T14:** Revised `package.xml` to use catkin_make rather than cmake
+- **R14:** Got error `  Could not find a package configuration file provided by "mavlink" with any of the following names: mavlinkConfig.cmake, mavlink-config.cmake`
+- **T15:** `rm -rf` build, devel, ran `catkin build` ([reference](https://github.com/mavlink/mavros/issues/454))
+- **R15:** catkin build worked, but did weird shit with some packages, didn't do anything useful.
+- **T16:** 
