@@ -49,3 +49,5 @@ Tractor induces runaway state after several seconds of teleoperated control
 - **R2:** Tractor performs nominally when off, actuators do not update when on; requires estop reboot for actuators to work again.
 - **T3:** Tested starting tractor and controlling multiple times
 - **R3:** Always locked up within a few seconds of starting; if locks up in a turning position, turning actuator attempts to re-home and strips itself.
+- **T4:** Look up functions to get information from the RoboClaw, test on RoboClaw, see if they still work when tractor is on vs. off
+- **R4:** 
