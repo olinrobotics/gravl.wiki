@@ -13,7 +13,7 @@
 
 ### Setup Ackermann Steering Messages - Python
 - Install ROS ackermann steering messages via `sudo apt-get install ros-kinetic-ackermann-msgs`
-- Use `catkin_make -DCATKIN_WHITELIST_PACKAGES="ackermann_msgs" (after doing this, you may want to use `catkin_make -DCATKIN_WHITELIST_PACKAGES=""`)
+- Use `catkin_make -DCATKIN_WHITELIST_PACKAGES="ackermann_msgs"` (after doing this, you may want to use `catkin_make -DCATKIN_WHITELIST_PACKAGES=""`)
 - At the top of your python file include the line `from ackermann_msgs import AckermannDrive`
 - Documentation for ackermann_msgs ([Documentation](http://docs.ros.org/api/ackermann_msgs/html/msg/AckermannDrive.html))
 - To use in code:<img src="https://github.com/olinrobotics/Tractor/blob/master/images/171031ackermann_drive_code.png" width="700">
