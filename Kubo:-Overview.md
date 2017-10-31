@@ -10,6 +10,9 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 ### Missions
 - **IMPACT-HCP**: Developing an autonomous supply chain for the army's front-line using autonomous ground and air vehicles to transport goods.
 
+### Robot Behaviors
+- **GPS Waypoint Navigation**: 
+
 ### Running Teleop System
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, cd into `../Tractor/launch` and execute `roslaunch teleop.launch`.
 - _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
