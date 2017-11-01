@@ -8,6 +8,9 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
 - [Hemisphere Vector V103 GPS](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)
 - [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
 - [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
+### Power
+  - Blue Sea Systems Battery Switch ([reference](https://www.bluesea.com/products/products/5511e/e-Series_Dual_Circuit_Plus_Battery_Switch/featured))
+  - Blue Sea Systems Automatic Charging Relay([reference](https://www.bluesea.com/products/7610/SI-ACR_Automatic_Charging_Relay_-_12_24V_DC_120A))
 ### Hindbrain
 - [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 - [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
