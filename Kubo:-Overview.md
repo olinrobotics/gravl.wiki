@@ -12,6 +12,7 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 
 ### Robot Behaviors
 - **GPS Waypoint Navigation**: Uses GPS data from robot to publish heading and velocity commands to navigate robot to pre-selected waypoints
+- **LiDar Obstacle Avoidance** Uses LiDar data from Hokuyo to publish change in steering to avoid obstacles.
 
 ### Running Teleop System
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, cd into `../gravl/launch` and execute `roslaunch teleop.launch`.
