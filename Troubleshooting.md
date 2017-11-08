@@ -44,7 +44,7 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **R16:** Installation completed with no errors, running `roslaunch mavros node.launch` returned error msg `[/opt/ros/indigo/share/mavros/launch/node.launch] requires the 'fcu_url' arg to be set`
 - **T17:** Set values of args to same as `px4.launch`.
 - **R17:** Some other values errored out (yaml file, specifically)
-- **T18:** Ran command `rosrun mavros mavros_node _fcu_url:=/dev/ttyUSB0:921600 _gcs_url:=""` from this link ([reference]())
+- **T18:** Ran command `rosrun mavros mavros_node _fcu_url:=/dev/ttyUSB0:921600 _gcs_url:=""` from this link ([reference](https://answers.ros.org/question/220319/ros-run-mavros-with-permission-denied/))
 - **R18:** It worked
 #### Solution: Determine USB port, pass as argument to `fcu_url`, pass null argument to `gcu_url`
 
