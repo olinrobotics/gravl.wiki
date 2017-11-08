@@ -40,7 +40,11 @@ Upon running the command `roslaunch mavros px4.launch`, receive the error `ERROR
 - **R14:** Got error `  Could not find a package configuration file provided by "mavlink" with any of the following names: mavlinkConfig.cmake, mavlink-config.cmake`
 - **T15:** `rm -rf` build, devel, ran `catkin build` ([reference](https://github.com/mavlink/mavros/issues/454))
 - **R15:** catkin build worked, but did weird shit with some packages, didn't do anything useful.
-- **T16:** 
+- **T16:** Installed mavros through binary installation following instructions from this link ([reference](https://dev.px4.io/en/ros/mavros_installation.html))
+- **R16:** Installation completed with no errors, running `roslaunch mavros node.launch` returned error msg `[/opt/ros/indigo/share/mavros/launch/node.launch] requires the 'fcu_url' arg to be set`
+- **T17:** Set fcu_url value default to `/dev/ttyUSB0` and gcs_url value default to `` in the `node.launch` file.
+- **R17:** 
+
 ### Error 2:
 Tractor induces runaway state after several seconds of teleoperated control
 - **T1:** Put tractor on jacks, run system; Steering to limits, velocity to limits, steering to limits while velocity max, velocity to limits while steering max, estop, start again, repeat 1x.
