@@ -32,4 +32,4 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 5. Release the brakes; Verify that velocity pedal is released; Start the engine.
 6. After estop, you have to take the pin out to allow the steering to reset, then put the pin back in. <br/>
 *This Github Wiki Page Under Construction* <br/>
-*Connor Novak last edited on 10/23/17* <br/>
+*Nathan Estill last edited on 11/14/17* <br/>
