@@ -1,6 +1,6 @@
 ## Setting up Arduino IDE
 1. Download Linux version of the [Arduino IDE](https://www.arduino.cc/en/main/software)
-2. Extract arduino folder to the downloads folder, then move it to /opt:  _(eg: ```arduino-#.#.#``` is ```arduino-1.8.4``` for arduino 1.8.4)_
+2. Extract arduino folder to the downloads folder, then move it to /opt:  _(eg: ```arduino-#.#.#``` is ```arduino-1.8.5``` for arduino 1.8.5)_
 ```
 cd Downloads/
 sudo mv arduino-#.#.# /opt
@@ -13,7 +13,7 @@ cd /opt/arduino-#.#.#/
 ```
 
 ## Setting up for the Teensy
-1. Download Linux 64 bit version of [Teensyduino 1.39](https://www.pjrc.com/teensy/td_download.html)
+1. Download latest Linux 64 bit version of [Teensyduino](https://www.pjrc.com/teensy/td_download.html)
 2. Navigate to Downloads folder and make the Teensyduino file an executable: 
 ```
 cd Downloads/
@@ -68,7 +68,7 @@ rosrun rosserial_arduino make_libraries.py .
 ## Setting up Rosserial for Kinetic
 1. Install rosserial through your systems package manager:
 ```
-sudo apt-get install ros-kinetic-rosserial
+sudo apt-get install ros-kinetic-rosserial ros-kinetic-rosserial-arduino
 ```
 2. Go to the libraries folder in your arduino install and remove the ros_lib folder: 
 ```
