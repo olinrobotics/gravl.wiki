@@ -22,6 +22,12 @@ This gabor filter combines features oriented between -45 and 45 degrees.
         return blurred
 ```
 
+Here is the best case (location 7):
+![](https://github.com/olinrobotics/gravl/blob/master/images/bestgabor.png?raw=true)
+
+Here is the worst case (location 5):
+![](https://github.com/olinrobotics/gravl/blob/master/images/worstgabor.png?raw=true)
+
 # Gaussian Blur
 This was to be used as an enhancement over the gabor filter. I tried to using gaussian blur to squash noisy edges, but the edges that we want for the road do not exist in the first place. So not only did the gaussian blur visually make no impact, it made no meaningful progress as far as canny edge is concerned.
 
