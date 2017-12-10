@@ -24,6 +24,6 @@ Tractor velocity actuator does not move when signals are sent
 - **T5:** Plug RoboClaw into IonMC and verify that motor responds to controls in software
 - **R5:** Motor takes raw PWM Data, velocity pedal moves as expected - wiring is good Position holding working nominally as well
 - **T6:** Remove hindbrain; Ensure signal wires between Teensy and RoboClaw are nominal
-- **R6:** 
+- **R6:** Relay pins unplugged; re-hot glued and zip-tied wires to prevent sliding out through casings. Connectivity checks on both signal wires nominal
 - **T7:** Upload simple example code to Teensie; verify that commands are being sent to the RoboClaw
 - **R7:** 
