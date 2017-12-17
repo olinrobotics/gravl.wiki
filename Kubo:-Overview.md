@@ -1,5 +1,5 @@
 ### Overview
-Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using c++, ROS, and arduinos rather than LabView hardware and software.
+Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using C++, ROS, and Arduino rather than LabView hardware and software.
 
 ### Documentation
 - Ackermann Steering: Overview of Ackermann steering and explanation of corresponding ROS data type ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
