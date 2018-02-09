@@ -8,7 +8,7 @@ http://wiki.ros.org/kinetic/Installation/Ubuntu
 ## Set up this Repo
 ```
 cd catkin_ws/src/
-git clone git@github.com:olinrobotics/tractor.git
+git clone git@github.com:olinrobotics/gravl.git
 cd ..
 catkin_make
 ```
