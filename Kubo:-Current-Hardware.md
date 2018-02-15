@@ -5,9 +5,12 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
 - [Intel NUC 5i7RYH](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
 - [Mini-box DCDC-NUC Power Supply](http://www.mini-box.com/DCDC-NUC)
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
+### Sensors
 - [Hemisphere Vector V103 GPS](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)
 - [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
 - [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
+- PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038))
+- Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
 ### Power
   - Blue Sea Systems Battery Switch ([reference](https://www.bluesea.com/products/products/5511e/e-Series_Dual_Circuit_Plus_Battery_Switch/featured))
   - Blue Sea Systems Automatic Charging Relay([reference](https://www.bluesea.com/products/7610/SI-ACR_Automatic_Charging_Relay_-_12_24V_DC_120A))
@@ -15,16 +18,15 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
 - [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 - [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
 ### Actuation
-  - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
-  - Steering Actuator - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
-  - Heading Sensor - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
-  - Velocity Actuator - 4" Stroke 25 lb Thrust Linear actuator ([reference](https://www.servocity.com/hda4-2))
+- Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
+- Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
+- 4" Stroke 25 lb Thrust Linear actuator ([reference](https://www.servocity.com/hda4-2))
 ### Camera
-  - [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
-  - [Fujifilm DF6HA-1B](http://www.fujifilmusa.com/products/optical_devices/machine-vision/1-2-15/df6ha-1b/)
+- [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
+- [Fujifilm DF6HA-1B](http://www.fujifilmusa.com/products/optical_devices/machine-vision/1-2-15/df6ha-1b/)
 ### Thermal Camera
-  - [FLIR VUE 436-0012-00](http://www.flir.com/suas/vue/)
-  - [Diamond VC500](http://www.diamondmm.com/diamond-vc500-one-touch-video-capture-edit-stream.html)
+- [FLIR VUE 436-0012-00](http://www.flir.com/suas/vue/)
+- [Diamond VC500](http://www.diamondmm.com/diamond-vc500-one-touch-video-capture-edit-stream.html)
 ### Deprecated
   - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
   - Roboclaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html))
@@ -32,4 +34,4 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
-*Connor Novak last edited on 17/10/23* <br/>
+*Connor Novak last edited on 18/02/15* <br/>
