@@ -9,9 +9,11 @@ PhidgetsSpatial Precision 3/3/3 High Resolution IMU
 - Phidgets Python Language Page ([link](https://www.phidgets.com/docs/Language_-_Python))\
 - Phidget22 Python API Manual ([link](https://www.phidgets.com/?view=api))
 - Phidget Code Samples ([link](https://www.phidgets.com/?view=code_samples))
+- Phidget "What is a Phidget?" Page ([link](https://www.phidgets.com/docs/What_is_a_Phidget%3F))
 ### Setup
 1. Follow the instructions on the Phidgets Getting Started with Linux page ([link](https://www.phidgets.com/docs/OS_-_Linux#Getting_started_with_Linux))
   - Note: _When running example program with current IMU unit, I found that the program registered four separate devices for each plug & unplug. Maybe one for each accel, gyro, etc? - Connor_
-2. Check out some example code written in Python for the IMU on the Phidgets Python Language Page ([link](https://www.phidgets.com/docs/Language_-_Python))
+2. Read about the basics of Phidgets on the "What is a Phidget" page ([link](https://www.phidgets.com/docs/What_is_a_Phidget%3F))
+3. Check out some example code written in Python for the IMU on the Phidgets Python Language Page ([link](https://www.phidgets.com/docs/Language_-_Python))
 
 *Connor Novak last edited on 18/02/15*
