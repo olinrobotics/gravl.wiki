@@ -11,6 +11,7 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 ### Missions
 - **IMPACT-HCP**: Developing an autonomous supply chain for the army's front-line using autonomous ground and air vehicles to transport goods.
 - **Target Tracking**: Kubo follows a set distance behind a moving object, rejecting disturbances and stopping when the object stops. Can be used to follow people or other vehicles.
+- **Road Repair**: Kubo uses an autonomously controlled box blade and grading blade to repair a weather-damaged or erosion-damaged road template. ([documentation](https://github.com/olinrobotics/gravl/wiki/Research:-Autonomous-Road-Repair))
 
 ### Robot Behaviors
 - **GPS Waypoint Navigation**: Uses GPS data from robot to publish heading and velocity commands to navigate robot to pre-selected waypoints
@@ -35,4 +36,4 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 7. After estop, stop all terminals, remove steering pin, restart electronics, and reinstall steering pin. Currently, the velocity actuator does not recover from e-stop and must undergo a full system cycle to respond. <br/>
 
 *Nathan Estill last edited on 11/14/17* <br/>
-*Connor Novak last edited on 12/17/2017* <br/>
+*Connor Novak last edited on 2/20/2018* <br/>
