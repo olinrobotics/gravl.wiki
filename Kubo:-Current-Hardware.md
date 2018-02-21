@@ -6,14 +6,17 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
 - [Mini-box DCDC-NUC Power Supply](http://www.mini-box.com/DCDC-NUC)
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
 ### Sensors
-- [Hemisphere Vector V103 GPS](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)
-- [Hokuyo UXM-30LX-E Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=171)
-- [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
+- Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96))
+- Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171))
+- Swift Navigation RTK GPS ([reference](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))
 - PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038))
 - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
 ### Power
+  - V-Infinity VHK200W-Q24-S12 Voltage Regulator ([reference](http://www.cui.com/product/resource/vhk200w.pdf))
   - Blue Sea Systems Battery Switch ([reference](https://www.bluesea.com/products/products/5511e/e-Series_Dual_Circuit_Plus_Battery_Switch/featured))
   - Blue Sea Systems Automatic Charging Relay([reference](https://www.bluesea.com/products/7610/SI-ACR_Automatic_Charging_Relay_-_12_24V_DC_120A))
+  - Blue Sea Systems Fuse Block ([reference](http://shop.pkys.com/Blue-Sea-5025-ST-Blade-Fuse-Block-with-6-Circuits_p_1619.html?gclid=Cj0KCQiAzrTUBRCnARIsAL0mqcymHt2HMSdyTbfcplEWW6M2vWShifxO7QNZ73vAnHyCt7FCQdWd0cIaAnwBEALw_wcB))
+  - BACO E-Stop ([reference](http://www.baco-international.com/sites/all/images/files/E_Stops.pdf))
 ### Hindbrain
 - [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
 - [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
@@ -34,4 +37,4 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
-*Connor Novak last edited on 18/02/15* <br/>
+*Connor Novak last edited on 18/02/21* <br/>
