@@ -8,7 +8,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 ### Sensors
 - Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS))
 - Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR))
-- Swift Navigation RTK GPS ([reference](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))
+- Swift Navigation RTK GPS ([reference](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))([documentation](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))
 - PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU))
 - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
 ### Power
