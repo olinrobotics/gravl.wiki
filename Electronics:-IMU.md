@@ -16,7 +16,10 @@ PhidgetsSpatial Precision 3/3/3 High Resolution IMU
   - Note: _When running example program with current IMU unit, I found that the program registered four separate devices for each plug & unplug. Maybe one for each accel, gyro, etc? - Connor_
 2. Read about the basics of Phidgets on the "What is a Phidget" page ([link](https://www.phidgets.com/docs/What_is_a_Phidget%3F))
 3. Check out some example code written in Python for the IMU on the Phidgets Python Language Page ([link](https://www.phidgets.com/docs/Language_-_Python))
-
+4. Install libphidget21 by following these instructions. ([link](https://www.phidgets.com/docs21/OS_-_Linux#Installing)) ROS uses libphidget 21, not 22.
+4. Follow install instructions for install on ROS wiki ([link](http://wiki.ros.org/phidgets)) 
+  - If your `rosmake --pre-clean phidgets` command fails due to missing opencv2, edit the dependencies file inside the phidgets package and comment out the line regarding opencv as a dependency.
+  - If your `rosmake --pre-clean phidgets` command fails due to missing other packages, run the command `sudo apt-get install ros-indigo-navigation` to install the ROS navigational stack, which has the packages you need.
 ### Troubleshooting
 1. Setting up ROS library for Phidget
 
