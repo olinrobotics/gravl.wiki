@@ -1,15 +1,15 @@
 ### Overview
-Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
+Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 
 ### Parts:
-- [Intel NUC 5i7RYH](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)
+- Intel NUC 5i7RYH ([reference](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC))
 - [Mini-box DCDC-NUC Power Supply](http://www.mini-box.com/DCDC-NUC)
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
 ### Sensors
-- Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96))
-- Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171))
+- Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS))
+- Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR))
 - Swift Navigation RTK GPS ([reference](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))
-- PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038))
+- PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU))
 - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
 ### Power
   - V-Infinity VHK200W-Q24-S12 Voltage Regulator ([reference](http://www.cui.com/product/resource/vhk200w.pdf))
@@ -37,4 +37,4 @@ Documentation of autonomous hardware mounted on the tractor as of 17/10/23.
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
-*Connor Novak last edited on 18/02/21* <br/>
+*Connor Novak last edited on 18/02/25* <br/>
