@@ -18,4 +18,4 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
   - (2.02, 0, 1.19)
 - **PointGrey Camera**
   - The sensor center is assumed to be the center of the lens cap.
-  - z is 1.04m
+  - (2.08, 0, 1.04)
