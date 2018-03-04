@@ -1,4 +1,7 @@
 
+## Links
+- Specification Documentation ([link](https://www.hokuyo-aut.jp/dl/UXM-30LX-EW_Specification.pdf))
+
 ## Setup
 
 1 Install the ROS urg-node using the following command where `<ROS version>` is the version of ROS that you are using (eg. indigo, kinetic...): <br/>
