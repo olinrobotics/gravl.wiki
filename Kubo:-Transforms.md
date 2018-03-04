@@ -10,7 +10,8 @@ All measurements defined in meters
 The point at which Kubo's base_link frame is defined is a point on the ground centered across and along the rear wheel axle. All subsequent transforms are defined off of this point. The launch file containing Kubo's full set of tf frames is `localization.launch`. ([link](https://github.com/olinrobotics/gravl/blob/master/launch/localization.launch))
 
 ## Sensor origin points
-- Hemisphere data is assumed by us to be beneath the 4-sided divot on the unit and on the level where the black plastic joins with the white plastic.
+- **Hemisphere GPS**
+  - Hemisphere data is assumed by us to be beneath the 4-sided divot on the unit and on the level where the black plastic joins with the white plastic.
   - (1.94, 0, 1.49)
 - **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
