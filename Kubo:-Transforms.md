@@ -11,9 +11,7 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
 
 ## Sensor origin points
 - Hemisphere data is assumed by us to be beneath the 4-sided divot on the unit and on the level where the black plastic joins with the white plastic.
-  - 1.49m z
-  - 1.94m x
-  - 0 y
+  - (1.94, 0, 1.49)
 - **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
   - (2.02, 0, 1.19)
