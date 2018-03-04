@@ -1,5 +1,5 @@
 ## Overview
-All measurements defined in meters. Positions are (x, y, z). Headings are (pitch, roll, yaw) <br/>
+All measurements defined in meters or radians. Positions are (x, y, z). Headings are (pitch, roll, yaw) <br/>
 **Sources of Measurement Error:**
 - Measurements were taken using plumb bob and tape measure, probably generating inaccuracies
 - Measurement points for sensors are assumed, not validated, because this information is difficult to find in documentation
@@ -21,7 +21,7 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
 - **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
   - Position: (2.02, 0, 1.19)
-  - Heading: (-9, 0, 0)
+  - Heading: (-.157, 0, 0)
 - **PointGrey Camera**
   - The sensor center is assumed to be the center of the lens cap.
   - (2.08, 0, 1.04)
