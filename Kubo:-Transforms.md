@@ -21,4 +21,4 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
   - (2.08, 0, 1.04)
 - **RTK GPS**
   - The origin is assumed to be above the center of the base of the antenna on the level of the grey dividing line.
-  - (3, 0,)
+  - (.03, 0, 2.21)
