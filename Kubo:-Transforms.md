@@ -16,3 +16,6 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
 - **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
   - (2.02, 0, 1.19)
+- **PointGrey Camera**
+  - The sensor center is assumed to be the center of the lens cap.
+  - z is 1.04m
