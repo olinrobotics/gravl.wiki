@@ -1,5 +1,5 @@
 ## Overview
-
+All measurements defined in meters
 ## Links
 - Kubo localization.launch file ([link](https://github.com/olinrobotics/gravl/blob/master/launch/localization.launch))
 - REP (ROS Enhancement Proposal) 105 ([link](http://www.ros.org/reps/rep-0105.html))
@@ -14,6 +14,6 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
   - 1.49m z
   - 1.94m x
   - 0 y
-- *Hokuyo Lidar:*
+- **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
-  - [2.02,0,1.19] (meters)
+  - (2.02, 0, 1.19)
