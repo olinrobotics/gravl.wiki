@@ -6,7 +6,6 @@ The GPS unit has a custom communication protocol. The Swift binary protocol (SBP
 Official documentation is [here](http://wiki.ros.org/swiftnav_ros)
 
 ### Swiftnav SBP library
-Run `rosrun nmea_navsat_driver nmea_serial_driver _port:=/dev/ttyUSB0 _baud:=19200`
 ```
 cd Downloads/
 git clone https://github.com/swift-nav/libsbp
