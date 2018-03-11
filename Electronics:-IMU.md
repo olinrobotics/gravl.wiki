@@ -72,5 +72,6 @@ R9: Got different error: <br/>
 T10: Installed phidget21 instead of phidget22 following these instructions ([link](https://www.phidgets.com/docs21/OS_-_Linux#Installing))
 
 R10: `rosmake --pre-clean phidgets` Worked, everything is good.
+If you got the error during 'rosmake --pre-clean phidgets' that is complaining about opencv2 being a required dependency,open 'manifest.xml' and comment out line 18 '<depend package="opencv2" />' by changing it to '<!-- <depend package="opencv2" /> -->' and rerun 'rosmake --pre-clean phidgets'
 
 *Connor Novak last edited on 18/02/15*
