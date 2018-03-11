@@ -75,4 +75,6 @@ R10: `rosmake --pre-clean phidgets` Worked, everything is good.
 
 If you got the error during 'rosmake --pre-clean phidgets' that is complaining about opencv2 being a required dependency,open 'manifest.xml' and comment out line 18 '<depend package="opencv2" />' by changing it to '<!-- <depend package="opencv2" /> -->' and rerun 'rosmake --pre-clean phidgets'
 
+I got an error that said a bunch of stuff. So I didn't install phidgets but the ros package ros-kinetic-phidgets-drivers. This is not available for Indigo. Run sudo apt-install ros-kinetic-phidgets-drivers to install.
+
 *Connor Novak last edited on 18/02/15*
