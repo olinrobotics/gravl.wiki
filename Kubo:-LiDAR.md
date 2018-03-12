@@ -33,3 +33,8 @@ The IP address of the Lidar should be 192.168.1.10
 ## Mount 
 ### UXM 30LX-E
 Onshape CAD for mount ([link](https://cad.onshape.com/documents/c21e463bdceaf36611a657c6/w/5c7fc8288f20847ad44e317c/e/bbedc8a5e35e7df9a6678cf8))
+
+### UST 10-LX
+- 2x 1/4 x 28 in Phillips-head bolts
+- 2x Appropriate nuts
+- 2x 12mm M3 Screws
