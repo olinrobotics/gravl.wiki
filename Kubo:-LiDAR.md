@@ -30,6 +30,12 @@ Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/ur
 
 The IP address of the Lidar should be 192.168.1.10
 
+### UST 10-LX
+1. Follow steps 1-3 for the UXM 30LX-E model
+2. Open a new Terminal and run `roscore`, then in a new Terminal, connect to the LiDAR by running `rosrun urg_node urg_node _ip_address:="192.168.0.4"`
+
+ The IP address of the Lidar should be 192.168.0.4
+
 ## Mount 
 ### UXM 30LX-E
 Onshape CAD for mount ([link](https://cad.onshape.com/documents/c21e463bdceaf36611a657c6/w/5c7fc8288f20847ad44e317c/e/bbedc8a5e35e7df9a6678cf8))
