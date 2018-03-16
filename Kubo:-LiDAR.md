@@ -23,6 +23,7 @@ Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/ur
 
 2 Add a wired connection to your computer, name it something related, and change the settings so that they match the image below: <br/>
 ![Lidar Network Image](https://github.com/olinrobotics/tractor/blob/master/images/171004_LidarDocImage_1.png)
+  - Make sure the address you choose for your wired connection isn't the same as that of the LiDAR unit
 
 3. Plug in Lidar Ethernet cable and connect using connection created in Step 2.
 
