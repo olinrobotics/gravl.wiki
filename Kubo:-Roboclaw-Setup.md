@@ -109,6 +109,10 @@ If the encoders are switched, check the box in the "General Settings" window lab
 
 3. Wire Arduino Rx, Tx, 5V, & GND ports to Roboclaw using Roboclaw user manual diagram on page 62
 
+| GRN     | WHI     |
+|---------|---------|
+| S1 (Rx) | S2 (Tx) |
+
 4. Change Roboclaw mode to 7 and option to 4 using Roboclaw user manual instructions on page 35-36
 
 5. Start running code from Arduino Examples
