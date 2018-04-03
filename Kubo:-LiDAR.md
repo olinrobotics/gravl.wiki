@@ -14,6 +14,9 @@ Kubo currently has two lidar units, both manufactured by Hokuyo. The Hokuyo UXM 
 - Specification Documentation ([link](https://acroname.com/sites/default/files/assets/ust-10lx_specification.pdf))
 - RobotShop Product Page ([link](https://www.robotshop.com/en/hokuyo-ust-10lx-scanning-laser-rangefinder.html))
 
+## Configuration
+### UST-10LX
+- Due to periodic package dropping and reading good values on hokuyo_node ROS wiki ([link](http://wiki.ros.org/hokuyo_node)), reset `skip` parameter using `rosrun rqt_reconfigure rqt_reconfigure` ([link](http://wiki.ros.org/rqt_reconfigure)) from 0 to 1. Resulting config .yaml file in gravl/cfg folder.
 ## Setup
 
 ### UXM 30LX-E
