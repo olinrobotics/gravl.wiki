@@ -16,7 +16,10 @@ Kubo currently has two lidar units, both manufactured by Hokuyo. The Hokuyo UXM 
 
 ## Configuration
 ### UST-10LX
+- **WIRING:** RJ45 Ethernet cable for data - 12V(cln) w/ 2A fuse - GND
 - Due to periodic package dropping and reading good values on hokuyo_node ROS wiki ([link](http://wiki.ros.org/hokuyo_node)), reset `skip` parameter using `rosrun rqt_reconfigure rqt_reconfigure` ([link](http://wiki.ros.org/rqt_reconfigure)) from 0 to 1. Resulting config .yaml file in gravl/cfg folder.
+### UXM 30LX-E
+- **WIRING:** RJ45 Ethernet cable for data - 12V(cln) w/ 3A fuse - GND
 ## Setup
 
 ### UXM 30LX-E
