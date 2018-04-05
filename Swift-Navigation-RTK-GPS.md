@@ -3,7 +3,7 @@
 ## Software setup
 The GPS unit has a custom communication protocol. The Swift binary protocol (SBP) library has to be installed before installing the ros driver.
 
-Official documentation is [here](http://wiki.ros.org/swiftnav_ros)
+Official documentation is located on the ROS wiki page for swiftnav_ros ([link](http://wiki.ros.org/swiftnav_ros))
 
 ### Swiftnav SBP library
 ```
