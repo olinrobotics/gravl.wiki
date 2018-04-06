@@ -37,3 +37,12 @@ The setup for the base station and the rover is [here](https://support.swiftnav.
 
 ### Piksi Multi Setup for Ardupilot
 The setup for using the Piksi Multi with drones is [here](https://support.swiftnav.com/customer/en/portal/articles/2803651-piksi-multi-ardupilot-integration-guide)
+
+## Running the GPS
+### Without Base Station
+- Power up the GPS unit
+- Plug the USB connector into your computer
+- Run `roslaunch swiftnav_ros swiftnav_ros.launch`
+- In a separate terminal, run `rostopic echo /diagnostics`
+- Drive the tractor around outside until you get a satellite fix and the GPS starts publishing data
+### With Base Station
