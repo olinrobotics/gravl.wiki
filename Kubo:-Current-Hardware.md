@@ -18,9 +18,11 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
   - Blue Sea Systems Automatic Charging Relay([reference](https://www.bluesea.com/products/7610/SI-ACR_Automatic_Charging_Relay_-_12_24V_DC_120A))
   - Blue Sea Systems Fuse Block ([reference](http://shop.pkys.com/Blue-Sea-5025-ST-Blade-Fuse-Block-with-6-Circuits_p_1619.html?gclid=Cj0KCQiAzrTUBRCnARIsAL0mqcymHt2HMSdyTbfcplEWW6M2vWShifxO7QNZ73vAnHyCt7FCQdWd0cIaAnwBEALw_wcB))
   - BACO E-Stop ([reference](http://www.baco-international.com/sites/all/images/files/E_Stops.pdf))
+  - [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
+  - [AnyVolt Micro - Dimension Engineering](https://www.dimensionengineering.com/products/anyvolt-micro)
+
 ### Hindbrain
 - [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)
-- [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
 ### Actuation
 - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
 - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
