@@ -19,7 +19,7 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 - **LiDar Obstacle Avoidance** Uses LiDar data from Hokuyo to publish change in steering to avoid obstacles. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-LiDar))
 
 # Running Teleop System
-1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch teleop.launch`.
+1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
 - _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
 2. In a new Terminal, execute `rosrun tractor State State.cpp`.
 - _This command starts the program that takes commands from either `/autodrive` or `/teledrive` and publishes them to `/drive`, to which the hind brain listens._
