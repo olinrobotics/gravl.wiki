@@ -1,4 +1,5 @@
-The electronics box of the tractor contains an Intel NUC, a small form factor computer that is able to run ROS.
+# Overview
+Kubo's mid-brain computer is a NUC, a small form factor computer that is able to run ROS. The NUC currently contains Kubo's highest levels of autonomous functionality.
 
 ## Connecting to the NUC
 1. To connect to the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC
