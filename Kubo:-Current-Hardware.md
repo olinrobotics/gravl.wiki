@@ -3,7 +3,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 
 ### Parts:
 - Intel NUC 5i7RYH ([reference](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC))
-- [Mini-box DCDC-NUC Power Supply](http://www.mini-box.com/DCDC-NUC)
+- Mini-box DCDC-NUC Power Supply ([reference](http://www.mini-box.com/DCDC-NUC))
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
 ### Sensors
 - Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS))
