@@ -41,9 +41,12 @@ The setup for using the Piksi Multi with drones is [here](https://support.swiftn
 
 ## Running the GPS
 ### Without Base Station
-- Power up the GPS unit
-- Plug the USB connector into your computer
-- Run `roslaunch swiftnav_ros swiftnav_ros.launch`
+- Power up the tractor
+- Plug the GPS USB connector into your computer
+- Run `roscore`
+- In a separate terminal, run `roslaunch swiftnav_ros swiftnav_ros.launch`
 - In a separate terminal, run `rostopic echo /diagnostics`
 - Drive the tractor around outside until you get a satellite fix and the GPS starts publishing data
 ### With Base Station
+- Follow Swift Navigation instructions for base station placement ([link](https://support.swiftnav.com/customer/en/portal/articles/2770372))
+- See Piksi Multi Setup above
