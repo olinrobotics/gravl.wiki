@@ -34,7 +34,7 @@ The setup process for the radios is [here](https://support.swiftnav.com/customer
 The base station radio Network ID is 849 (the last 3 digits on the base station radio module)
 
 ### Piksi Multi Setup
-The setup for the base station and the rover is [here](https://support.swiftnav.com/customer/en/portal/articles/2771177)
+To setup the system for a base station and a rover, see Swift Navigation's documentation.([link](https://support.swiftnav.com/customer/en/portal/articles/2771177))
 
 ### Piksi Multi Setup for Ardupilot
 The setup for using the Piksi Multi with drones is [here](https://support.swiftnav.com/customer/en/portal/articles/2803651-piksi-multi-ardupilot-integration-guide)
