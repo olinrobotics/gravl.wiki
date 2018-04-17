@@ -1,3 +1,4 @@
+![Hemisphere GPS](https://gnsssolutions.co.uk/wp-content/uploads/hemisphere-v103.jpg)
 ## Installation
 
 - Install the ROS nmea_navsat_driver using the following command where `<ROS version>` is the version of ROS that you are using (eg. indigo, kinetic...)
