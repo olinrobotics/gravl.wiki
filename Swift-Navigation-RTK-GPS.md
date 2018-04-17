@@ -1,4 +1,5 @@
-# Swiftnav GPS
+# Overview
+The RTK GPS is a GPS system that can operate independently or in coordination with a base station. If the unit operates independently, it is susceptible to the same error other GPS/GNSS systems have. When the unit operates in coordination with a surveyed base station, it gets significantly more accurate. For more information, see Swift Navigation's informational page. ([link](https://support.swiftnav.com/customer/en/portal/articles/2492803-understanding-gps-gnss-rtk-technology))
 
 ## Software setup
 The GPS unit has a custom communication protocol. The Swift binary protocol (SBP) library has to be installed before installing the ros driver.
