@@ -1,3 +1,4 @@
+![Intel NUC](https://images-na.ssl-images-amazon.com/images/I/41a70VMrYHL._SL500_AC_SS350_.jpg)
 # Overview
 Kubo's mid-brain computer is a NUC, a small form factor computer that is able to run ROS. The NUC currently contains Kubo's highest levels of autonomous functionality.
 
