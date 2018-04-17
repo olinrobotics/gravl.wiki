@@ -1,6 +1,12 @@
 ## Overview
 Kubo currently has two lidar units, both manufactured by Hokuyo. The Hokuyo UXM 30LX-E is a larger 190 degree sweep lidar pointing forward with mounting-adjustable angle. The Hokuyo UST-10LX is a smaller 270 degree sweep lidar pointing downward for measuring ground height.
 
+## UXM 30LX-E
+<img src="https://cdn.shopify.com/s/files/1/1222/4922/products/uxm30_photo_1024x1024.png?v=1459902206" width="200">
+
+## UST-10LX
+<img src="https://www.robotshop.com/media/files/images2/hokuyo-ust-10lx-scanning-laser-rangefinder-large.jpg" width="200">
+
 ## Links
 
 ### UXM 30LX-E
