@@ -17,6 +17,7 @@ _All measurements defined in meters or radians. Positions are (x, y, z). Heading
 - ROS Navigation Tutorials ([link](http://wiki.ros.org/navigation/Tutorials/RobotSetup))
 - ROS TF Setup Tutorial ([link](http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF))
 - robot_pose_ekf node Documentation ([link](http://wiki.ros.org/robot_pose_ekf))
+- Adding GPS to robot_pose_ekf node Tutorial ([link](http://wiki.ros.org/robot_pose_ekf/Tutorials/AddingGpsSensor))
 
 ## TF Mapping
 The point at which Kubo's base_link frame is defined is a point on the ground centered across and along the rear wheel axle. All subsequent transforms are defined off of this point. The launch file containing Kubo's full set of tf frames is `localization.launch`. ([link](https://github.com/olinrobotics/gravl/blob/master/launch/localization.launch))
