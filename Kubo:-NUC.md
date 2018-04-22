@@ -8,6 +8,7 @@ Kubo's mid-brain computer is a NUC, a small form factor computer that is able to
 3. Enter the same password as earlier
 4. Congrats! You are connected!
 5. Type `xterm` to get a terminal that is more useful
+7. For a proper shutdown, type `sudo systemctl poweroff`.
 
 ## Setting up SSH Keys
 This eliminates the need to put in a password when connecting to the NUC
