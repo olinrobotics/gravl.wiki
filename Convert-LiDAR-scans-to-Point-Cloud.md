@@ -8,4 +8,4 @@ In order to view large amounts of laser data in context, it is necessary to conc
 
 ## Running ROS Bags
 - `rosbag play 180424test1.bag --clock`
-- 
+- `rosparam set /use_sim_time true`
