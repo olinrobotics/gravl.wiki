@@ -21,7 +21,7 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 # Running Teleop System
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
 - _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
-2. In a new Terminal, execute `rosrun tractor DriveState DriveState.cpp`.
+2. In a new Terminal, execute `rosrun gravl DriveState DriveState.cpp`.
 - _This command starts the program that takes commands from either `/autodrive` or `/teledrive` and publishes them to `/drive`, to which the hind brain listens._
 3. Turn on the power to Kubo's electronics.
 4. Plug in the Tractor Teensie. Then, in a new Terminal, execute `rosrun rosserial_python serial_node.py _port:=[insert port here] baud:=115200`. Test steering and velocity actuators BEFORE moving onto the next step.
