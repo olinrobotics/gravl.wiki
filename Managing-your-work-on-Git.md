@@ -24,3 +24,6 @@ git cherry-pick c90fd66  # Copies commit c90fd66 into the current branch
 git push                 # Syncs changes on your local repo with the remote repo
 ```
 4. Make a pull request on the Github website and ask someone to review it for you.
+
+## Code Reviews
+In order for a pull request to master to be approved, you need someone to review your code. Please make sure that this is a senior member of the team who has the know-how to fully understand and check your code. If you commit is more than a trivial update or bug fix, you and your reviewer should sit down and go through the code, checking for understandable variable names, documentation in README.md files, sufficient comments, CMakeLists.txt setup, and other semantics, in order to keep master as clean as possible. Once your reviewer is satisfied with your offering, they will go onto GitHub and approve your pull request, whereupon you can merge your code into master.
