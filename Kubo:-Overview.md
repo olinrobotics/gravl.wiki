@@ -1,5 +1,5 @@
 ![Kubo head-on image](https://github.com/olinrobotics/gravl/blob/master/images/171216_tractordemo_3.jpg)
-# Overview
+## Overview
 Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using C++, ROS, and Arduino rather than LabView hardware and software.
 
 ### Documentation
@@ -36,5 +36,5 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 
 7. After estop, stop all terminals, remove steering pin, restart electronics, and reinstall steering pin. Currently, the velocity actuator does not recover from e-stop and must undergo a full system cycle to respond. <br/>
 
-*Nathan Estill last edited on 11/14/17* <br/>
-*Connor Novak last edited on 2/27/2018* <br/>
+## Links
+1. Kubota B7510 Data Page ([link](http://www.tractordata.com/farm-tractors/001/8/6/1860-kubota-b7510.html))
