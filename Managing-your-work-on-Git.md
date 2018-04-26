@@ -1,0 +1,12 @@
+## Overview
+As students join GRAVL and work on projects, they will work closely with the gravl Git repository in order to write, share, and implement code and documentation. In order to do so effectively, there are some procedures that are useful to keep in mind when doing work in Git.
+
+## Branching
+When you join GRAVL, it is best to make your own branch that you can keep your work on and develop. For instructions on doing so, see this Git tutorial: ([link](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)) <br/> For practice branching before the real thing, see this interactive online tool: ([link](https://learngitbranching.js.org/))<br/> You'll want a local version of your branch, as well as a remote version in Github. Why do you care about the remote version? For pull requests, of course!
+
+## Pull Requests
+The main branch of the gravl repository is locked from casual pushes. The branch is locked to ensure that no code is pushed to the main branch that causes it to fail a `catkin_make`. Essentially, master should **always** work. With that said, once you are confident in your work, you will want to push your work to master to make it official. To do so:
+1. Compile the ids of all of the commits containing the work you want to push. Odds are, you've been trying random things, and master doesn't need all of the extra files and changes you've made, so only list the commits that contain useful information.
+2. Make a new branch, name it something suitable for the information you are pushing to master, and connect it to the remote repository.
+3. Using cherry picking, move all of the commits you previously listed onto the new branch.
+4. Make a pull request on the github website and ask someone to review it for you.
