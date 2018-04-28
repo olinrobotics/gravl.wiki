@@ -26,7 +26,8 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 ### Actuation
 - Roboclaw 2x45A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x45A-Motor-Controller_p_26.html))
 - Lo-Cog DC Servo Gearmotor ([reference](http://www.servocomponents.com/Pittman-Gear-Motor-GM14000-series/gm14904s014-r1))
-- 4" Stroke 25 lb Thrust Linear actuator ([reference](https://www.servocity.com/hda4-2))
+- 4" Stroke 25 lb Thrust Linear Actuator ([reference](https://www.servocity.com/hda4-2))
+- 6" Stroke 35 lb Thrust Linear Actuator ([reference](https://www.progressiveautomations.com/linear-actuator-with-potentiometer))
 ### Camera
 - [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
 - [Fujifilm DF6HA-1B](http://www.fujifilmusa.com/products/optical_devices/machine-vision/1-2-15/df6ha-1b/)
