@@ -13,3 +13,11 @@ roslaunch gravl laser_to_pc.launch
 rviz
 rosbag play -l 180424test1.bag --clock
 ```
+## Troubleshooting
+1. Running roslaunch file `roslaunch gravl localization.launch` returns error: 
+
+```
+ERROR: cannot launch node of type [gravl/const_vel_tf.py]: can't locate node [const_vel_tf.py] in package [gravl]
+```
+
+Answer: ([link](https://groups.google.com/a/rethinkrobotics.com/forum/#!topic/brr-users/c7OYLnoZTc4))
