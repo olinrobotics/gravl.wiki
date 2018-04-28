@@ -4,7 +4,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 ### Parts:
 - Intel NUC 5i7RYH ([reference](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC))
 - Mini-box DCDC-NUC Power Supply ([reference](http://www.mini-box.com/DCDC-NUC))
-- [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/)
+- [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/) ([reference](https://www.bhphotovideo.com/c/product/1079060-REG/ubiquiti_networks_rocketm9_rocket_m900_wireless_access.html?ap=y&c3api=1876%2C92051677682%2C%2C&gclid=CjwKCAjwt5DXBRAtEiwAa3vyEp1ruWw4o2z6cMnt3le1lVAnFw69479TzKQgqsiPgVV22FY-pQ4thxoC0qoQAvD_BwE))
 ### Sensors
 - Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS))
 - Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR))
