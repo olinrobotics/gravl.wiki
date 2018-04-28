@@ -7,5 +7,5 @@ In order to view large amounts of laser data in context, it is necessary to conc
 - ROS Answers rosbag play ([link](https://answers.ros.org/question/217588/error-in-rosbag-play-despite-setting-use_sim_time-param/))
 
 ## Running ROS Bags
-- `rosbag play 180424test1.bag --clock`
+- `rosbag play -l 180424test1.bag --clock`
 - `rosparam set /use_sim_time true`
