@@ -5,13 +5,14 @@ Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator an
 - 2X45 RoboClaw Motor Controller
 - Linear Actuator
 - Steering Actuator
-- Steering Potentiometer <br/>
+- Steering Potentiometer
 
 ## Procedure
 ### Initial Setup of RoboClaw
 1. Check that stall current of motors can be handled by RoboClaw
   - Stall current of velocity actuator: 15A
   - Stall current of steering actuator: 44.4A
+  - Stall current of hitch actuator: 5A
   - Peak current (per channel) of 2X45 RoboClaw: 60A
 
 2. Install Ion Studio from ION Motion Control website Downloads page ([link](http://www.ionmc.com/downloads))
@@ -27,6 +28,7 @@ Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator an
 1. Choose resistors for potentiometers in actuators (see p. 81 of RoboClaw User Manual) ([link](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf))
   - **10K Velocity Potentiometer**: In-line resistor value 15K
   - **10K Steering Potentiometer**: In-line resistor value 15K
+  - **10K Hitch Potentiometer**: In-line resistor value 15K
 
 2. Solder resistors in-line with 5VDC POT line (see next step for identification tables)
 3. Plug encoders and motors into RoboClaw as shown on p. 81 of RoboClaw User Manual
@@ -53,6 +55,13 @@ Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator an
 | Color   | YEL | RED  | BRN |
 |---------|-----|------|-----|
 | Purpose | SIG | 5VDC | GND |
+
+  - **Hitch Actuator Wires**:
+
+| Color   | BLUE | WHITE    | YELLOW  | BLK     | RED       |
+|---------|------|----------|---------|---------|-----------|
+| Purpose | SIG  | 5VDC POT | POT GND | ACT GND | 12VDC ACT |
+
 
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_RoboClawDocs_1.jpeg" height="200">
 <img src="https://github.com/olinrobotics/tractor/blob/master/images/170808_VelocityPotDocs_1%20(1).jpeg" height="200">
