@@ -24,7 +24,7 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 2. In a new Terminal, execute `rosrun gravl DriveState DriveState.cpp`.
 - _This command starts the program that takes commands from either `/autodrive` or `/teledrive` and publishes them to `/drive`, to which the hind brain listens._
 3. Turn on the power to Kubo's electronics.
-4. Plug in the Tractor Teensie. Then, in a new Terminal, execute `rosrun rosserial_python serial_node.py _port:=[insert port here] baud:=115200`. Test steering and velocity actuators BEFORE moving onto the next step.
+4. Plug in the Tractor Teensie. Then, in a new Terminal, execute `rosrun rosserial_python serial_node.py _port:=[insert port here] _baud:=115200`. Test steering and velocity actuators BEFORE moving onto the next step.
 - _Example port: `/dev/ttyACM0`. Use Arduino IDE to see to which port the Teensy has connected._
 - _This command connects to the Teensie via rosserial. The port (usually in the form /dev/ttyACM#) can be found through the Arduino IDE by selecting "Tools", then mousing over "Ports". This command also specifies the baud rate of the connection._
 5. Turn Kubo's wheels to the straight position and install the steering column pin; Attach the actuator clip to the velocity pedal.
