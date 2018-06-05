@@ -10,7 +10,7 @@ This page details the process for generating a model for use in Rviz to represen
 Read about and download Solidworks URDF Exporter Plugin here ([link](http://wiki.ros.org/sw_urdf_exporter))
 ## Process
 1. __Solidworks Model & URDF File__<br/>
-Create the simplest CAD model possible and generate a urdf file following the urdf plugin tutorials. ([link](http://wiki.ros.org/sw_urdf_exporter/Tutorials))
+Create the simplest CAD model possible and generate a urdf file following the urdf plugin tutorials. ([link](http://wiki.ros.org/sw_urdf_exporter/Tutorials)) Also helpful to read the ROS tutorials on hand-generating URDF files, but don't do this yourself! ([link](http://wiki.ros.org/urdf/Tutorials/Building%20a%20Visual%20Robot%20Model%20with%20URDF%20from%20Scratch))
 2. __
 
 ## Troubleshooting
