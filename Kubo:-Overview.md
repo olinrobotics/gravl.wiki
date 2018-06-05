@@ -38,3 +38,4 @@ Kubo is a Kubota tractor being developed as the first large Olin unmanned ground
 
 ## Links
 1. Kubota B7510 Data Page ([link](http://www.tractordata.com/farm-tractors/001/8/6/1860-kubota-b7510.html))
+2. How to Read Tire Sizes ([link](http://www.millertire.com/faqs/))
