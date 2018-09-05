@@ -1,5 +1,6 @@
 # Overview
 The docker image is a way to build our code on a clean platform, and then run it on the tractor.
+This allows you to write your code and test it in an easy manner.
 
 # Usage
 - build the image `docker build -t gravl <your_gravl_project`.
