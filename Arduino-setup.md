@@ -27,7 +27,7 @@ chmod +x TeensyduinoInstall.linux64
 ./TeensyduinoInstall.linux64
 ```
 4. Upon being asked the location for install, select your newly installed arduino folder /opt/arduino-#.#.#:
-5. Go into teensy_patch and copy the resulting files into /opt/<arduino>/hardware/teensy/avr/cores/teensy3/
+5. Go into teensy_patch (a folder in the gravl repository) and copy the resulting files into /opt/<arduino>/hardware/teensy/avr/cores/teensy3/
 ```
 cd catkin_ws/src/gravl/teensy_patch
 cp * /opt/arduino-#.#.#/hardware/teensy/avr/cores/teensy3/
@@ -84,4 +84,6 @@ rosrun rosserial_arduino make_libraries.py .
 ```
 
 ## Troubleshooting
-[TODO]
+ERROR: Upon running Arduino IDE Step 3, got repeats of error: <br/>
+ `touch: cannot touch '/home/cnovak/.local/share/icons/hicolor/.xdg-icon-resource-dummy': No such file or directory` <br/>
+IDE works fine, not sure if this error is important.
