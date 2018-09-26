@@ -34,8 +34,8 @@ Kubo currently has two lidar units, both manufactured by Hokuyo. The Hokuyo UXM 
 Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/urg_node))
 
 2 Add a wired connection to your computer, name it something related, and change the settings so that they match the image below: <br/>
-![Lidar Network Image](https://github.com/olinrobotics/tractor/blob/master/images/171004_LidarDocImage_1.png)
-  - Make sure the address you choose for your wired connection isn't the same as that of the LiDAR unit
+![Lidar Network Image](https://github.com/olinrobotics/tractor/blob/master/images/FrontLidarConfig.png)
+  - The address has to have the same 3rd number as the Lidar's address, but a different 4th number
 
 3. Plug in Lidar Ethernet cable and connect using connection created in Step 2.
 
@@ -44,8 +44,17 @@ Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/ur
 The IP address of the Lidar should be 192.168.1.10
 
 ### UST 10-LX
-1. Follow steps 1-3 for the UXM 30LX-E model
-2. Open a new Terminal and run `roscore`, then in a new Terminal, connect to the LiDAR by running `rosrun urg_node urg_node _ip_address:="192.168.0.4"`
+1 Install the ROS urg-node using the following command where `<ROS version>` is the version of ROS that you are using (eg. indigo, kinetic...): <br/>
+`sudo apt-get install ros-<ROS version>-urg-node` <br/>
+Urg-node documentation is located on the ROS wiki ([link](http://wiki.ros.org/urg_node))
+
+2 Add a wired connection to your computer, name it something related, and change the settings so that they match the image below: <br/>
+![Lidar Network Image](https://github.com/olinrobotics/tractor/blob/master/images/DownLidarConfig.png)
+  - The address has to have the same 3rd number as the Lidar's address, but a different 4th number
+
+3. Plug in Lidar Ethernet cable and connect using connection created in Step 2.
+
+4. Open a new Terminal and run `roscore`, then in a new Terminal, connect to the LiDAR by running `rosrun urg_node urg_node _ip_address:="192.168.0.4"`
 
  The IP address of the Lidar should be 192.168.0.4
 
