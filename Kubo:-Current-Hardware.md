@@ -12,7 +12,9 @@ Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 - PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU))
 - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
 - Calt 1000mm Pull Cable Encoder ([reference](https://www.amazon.com/1000mm-stroke-encoder-Pushpull-Output/dp/B01EA6S9D4/ref=sr_1_1?ie=UTF8&qid=1520797999&sr=8-1)) ([reference](http://www.china-encoder.com/product_detail/productId=83.html))
--DFROBOT URM06-Analog Ultrasonic ([reference]https://www.dfrobot.com/product-1034.html)([reference]https://www.dfrobot.com/wiki/index.php/URM06-ANALOG_Ultrasonic_SKU:SEN0152)
+- DFROBOT URM06-Analog Ultrasonic Range Finder([Reference](https://www.dfrobot.com/product-1034.html))([Reference](https://www.dfrobot.com/wiki/index.php/URM06-ANALOG_Ultrasonic_SKU:SEN0152))
+
+
 ### Power
   - V-Infinity VHK200W-Q24-S12 Voltage Regulator ([reference](http://www.cui.com/product/resource/vhk200w.pdf))
   - Blue Sea Systems Battery Switch ([reference](https://www.bluesea.com/products/products/5511e/e-Series_Dual_Circuit_Plus_Battery_Switch/featured))
