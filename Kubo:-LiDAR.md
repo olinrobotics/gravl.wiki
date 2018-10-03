@@ -69,3 +69,5 @@ Onshape CAD for mount ([link](https://cad.onshape.com/documents/c21e463bdceaf366
   - 2x 1/4 x 28 in Phillips-head bolts
   - 2x Appropriate nuts
   - 2x 12mm M3 Screws
+### Lidar Data
+- Based upon 1 data set, the ground seems to have an incline. It could be a problem with the LIDAR or code, or the ground could have been slanted.
