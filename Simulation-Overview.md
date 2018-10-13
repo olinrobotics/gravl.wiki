@@ -27,4 +27,4 @@ Cons:
 [Source](https://github.com/trainman419/ackermann_vehicle-1)
 
 ## Other Resources
-[Autonomous Vehicle Bag Data](https://github.com/CPFL/Autoware)
+[Open Source Self-Driving](https://github.com/CPFL/Autoware): Contains lots of self-driving modules and bag data
