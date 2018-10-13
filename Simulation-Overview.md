@@ -25,3 +25,6 @@ Cons:
 
 [Informative Blog Post](http://ros-developer.com/2017/11/09/ackermann-steering-car-robot-model-with-simulation-in-gazebo/)
 [Source](https://github.com/trainman419/ackermann_vehicle-1)
+
+### Other Resources
+[Autonomous Vehicle Bag Data](https://github.com/CPFL/Autoware)
