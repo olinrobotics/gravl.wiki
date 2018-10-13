@@ -1,7 +1,7 @@
 ## Overview
 
 ## Lidar
-![Depiction of LIDAR code Variables](https://github.com/olinrobotics/gravl/blob/master/images/LidarCodeVar.jpg)
+![Depiction of LIDAR code Variables](https://photos.google.com/search/_tra_/photo/AF1QipMku_I9KFh_oerXjD-NKnz4RFJqCTrVLt1R5IXQ)
 
 ## IMU
 The IMU safety mechanism is orientation based.
