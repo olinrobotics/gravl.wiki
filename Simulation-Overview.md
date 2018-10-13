@@ -28,3 +28,4 @@ Cons:
 
 ## Other Resources
 [Open Source Self-Driving](https://github.com/CPFL/Autoware): Contains lots of self-driving modules and bag data
+[Simple Gazebo Tutorial](http://gazebosim.org/tutorials?tut=build_robot)
