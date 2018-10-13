@@ -1,1 +1,27 @@
-Options Explored:
+### Original plan: 
+To find a working simulation with everything prebuilt then building a model of the tractor closely based on it
+### Options Explored:
+#### Erle Rover
+Erle Rover is a well-documented platform typically used for learning ROS and Gazebo. 
+
+Pros:
+- Sensors (camera, lidar) are already integrated
+- Has ackermann steering
+- Well documented with people actively maintaining the project
+
+Cons:
+- Lots of dependencies and large overhead to get one thing working
+- Uses a different distro of ROS, wouldn't build successfully on ROS Kinetic after several attempts
+[Erle-Rover Reference](http://docs.erlerobotics.com/simulation/vehicles/erle_rover/tutorial_1)
+
+#### Ackermann Steering Simulation
+This is a sample ROS package for simulating a vehicle with Ackermann steering
+Pros:
+- Working ackermann drive simulation
+- Simple and easy to understand - few unnecessary dependencies/files
+
+Cons:
+- Tweaking any parameter causes simulation to break
+
+[Informative Blog Post](http://ros-developer.com/2017/11/09/ackermann-steering-car-robot-model-with-simulation-in-gazebo/)
+[Source](https://github.com/trainman419/ackermann_vehicle-1)
