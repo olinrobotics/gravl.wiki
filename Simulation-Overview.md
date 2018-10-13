@@ -35,3 +35,5 @@ Cons:
 [Gazebo Plugin For Ackermann Steering](http://wiki.ros.org/steer_bot_hardware_gazebo)
 
 [Controller for Ackermann Steering](http://wiki.ros.org/steer_drive_controller)
+
+[Another Controller for Ackermann Steering](https://github.com/easymov/ackermann_controller)
