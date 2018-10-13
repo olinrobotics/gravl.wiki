@@ -24,8 +24,14 @@ Cons:
 - Tweaking any parameter causes simulation to break
 
 [Informative Blog Post](http://ros-developer.com/2017/11/09/ackermann-steering-car-robot-model-with-simulation-in-gazebo/)
+
 [Source](https://github.com/trainman419/ackermann_vehicle-1)
 
 ## Other Resources
 [Open Source Self-Driving](https://github.com/CPFL/Autoware): Contains lots of self-driving modules and bag data
-[Simple Gazebo Tutorial](http://gazebosim.org/tutorials?tut=build_robot)
+
+[Simple Gazebo Tutorial](http://gazebosim.org/tutorials?tut=build_robot): Contains tutorials for making a simple robot platform that moves
+
+[Gazebo Plugin For Ackermann Steering](http://wiki.ros.org/steer_bot_hardware_gazebo)
+
+[Controller for Ackermann Steering](http://wiki.ros.org/steer_drive_controller)
