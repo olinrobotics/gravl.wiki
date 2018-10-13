@@ -1,6 +1,6 @@
-### Original plan: 
+## Original plan: 
 To find a working simulation with everything prebuilt then building a model of the tractor closely based on it
-### Options Explored:
+## Options Explored:
 #### Erle Rover
 Erle Rover is a well-documented platform typically used for learning ROS and Gazebo. 
 
@@ -26,5 +26,5 @@ Cons:
 [Informative Blog Post](http://ros-developer.com/2017/11/09/ackermann-steering-car-robot-model-with-simulation-in-gazebo/)
 [Source](https://github.com/trainman419/ackermann_vehicle-1)
 
-### Other Resources
+## Other Resources
 [Autonomous Vehicle Bag Data](https://github.com/CPFL/Autoware)
