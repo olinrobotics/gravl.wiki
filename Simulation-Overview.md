@@ -37,3 +37,5 @@ Cons:
 [Controller for Ackermann Steering](http://wiki.ros.org/steer_drive_controller)
 
 [Another Controller for Ackermann Steering](https://github.com/easymov/ackermann_controller)
+
+[Xacro to URDF explained](http://wiki.ros.org/urdf/Tutorials/Using%20Xacro%20to%20Clean%20Up%20a%20URDF%20File)
