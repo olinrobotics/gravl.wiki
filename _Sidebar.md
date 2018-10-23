@@ -11,7 +11,7 @@
 - [SnowCat: Autonomous Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)
 - [RockCrawler: Autonomous RockCrawler](https://github.com/olinrobotics/tractor/wiki/RockCrawler:-Overview)
 ### Electronics
-- [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Kubo:-Roboclaw-Setup)
+- [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller#Overview)
 - [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-setup)
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)
 ### Simulation
