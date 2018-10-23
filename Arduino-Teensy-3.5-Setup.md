@@ -1,7 +1,7 @@
 <img src="https://cdn.sparkfun.com/r/500-500/assets/parts/1/1/8/9/6/14056-01.jpg" width=350>
 
 ## Introduction
-[TODO]
+GRAVL uses the Arduino Teensy 3.5 as the tractor's hindbrain. This choice was made because the Teensy is much faster than a convential arduino, has more storage space, and has multiple hardware serial ports. It requires a special setup to interface with the Arduino development environment. Although there are newer versions of the Teensy, they typically run on 3.2 volts, making them easy to fry. the 3.5 runs off of 5v, and is a bit more resilient to wiring accidents.
 
 ## Setting up Arduino IDE
 1. Download Linux version of the [Arduino IDE](https://www.arduino.cc/en/main/software)
