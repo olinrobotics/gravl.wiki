@@ -1,11 +1,11 @@
 # Table of Contents
-1. [__Overview__](#Overview)
-2. [__Documentation__](#Documentation)
-3. [__Wiring__](#Wiring)
-4. [__Configuring__](#Configuring)
-5. [__Programming__](#Programming) <br/>
-  a. [Encoders](#Encoders) <br/>
-  b. [Buffer](#Buffer)
+1. [__Overview__](#overview)
+2. [__Documentation__](#documentation)
+3. [__Wiring__](#wiring)
+4. [__Configuring__](#configuring)
+5. [__Programming__](#programming) <br/>
+  a. [Encoders](#encoders) <br/>
+  b. [Buffer](#buffer)
 6. [__Example__](../wiki/Kubo:-Roboclaw-Setup)
 
 # Overview
