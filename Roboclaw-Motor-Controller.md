@@ -1,3 +1,5 @@
+<img src="https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/u/s/usb-roboclaw-2x30a-brushed-dc-motor-controller_2.jpg" width="350">
+
 # Table of Contents
 1. [__Overview__](#overview)
 2. [__Documentation__](#documentation)
