@@ -9,4 +9,4 @@ For a video introduction to the Olin Robotics Lab, see "An Introduction to the O
 
 For some examples of previous robotic work performed by the lab, see "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) and "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
 
-For more information, continue browsing this wiki, or contact project leader Carl Moser at carl.moser@students.olin.edu or Connor Novak at connor@students.olin.edu.
+For more information, continue browsing this wiki, or contact project leader Connor Novak at connor@students.olin.edu.
