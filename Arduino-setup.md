@@ -1,3 +1,5 @@
+<img src="https://cdn.sparkfun.com/r/500-500/assets/parts/1/1/8/9/6/14056-01.jpg" width=350>
+
 ## Introduction
 [TODO]
 
