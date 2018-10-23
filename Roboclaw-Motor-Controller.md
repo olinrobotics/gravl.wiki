@@ -1,0 +1,43 @@
+# Table of Contents
+1. [__Overview__](#Overview)
+2. [__Documentation__](#Documentation)
+3. [__Wiring__](#Wiring)
+4. [__Configuring__](#Configuring)
+5. [__Programming__](#Programming) <br/>
+  a. [Encoders](#Encoders) <br/>
+  b. [Buffer](#Buffer)
+6. [__Example__](../wiki/Kubo:-Roboclaw-Setup)
+
+# Overview
+The Roboclaw is a motor controller intended for varied and scaled control of motors at varied scales. GRAVL uses Roboclaws because they are available in numerous sizes and current load ratings, allowing a standardized motor controller for both small and large vehicles. These motor controllers have a number of useful features, including tune-able internal PID loops and an Arduino API library.
+
+# Documentation
+- RoboClaw User Manual: [(link)](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf)
+  - *Instructions for wiring, configuring, and programming RoboClaws*
+- RoboClaw Downloads Page: [(link)](http://www.basicmicro.com/downloads)
+  - *Links to datasheets, API libraries, CAD, Drivers, etc.*
+
+# Wiring
+
+# Configuring
+
+# Programming
+
+### Encoders
+In the past, RoboClaws used by GRAVL have experienced difficulty with the ReadEncM1 and ReadEncM2 functions. While the functions throw no errors and return values, they have been shown to be unreliable. It is better to use the ReadEncoders function, as shown below:
+```
+uint32_t reading1, reading2;
+bool valid;
+valid = roboclaw.ReadEncoders(ADDRESS, reading1, reading2);
+```
+
+### Buffer
+The RoboClaw has a buffer for each motor channel that stores commands to execute sequentially. This buffer can cause large lag issues if your controller sends commands faster than the RoboClaw can execute them. Particularly with linear actuators, which move very slowly, sending messages that move the motor through the extent of it's actuation range repeatedly quickly bog down the system. 
+To set highest priority to the most recent command received, pass a '1' for the Buffer argument in a given motor command: <br/>
+`roboclaw.SpeedAccelDeccelPositionM1(ADDRESS, ACCEL, SPEED, DECCEL, POSITION, 1);`
+
+If you do keep the buffer, you will want to monitor it to prevent possible runaway states that induce too much lag for your system to handle. Use the ReadBuffers function as shown:
+```
+uint32_t buffer1, buffer2;
+roboclaw.ReadBuffers(RC1_ADDRESS, buffer1, buffer2);
+```
