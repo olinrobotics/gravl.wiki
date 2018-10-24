@@ -1,17 +1,28 @@
-### Overview
+## Overview
 Documentation of autonomous hardware mounted on Kubo as of 18/02/25.
 
-### Parts:
+## Parts:
 - Intel NUC 5i7RYH ([reference](https://www-ssl.intel.com/content/www/us/en/products/boards-kits/nuc/kits/nuc5i7ryh.html)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC))
+
 - Mini-box DCDC-NUC Power Supply ([reference](http://www.mini-box.com/DCDC-NUC))
+
 - [Ubiquiti Rocket M900](https://www.ubnt.com/airmax/rocketm/) ([reference](https://www.bhphotovideo.com/c/product/1079060-REG/ubiquiti_networks_rocketm9_rocket_m900_wireless_access.html?ap=y&c3api=1876%2C92051677682%2C%2C&gclid=CjwKCAjwt5DXBRAtEiwAa3vyEp1ruWw4o2z6cMnt3le1lVAnFw69479TzKQgqsiPgVV22FY-pQ4thxoC0qoQAvD_BwE))
-### Sensors
+
+## Sensors
 - Hemisphere Vector V103 GPS ([reference](https://hemispheregnss.com/Products/Products/Position-Heading/vector-v103e284a2-and-v113e284a2-gps-compasses-96)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS))
+
 - Hokuyo UXM-30LX-E Lidar ([reference](https://www.hokuyo-aut.jp/search/single.php?serial=171)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR))
+
 - Swift Navigation RTK GPS ([reference](https://www.swiftnav.com/piksi-multi-evaluation-kits))([documentation](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS))
-- PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU))
+
+- PhidgetSpatial Precision High Resolution IMU ([reference](https://www.phidgets.com/?tier=3&catid=10&pcid=8&prodid=1038)) ([documentation](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU))  
+
+<img src="https://static4.tme.eu//products_pics/f/b/f/fbf189381cc543c8c8aa5d7e981d8093/386864.jpg" width="100"> <br/>
+
 - Vishay Spectrol Precision Potentiometer 10K 534-11102 [reference](http://www.vishay.com/docs/57065/533534.pdf))
+
 - Calt 1000mm Pull Cable Encoder ([reference](https://www.amazon.com/1000mm-stroke-encoder-Pushpull-Output/dp/B01EA6S9D4/ref=sr_1_1?ie=UTF8&qid=1520797999&sr=8-1)) ([reference](http://www.china-encoder.com/product_detail/productId=83.html))
+
 - DFROBOT URM06-Analog Ultrasonic Range Finder([Reference](https://www.dfrobot.com/product-1034.html))([Reference](https://www.dfrobot.com/wiki/index.php/URM06-ANALOG_Ultrasonic_SKU:SEN0152))
 
 
