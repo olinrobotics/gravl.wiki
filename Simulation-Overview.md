@@ -39,3 +39,5 @@ Cons:
 [Another Controller for Ackermann Steering](https://github.com/easymov/ackermann_controller)
 
 [Xacro to URDF explained](http://wiki.ros.org/urdf/Tutorials/Using%20Xacro%20to%20Clean%20Up%20a%20URDF%20File)
+
+[Adding lidar and camera to bot with xacro](https://www.youtube.com/watch?v=EZ3MYf24c6Y)
