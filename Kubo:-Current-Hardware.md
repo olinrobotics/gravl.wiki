@@ -103,6 +103,8 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 
 <img src="https://assets.alliedelec.com/f_auto,c_scale,w_200,d_no_image.png/70050453.jpg" width=150> <br/>
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
+https://www.amazon.com/Operators-Manual-Canister-3-1-Diameter/dp/B00FH7NRPG
+
 
 *Carl Moser last edited on 17/06/28* <br/>
 *Connor Novak last edited on 18/02/25* <br/>
