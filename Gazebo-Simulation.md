@@ -48,4 +48,4 @@ Cons:
 + switch over to official plugin from ackermann_controller script (we're currently missing odom)
 
 ## Known Dependencies:
-https://github.com/tu-darmstadt-ros-pkg/hector_gazebo
+https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
