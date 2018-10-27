@@ -42,5 +42,7 @@ Cons:
 
 [Adding lidar and camera to bot with xacro](https://www.youtube.com/watch?v=EZ3MYf24c6Y)
 
+[Good examples for different sensors](https://github.com/qboticslabs/ros_robotics_projects/blob/master/chapter_10_codes/sensor_sim_gazebo/urdf/laser.xacro)
+
 ## To Do:
 + switch over to official plugin from ackermann_controller script (we're currently missing odom)
