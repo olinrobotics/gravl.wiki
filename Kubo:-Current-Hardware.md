@@ -47,13 +47,21 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 
 <img src="https://newcontent.westmarine.com/content/images/catalog/large/6557466_LRG.06092018103007.jpg" width=150> <br/>
   - Blue Sea Systems Fuse Block ([reference](http://shop.pkys.com/Blue-Sea-5025-ST-Blade-Fuse-Block-with-6-Circuits_p_1619.html?gclid=Cj0KCQiAzrTUBRCnARIsAL0mqcymHt2HMSdyTbfcplEWW6M2vWShifxO7QNZ73vAnHyCt7FCQdWd0cIaAnwBEALw_wcB))
-  - BACO E-Stop ([reference](http://www.baco-international.com/sites/all/images/files/E_Stops.pdf))
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWVuzpAuZ_3jSiI-Jqop-8l9sGVEARh-nKKFlPHJ_BSMCVKLiD" width=150> <br/>
+  - BACO Mushroom Head Stay-put Estop ([reference](http://www.baco-international.com/sites/all/images/files/E_Stops.pdf))
+
+<img src="https://a.pololu-files.com/picture/0J5851.600x480.jpg?d7ecfd2d1dd922f537ce44c02e13305b" width=150> <br/>
   - [5V 5A Step Down Voltage Regulator](https://www.pololu.com/product/2851/specs)
+
+<img src="https://cdn.solarbotics.com/products/photos/a17920c511c2a41e109d2dd3608f669c/50225-top-img_3262.JPG?w=800" width=150> <br/>
   - [AnyVolt Micro - Dimension Engineering](https://www.dimensionengineering.com/products/anyvolt-micro)
 
 ### Hindbrain
+
 <img src="https://cdn.sparkfun.com/r/500-500/assets/parts/1/1/8/9/6/14056-01.jpg" width=125> <br/>
 - Teensy 3.5 ([reference](https://www.pjrc.com/store/teensy35.html))
+
 ### Actuation
 
 <img src="http://www.basicmicro.com/thumbnail.asp?file=assets/images/MC30_RIGHT_SML.jpg&maxx=800&maxy=0" width="125"> <br/>
@@ -69,15 +77,31 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 - 6" Stroke 35 lb Thrust Linear Actuator ([reference](https://www.progressiveautomations.com/linear-actuator-with-potentiometer))([documentation](https://www.progressiveautomations.com/media/catalog/pdf/Linear_Actuator_with_Potentiometer_PA-14P.pdf))
 
 ### Camera
+
+<img src="https://telescopes.net/store/media/extendware/ewimageopt/media/inline/b5/5/point-grey-flea3-13mp-color-usb-30-sony-imx035-camera-aa1.jpg" width=150> <br/>
 - [Point Grey Blackfly 13S2C-CS](https://www.ptgrey.com/blackfly-13-mp-color-usb3-vision-sony-icx445)
+
+<img src="https://security-img.scdn6.secure.raxcdn.com/products/400/fujinon-tf8da-8b-cctv-camera-lens.jpg" width=150> <br/>
 - [Fujifilm DF6HA-1B](http://www.fujifilmusa.com/products/optical_devices/machine-vision/1-2-15/df6ha-1b/)
 ### Thermal Camera
+
+<img src="https://www.flir.com/globalassets/imported-assets/image/vue-vuepro.png" width=150> <br/>
 - [FLIR VUE 436-0012-00](http://www.flir.com/suas/vue/)
+
+<img src="https://i.ebayimg.com/images/g/yf8AAOSwogpaVSHJ/s-l300.jpg" width=150> <br/>
 - [Diamond VC500](http://www.diamondmm.com/diamond-vc500-one-touch-video-capture-edit-stream.html)
 ### Deprecated
+
+<img src="https://cdn.solarbotics.com/products/photos/eb8e9504c78d38bd0ebcc77dc72360d0/50120-top-dscn0619.jpg?w=800" width=150> <br/>
   - Sabertooth 2x25 Motor Controller ([reference](https://www.dimensionengineering.com/products/sabertooth2x25))
+
+<img src="https://a.pololu-files.com/picture/0J5113.1200.jpg?daed0d89d068708b2063acf2fbba55fb" width=150> <br/>
   - Roboclaw 2x15A Motor Controller ([reference](http://www.ionmc.com/RoboClaw-2x15A-Motor-Controller_p_10.html))
+
+<img src="https://www.mouser.com/images/bourns/images/inhouse_3590s2103l_t.jpg" width=150> <br/>
   - Bourns Precision Steering Potentiometer ([reference](http://www.mouser.com/ProductDetail/Bourns/3590S-2-502L/?qs=JZ1tlzCDhS47cLqw8eUQ3w%3D%3D))
+
+<img src="https://assets.alliedelec.com/f_auto,c_scale,w_200,d_no_image.png/70050453.jpg" width=150> <br/>
   - [Pittman GM14904S015-R1 Brushed Gearmotor ([reference](http://www.alliedelec.com/pittman-gm14904s015-r1/70050453/))
 
 *Carl Moser last edited on 17/06/28* <br/>
