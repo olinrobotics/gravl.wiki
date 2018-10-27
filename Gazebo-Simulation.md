@@ -41,3 +41,6 @@ Cons:
 [Xacro to URDF explained](http://wiki.ros.org/urdf/Tutorials/Using%20Xacro%20to%20Clean%20Up%20a%20URDF%20File)
 
 [Adding lidar and camera to bot with xacro](https://www.youtube.com/watch?v=EZ3MYf24c6Y)
+
+## To Do:
++ switch over to official plugin from ackermann_controller script (we're currently missing odom)
