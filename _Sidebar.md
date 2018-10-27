@@ -15,7 +15,7 @@
 - [RockCrawler: Autonomous RockCrawler](https://github.com/olinrobotics/tractor/wiki/RockCrawler:-Overview)
 ### Electronics
 - [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller#Overview)
-- [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-setup)
+- [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)
 ### Simulation
 - [Simulation Overview](https://github.com/olinrobotics/gravl/wiki/Simulation-Overview)
