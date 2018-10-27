@@ -18,4 +18,4 @@
 - [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)
 ### Simulation
-- [Simulation Overview](https://github.com/olinrobotics/gravl/wiki/Simulation-Overview)
+- [Simulation Overview](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)
