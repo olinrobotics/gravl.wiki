@@ -2,26 +2,23 @@
 ## Overview
 Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using C++, ROS, and Arduino rather than LabView hardware and software.
 
-### Platform Characteristics
-- Max Steering Angle: 30 degrees
-
-### Documentation
-- Ackermann Steering: Overview of Ackermann steering and explanation of corresponding ROS data type ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
+## Documentation
+#### Ackermann Steering: Overview of Ackermann steering and explanation of corresponding ROS data type ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
 - Hardware: List of the current navigational units, computational platforms, sensors, and other electrical hardware currently installed on Kubo as part of its autonomous system. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Current-Hardware))
 - NUC: Documentation on Kubo's mid-brain, its interface, and how to use it. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-NUC))
 - Roboclaw Setup: Steps taken to set up Roboclaw Motor Controller for Kubo hind-brain ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Roboclaw-Setup))
 - TF Transforms: Documentation of coordinate frames and references for Kubo and its sensors. ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-Transforms))
 
-### Missions
+## Missions
 - **IMPACT-HCP**: Developing an autonomous supply chain for the army's front-line using autonomous ground and air vehicles to transport goods.
 - **Target Tracking**: Kubo follows a set distance behind a moving object, rejecting disturbances and stopping when the object stops. Can be used to follow people or other vehicles.
 - **Road Repair**: Kubo uses an autonomously controlled box blade and grading blade to repair a weather-damaged or erosion-damaged road template. ([documentation](https://github.com/olinrobotics/gravl/wiki/Research:-Autonomous-Road-Repair))
 
-### Robot Behaviors
+## Robot Behaviors
 - **GPS Waypoint Navigation**: Uses GPS data from robot to publish heading and velocity commands to navigate robot to pre-selected waypoints
 - **LiDar Obstacle Avoidance** Uses LiDar data from Hokuyo to publish change in steering to avoid obstacles. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-LiDar))
 
-# Running Teleop System
+## Running Teleop System
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
 - _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
 2. In a new Terminal, execute `rosrun gravl DriveState DriveState.cpp`.
