@@ -8,6 +8,9 @@
 - [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
 ### Platforms
 - [Kubo: Autonomous Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)
+  - [Hardware](https://github.com/olinrobotics/gravl/wiki/Kubo:-Current-Hardware)
+  - [Electrical]()
+  - [Software]()
 - [SnowCat: Autonomous Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)
 - [RockCrawler: Autonomous RockCrawler](https://github.com/olinrobotics/tractor/wiki/RockCrawler:-Overview)
 ### Electronics
