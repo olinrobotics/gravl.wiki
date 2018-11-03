@@ -34,7 +34,7 @@ Right max: 30 degrees
 5. Turn Kubo's wheels to the straight position and install the steering column pin; Attach the actuator clip to the velocity pedal.
 6. Release the brakes; Verify that velocity pedal is released; Start the engine.
 
-| **Control**  | L. Joy Vert| R. Joy Horiz |     B Btn     |   A Btn     |
+| **Control**  | L. Joy Vert| R. Joy Horiz |    B Button   |  A Button   |
 |--------------|------------|--------------|---------------|-------------|
 | **Function** | Vel. Pedal |    Steer     | E-Stop Toggle | Auto Toggle |
 
