@@ -34,9 +34,9 @@ Right max: 30 degrees
 5. Turn Kubo's wheels to the straight position and install the steering column pin; Attach the actuator clip to the velocity pedal.
 6. Release the brakes; Verify that velocity pedal is released; Start the engine.
 
-| **Control**  | L. Joy     | R. Joy | B Btn  | A Btn    | L. Bump   | R. Bump     |
-|--------------|------------|--------|--------|----------|-----------|-------------|
-| **Function** | Vel. Pedal | Steer  | E-Stop | Activate | Auto Mode | Teleop Mode |
+| **Control**  | L. Joy Vert| R. Joy Horiz |     B Btn     |   A Btn     |
+|--------------|------------|--------------|---------------|-------------|
+| **Function** | Vel. Pedal |    Steer     | E-Stop Toggle | Auto Toggle |
 
 7. After estop, stop all terminals, remove steering pin, restart electronics, and reinstall steering pin. Currently, the velocity actuator does not recover from e-stop and must undergo a full system cycle to respond. <br/>
 
