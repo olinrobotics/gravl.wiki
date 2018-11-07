@@ -27,3 +27,18 @@ Tractor velocity actuator does not move when signals are sent
 - **R6:** Relay pins unplugged; re-hot glued and zip-tied wires to prevent sliding out through casings. Connectivity checks on both signal wires nominal
 - **T7:** Upload simple example code to Teensie; verify that commands are being sent to the RoboClaw
 - **R7:** 
+
+### Error 3: 
+Tractor does not start upon pushing down the clutch and turning the key.
+- **Further Info:** turning key to on position lights up dash and switches two relays.
+- **T1:** Check if battery is charged
+- **R1:** Battery is at 12.5 V
+- **T2:** Check if starter is powered
+- **R2:** Starter has 12.5 V at lugs
+- **T3:** Check if starter is receiving signal from starter
+- **R3:** Starter is not receiving signal
+- **T4:** Short starter signal pin to power with clutch pressed and starter turned
+- **R4:** Tractor starts with starter turned, not with starter not turned
+- **T5:** Checked manual; returned PTO lever to proper position
+- **R5:** Tractor worked properly
+#### Solution: Check manual; ensure PTO lever is in neutral
