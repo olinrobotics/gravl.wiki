@@ -1,10 +1,17 @@
-## Install Ubuntu
-**If you have an Ubuntu stick, skip these instructions.**
+## Install Ubuntu - Tutorial with pictures here: ([link](https://drive.google.com/open?id=1HbHwX07CvmeAqpGupTOpLBbR2Ibs6CeA))
+**If you have an Ubuntu stick, skip these instructions**
 How to make an Ubuntu stick:
 + Install Ubuntu disk image from this website ([link](https://www.ubuntu.com/download/desktop))
 + Download rufus from this website ([link](https://rufus.ie/en_IE.html))
++ Use rufus to make a bootable drive from the disk image
 
-http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+**If you have an Ubuntu stick, start here!**
++ Shut down your computer
++ Plug in the bootable drive
++ Power up your computer
++ As it powers up, hit F12 repeatedly until the boot menu pops up
++ Choose the option that looks like your bootable drive
++ Follow the prompts - **Note: BE CAREFUL NOT TO WIPE YOUR WINDOWS PARTITION!**
 
 ## Install ROS Kinetic
 These instructions are based on the ones at this link. If issues arise, see this link for details: http://wiki.ros.org/kinetic/Installation/Ubuntu
@@ -21,7 +28,10 @@ source ~/.bashrc
 sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential
 ```
 
-## http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+## Set Up a Catkin Workspace
+For now, don't worry too much about what a catkin workspace is. Just think of it as a directory where all your ROS related things will live.
+
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
 ## Set up this Repo
 ```
@@ -33,6 +43,15 @@ catkin_make
 
 ## Arduino Setup
 Follow [[this tutorial|Arduino setup]]
+
+## Other Helpful Things:
++ Command line basics
++ GRUB
++ Things I wished I knew
++ Git basics
+
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+
 
 ## ROS Packages
 - [[Point Grey Camera setup|Point-Grey-Camera#installation]]
