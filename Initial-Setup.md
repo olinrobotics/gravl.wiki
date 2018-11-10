@@ -59,9 +59,8 @@ Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
 
 ## Other Helpful Things:
 + Command line basics
-+ GRUB
 + Things I wished I knew
-+ Git basics
++ Git basics (Completely new to Git? See [here](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) Know a bit but want to know about branches, pull requests, and code reviews? See [here](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git))
 
 ## ROS Packages - Only do this if you need these
 - [[Point Grey Camera setup|Point-Grey-Camera#installation]]
