@@ -7,6 +7,10 @@ GRAVL is an undergraduate research team within the Olin Robotics Lab working on 
 
 For a video introduction to the Olin Robotics Lab, see "An Introduction to the Olin Robotics Lab" ([link](https://www.youtube.com/watch?v=-J0MoXCDtEY))
 
-For some examples of previous robotic work performed by the lab, see "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) and "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
+For some examples of previous robotic work performed by the lab, see these links:
++ "GRAVL Spring 2018" ([link](https://www.youtube.com/watch?v=rLdPoTPenYo))
++ "GRAVL Fall 2017" ([link](https://www.youtube.com/watch?v=e5cIqTJsXIo&t=1s))
++ "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
++ "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) 
 
 For more information, continue browsing this wiki, or contact project leader Connor Novak at connor@students.olin.edu.
