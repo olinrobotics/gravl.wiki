@@ -1,4 +1,5 @@
-## Install Ubuntu - Tutorial with pictures here: ([link](https://drive.google.com/open?id=1HbHwX07CvmeAqpGupTOpLBbR2Ibs6CeA))
+# Initial Setup
+## Install Ubuntu - Tutorial with pictures [here](https://drive.google.com/open?id=1HbHwX07CvmeAqpGupTOpLBbR2Ibs6CeA) - Everyone planning on working with software should do this!
 **If you have an Ubuntu stick, skip these instructions**
 How to make an Ubuntu stick:
 + Install Ubuntu disk image from this website ([link](https://www.ubuntu.com/download/desktop))
@@ -13,7 +14,9 @@ How to make an Ubuntu stick:
 + Choose the option that looks like your bootable drive
 + Follow the prompts - **Note: BE CAREFUL NOT TO WIPE YOUR WINDOWS PARTITION!**
 
-## Install ROS Kinetic
+**Helpful tip: Every time you restart your computer from now on, it will boot into Ubuntu after 10 seconds if you don't choose to boot into Windows. This can get frustrating rather quickly! To disable this, see this ([link](https://github.com/olinrobotics/main/wiki/Ubuntu-Dual-Boot-Tutorial))**
+
+## Install ROS Kinetic - Everyone planning on working with ROS should do this!
 These instructions are based on the ones at this link. If issues arise, see this link for details: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 ```
@@ -28,21 +31,31 @@ source ~/.bashrc
 sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential
 ```
 
-## Set Up a Catkin Workspace
-For now, don't worry too much about what a catkin workspace is. Just think of it as a directory where all your ROS related things will live.
+## Set Up a Catkin Workspace - Everyone planning on working with ROS should do this!
+For now, don't worry too much about what a catkin workspace is. Just think of it as a directory where all your ROS related things will live. Instructions written based off this ([link](http://wiki.ros.org/catkin/Tutorials/create_a_workspace))
 
-http://wiki.ros.org/catkin/Tutorials/create_a_workspace
-
-## Set up this Repo
 ```
-cd catkin_ws/src/
-git clone git@github.com:olinrobotics/gravl.git
-cd ..
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
 catkin_make
 ```
 
-## Arduino Setup
-Follow [[this tutorial|Arduino setup]]
+## Set up this Repo - Everyone planning on working with software for the tractor should do this!
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/olinrobotics/gravl.git
+cd ~/catkin_ws/
+rosdep install -iry --from-paths src
+catkin_make
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+## Arduino Setup - Everyone planning on working with firmware for the tractor should do this!
+Follow [Arduino Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
+
+## Simulation Setup - Everyone planning on working on software and testing it off-board the tractor should do this!
+Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
 
 ## Other Helpful Things:
 + Command line basics
@@ -50,9 +63,6 @@ Follow [[this tutorial|Arduino setup]]
 + Things I wished I knew
 + Git basics
 
-http://wiki.ros.org/catkin/Tutorials/create_a_workspace
-
-
-## ROS Packages
+## ROS Packages - Only do this if you need these ROS packages
 - [[Point Grey Camera setup|Point-Grey-Camera#installation]]
 - [[Swiftnav RTK GPS setup|Swift-Navigation-RTK-GPS#software-setup]]
