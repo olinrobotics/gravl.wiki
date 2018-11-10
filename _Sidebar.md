@@ -3,6 +3,8 @@
 ### General
 - [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)
 - [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)
+### Getting Started
+
 ### Concepts
 - [Ackermann Steering](https://github.com/olinrobotics/gravl/wiki/Kubo:-Ackermann-Steering)
 - [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
