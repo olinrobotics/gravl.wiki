@@ -1,7 +1,4 @@
-## Install ROS Indigo
-Follow this tutorial to get ROS Indigo installed:
-http://wiki.ros.org/indigo/Installation/Ubuntu
-
+## Install ROS Kinetic
 Follow this tutorial to get ROS Kinetic installed:
 http://wiki.ros.org/kinetic/Installation/Ubuntu
 
