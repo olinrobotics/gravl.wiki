@@ -57,7 +57,7 @@ Follow [Arduino Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy
 ## Simulation Setup - Everyone planning on working on software and testing it off-board the tractor should do this!
 Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
 
-## Other Helpful Things:
+## Other Helpful Things
 + Command line basics
 + Things I wished I knew
 + Git basics (Completely new to Git? See [here](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) Know a bit but want to know about branches, pull requests, and code reviews? See [here](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git))
