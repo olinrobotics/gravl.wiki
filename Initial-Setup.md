@@ -63,6 +63,6 @@ Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
 + Things I wished I knew
 + Git basics
 
-## ROS Packages - Only do this if you need these ROS packages
+## ROS Packages - Only do this if you need these
 - [[Point Grey Camera setup|Point-Grey-Camera#installation]]
 - [[Swiftnav RTK GPS setup|Swift-Navigation-RTK-GPS#software-setup]]
