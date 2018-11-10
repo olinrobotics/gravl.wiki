@@ -2,6 +2,10 @@
 ## Overview
 Kubo is a Kubota tractor being developed as the first large Olin unmanned ground vehicle (UGV) to be run using C++, ROS, and Arduino rather than LabView hardware and software.
 
+Currently Using:
++ Ubuntu 16
++ ROS Kinetic
+
 ** TURNING CONSTRAINTS** <br/>
 Left max:  45 degrees
 Right max: 30 degrees 
