@@ -3,6 +3,7 @@
 ### General
 - [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)
 - [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)
+- [Parking Lot](https://github.com/olinrobotics/gravl/wiki/Parking-Lot)
 ### Getting Started
 - [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)
 ### Concepts
