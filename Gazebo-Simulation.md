@@ -49,3 +49,6 @@ Cons:
 
 ## Known Dependencies:
 https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
+
+## CAD Models:
++ [Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=163)
