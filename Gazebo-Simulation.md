@@ -52,3 +52,4 @@ https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 
 ## CAD Models:
 + [Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=163)
++ [How to download Gazebo Models](http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html)
