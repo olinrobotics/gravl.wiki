@@ -40,7 +40,25 @@ cd catkin_ws/src/gravl/udev_rules
 sudo cp * /etc/udev/rules.d/
 ```
 
-## Setting up Rosserial for Indigo
+## Setting up Rosserial 
+
+### Kinetic
+1. Install rosserial through your systems package manager:
+```
+sudo apt-get install ros-kinetic-rosserial ros-kinetic-rosserial-arduino
+```
+2. Go to the libraries folder in your arduino install and remove the ros_lib folder: 
+```
+cd /opt/arduino-#.#.#/libraries/
+rm -rf ros_lib
+```
+3. Regenerate the ros_libfolder: 
+```
+rosrun rosserial_arduino make_libraries.py .
+```
+
+### Indigo
+
 *Note: This process is necessary because Rosserial on Indigo has not been updated to allow class members to be callbacks for subscribers. A pull request has been submitted to fix the problem, and these commands may be deprecated in the future.*
 1. Clone [olinrobotics/rosserial](https://github.com/olinrobotics/rosserial) into your catkin workspace source directory: 
 ```
@@ -66,21 +84,6 @@ cd /opt/arduino-#.#.#/libraries/
 rm -rf ros_lib
 ```
 6. Regenerate the ros_libfolder: 
-```
-rosrun rosserial_arduino make_libraries.py .
-```
-
-## Setting up Rosserial for Kinetic
-1. Install rosserial through your systems package manager:
-```
-sudo apt-get install ros-kinetic-rosserial ros-kinetic-rosserial-arduino
-```
-2. Go to the libraries folder in your arduino install and remove the ros_lib folder: 
-```
-cd /opt/arduino-#.#.#/libraries/
-rm -rf ros_lib
-```
-3. Regenerate the ros_libfolder: 
 ```
 rosrun rosserial_arduino make_libraries.py .
 ```
