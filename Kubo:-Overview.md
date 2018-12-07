@@ -27,6 +27,13 @@ Right max: 30 degrees
 - **LiDar Obstacle Avoidance** Uses LiDar data from Hokuyo to publish change in steering to avoid obstacles. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-LiDar))
 
 ## Running Teleop System
+1. Make sure the steering is straight, the brake is off, the RPM is set to the minimum, and the tractor is set to low gear.
+2. Remove pins
+3. Turn the tractor electronics on
+4. Plug controller and Teensy into your laptop
+5. Run roslaunch hindbrain_min
+6. Add pins, start tractor, raise hitch
+
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
 - _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
 2. In a new Terminal, execute `rosrun gravl DriveState DriveState.cpp`.
