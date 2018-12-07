@@ -9,3 +9,10 @@ Kubo's main state controller is designed to take action input to the tractor fro
     - `/scin_behavior`: topic for control messages (TwistLabeled)
   - Publishers
     - `/cmd_vel`: Outputs control message corresponding to current behavior (Twist)
+
+# How to Interface
+The following instructions detail how to create a behavior that interfaces with the tractor's state controller. First, let's create a basic behavior node (example code taken from 
+
+```
+
+```
