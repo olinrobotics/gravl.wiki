@@ -31,7 +31,7 @@ Right max: 30 degrees
 2. Remove pins
 3. Turn the tractor electronics on
 4. Plug controller and Teensy into your laptop
-5. Run roslaunch hindbrain_min
+5. Run roslaunch hindbrain_min.launch
 6. Add pins, start tractor, raise hitch
 
 1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
