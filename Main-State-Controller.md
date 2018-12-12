@@ -10,9 +10,15 @@ Kubo's main state controller is designed to take action input to the tractor fro
   - Publishers
     - `/cmd_vel`: Outputs control message corresponding to current behavior (Twist)
 
-# How to Interface
-The following instructions detail how to create a behavior that interfaces with the tractor's state controller. First, let's create a basic behavior node (example code taken from 
+# 1. Writing a Behavior Node
+The following instructions detail how to create a behavior that interfaces with the tractor's state controller. First, let's create a basic behavior node (example code adapted from ROS c++ PublisherSubscriber tutorial ([link](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29)):
 
+## 1.1 Code
+Create a MyBehavior directory in the gravl/src directory:
+```
+../catkin_ws/src/gravl/src$ mkdir MyBehavior
+```
+Create the src/behavior_ex.cpp file within your new directory and paste the following inside it:  
 ```
 
 ```
