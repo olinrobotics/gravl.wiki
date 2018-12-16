@@ -32,5 +32,5 @@ pose:
     w: 0.0"
 ```
 ```
-rosrun gravl CenterstoVector.py
+rosrun gravl CentersToVector.py
 ```
