@@ -2,7 +2,7 @@
 Kubo's main state controller is designed to take action input to the tractor from the joystick, safety nodes, and behavior nodes, and send the appropriate messages through to the hindbrain. The state controller also handles activating/disactivating the tractor and interacts with the softestop.
 
 # ROS Structure
-<img src="https://photos.google.com/u/1/photo/AF1QipONYqq5AGo2naMGcjk1RkUCnEIBPwK-24Vw4-WD" width=1000/>  
+<img src="https://lh3.googleusercontent.com/jTDpuPdDmOFvrvgszGLnQVyWKihtg0Y3lGAu-MRGXxXV84CsxSzHQmKMVJliwIzgblY8vkDmQFLLq67M9_Lkwr1iHJir55Ibe0O02Xvg6EgTli2Uf5LO_NBfOHnzQdZdpvdxPHhYVimrlKsxFgugcV08SZXZY9T1AYxsy4ii5mNDZsrTbsOnbL9hllgHLizJiOFgT78vP8dYUpgZEbNiQLuJEqSfKIAm6JMnEkDilywfXrQdh0GQf16xALgVzSkH3AG00TivDyj3Ssdi1T6tVM1WFDlqNzxT9xAz6nLwC5X4EjZ3nVJO6FPr3Ia5hhsaJ0cb77ybTdLHKIUHH4yLBrSRXbbYrn_IBpbUyuy6-dKR44rfaCWLOQTp_Gw98A6Y4BhFc3X1FS8E4DGUVQjCt6hjOV6xSmv9bh43ZrM4_wPlfMoYStTCteROA0jZ0Lipeo8o2tBkBytcXmAELA92_1LHPWD2oFdVDB9qolv4G0X-wHfWUO8HiD3Go3QOzbJYQJR_z6byyH1ZbaLWp4ijTsKvp5ZVe0x--ss4PjJbgvrN2T4J8zkgVHQAsMwg3OWbVlwAYRq4PV7bLv-l6-19V1x5Kwag91NFXEvj070GgeGLeyKslmQbNTFBTu-H-nRfA4ErOV5OmV6o-wuc9-faO6Q=w1920-h438-no" width=1000/>  
 
 _graphic created using_ `rosrun rqt_graph rqt_graph`
 
