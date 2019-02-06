@@ -1,6 +1,15 @@
-## Original plan: 
-To find a working simulation with everything prebuilt then building a model of the tractor closely based on it
-## Options Explored:
+# Gazebo Simulation
+## Installation and Usage 
+For installation and usage information see the tractor_sim repo [here](https://github.com/olinrobotics/tractor_sim)
+
+
+## Why a simulation?
+Originally, we asked ourselves why we needed a simulation when we already had a platform. After working on the platform for several semesters without a simulation, we realized that being dependent on weather and mechanical things working caused significant delays in code progress, so this was developed in order to help combat that.
+
+## Why is this built the way it is? 
+Since none of us had experience with working with Gazebo, we wanted to start off by finding a working simulation out-of-the-box, understanding how it works, then building a model of the tractor based on our findings.
+
+### Options Explored:
 #### Erle Rover
 Erle Rover is a well-documented platform typically used for learning ROS and Gazebo. 
 
