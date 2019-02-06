@@ -2,6 +2,6 @@ In order to test our virtual tractor on "test track" conditions or on "real life
 + **Solidworks:** Good for ideal tracks to test sensor logic (i.e. can make perfect sinusoidal hills to test code on)
 + **3D Scanning:** Good for bringing organic geometry into Gazebo (i.e. dirt roads, grass, snow)
 
-## Solidworks
+# Solidworks
 
-## 3D Scanning
+# 3D Scanning
