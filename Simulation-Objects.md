@@ -1,1 +1,1 @@
-TODO
+http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html
