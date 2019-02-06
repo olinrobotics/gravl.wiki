@@ -5,3 +5,8 @@ In order to test our virtual tractor on "test track" conditions or on "real life
 # Solidworks
 
 # 3D Scanning
+
+# Temporary notes
+
+pathways: kinect > .STL > .DAE - Collada (use blender) > Gazebo World
+pathways: Solidworks > .STL > .DAE - Collada (use blender) > Gazebo World
