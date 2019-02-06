@@ -22,5 +22,4 @@
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)
 ### Simulation
 - [Simulation Overview](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)
-- [Making World Files](https://github.com/olinrobotics/gravl/wiki/Simulation-World-Files)
 - [Inserting Objects into Gazebo](https://github.com/olinrobotics/gravl/wiki/Simulation-Objects)
