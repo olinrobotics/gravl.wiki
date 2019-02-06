@@ -1,14 +1,21 @@
-http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html
+# Downloading and Inserting Default Gazebo Models
+See this tutorial for how to download the default gazebo models on to your computer: http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html
+
+# Create Custom Models
+
 
 In order to test our virtual tractor on "test track" conditions or on "real life" conditions, we need to be able to make a world file for the tractor to drive around on. We can do this in one of two ways:
 + **Solidworks:** Good for ideal tracks to test sensor logic (i.e. can make perfect sinusoidal hills to test code on)
 + **3D Scanning:** Good for bringing organic geometry into Gazebo (i.e. dirt roads, grass, snow)
 
-# Solidworks
+### Solidworks
 
-# 3D Scanning
+### 3D Scanning
+
+
 
 # Temporary notes
 
 pathways: kinect > .STL > .DAE - Collada (use blender) > Gazebo World
+
 pathways: Solidworks > .STL > .DAE - Collada (use blender) > Gazebo World
