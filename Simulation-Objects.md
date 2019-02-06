@@ -15,9 +15,16 @@ In order to test our virtual tractor on "test track" conditions or on "real life
 + **3D Scanning:** Good for bringing organic geometry into Gazebo (i.e. dirt roads, grass, snow)
 
 ### Solidworks
++ After making your part in Solidworks, save it as a .STL file
+
 
 ### 3D Scanning
 
+
+### From .STL file
++ Import the part into Blender - either in Windows or Linux ([download](https://www.blender.org/download/))
++ Make sure the part is scaled correctly and the axes line up properly (especially the location of the origin!)
++ Export the part as a .dae file
 
 ### From .dae file
 
