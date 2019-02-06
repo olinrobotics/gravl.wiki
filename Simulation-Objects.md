@@ -1,6 +1,12 @@
 # Downloading and Inserting Default Gazebo Models
 See this tutorial for how to download the default gazebo models on to your computer: http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html
 
+Inserting Gazebo Models:
++ On the left panel, click on the "Insert" panel 
++ Click on the object you want to insert
++ Click at the location of where you want to insert the object
+
+
 # Create Custom Models
 
 
