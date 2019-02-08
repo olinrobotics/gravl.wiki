@@ -10,6 +10,9 @@ Currently Using:
 Left max:  45 degrees
 Right max: 30 degrees 
 
+** SPEED CONSTRAINTS** <br/>
+Speed max: ~1.3 mph
+
 ## Documentation
 #### Ackermann Steering: Overview of Ackermann steering and explanation of corresponding ROS data type ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Ackermann-Steering))
 - Hardware: List of the current navigational units, computational platforms, sensors, and other electrical hardware currently installed on Kubo as part of its autonomous system. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Current-Hardware))
