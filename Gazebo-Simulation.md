@@ -35,6 +35,11 @@ Cons:
 
 [Source](https://github.com/trainman419/ackermann_vehicle-1)
 
+# How could this be better?
+ROS has a package for ackermann steering based robots where things like transforms, twist to ackermann conversions, and other things are already built-in. There's a package that uses this package for Gazebo, but we chose not to use it here since it would involve re-doing most of our platform.
++ [steer_drive_controller](http://wiki.ros.org/steer_drive_controller)
++ [steer_bot_hardware_gazebo](http://wiki.ros.org/steer_bot_hardware_gazebo)
+
 # Other Resources
 [Open Source Self-Driving](https://github.com/CPFL/Autoware): Contains lots of self-driving modules and bag data
 
