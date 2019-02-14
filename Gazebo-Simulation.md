@@ -57,9 +57,6 @@ ROS has a package for ackermann steering based robots where things like transfor
 
 [Good examples for different sensors](https://github.com/qboticslabs/ros_robotics_projects/blob/master/chapter_10_codes/sensor_sim_gazebo/urdf/laser.xacro)
 
-## To Do:
-+ switch over to official plugin from ackermann_controller script (we're currently missing odom)
-
 ## Known Dependencies:
 https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 
@@ -69,4 +66,10 @@ https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 
 ## TODO:
 + Modify mass of cone
-+ Add Olin model online
++ Add terrain model
++ Figure out model coloring
++ Fix relative positions of sensors
++ Add sensor meshes
++ Add localization to launch
++ Rename sensor links to match
+
