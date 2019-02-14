@@ -72,5 +72,6 @@ https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 + Add sensor meshes
 + Add localization to launch
 + Rename sensor links to match
-+ How to have optional launch file?
++ How to have optional launch file? <
++ Double check transforms + link names <
 
