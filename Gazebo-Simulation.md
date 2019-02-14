@@ -74,4 +74,5 @@ https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 + Rename sensor links to match
 + How to have optional launch file? <
 + Double check transforms + link names <
++ Figure out what localization should do <
 
