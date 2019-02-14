@@ -57,14 +57,14 @@ ROS has a package for ackermann steering based robots where things like transfor
 
 [Good examples for different sensors](https://github.com/qboticslabs/ros_robotics_projects/blob/master/chapter_10_codes/sensor_sim_gazebo/urdf/laser.xacro)
 
-## Known Dependencies:
+# Known Dependencies:
 https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 
-## CAD Models:
+# CAD Models:
 + [Lidar](https://www.hokuyo-aut.jp/search/single.php?serial=163)
 + [How to download Gazebo Models](http://machineawakening.blogspot.com/2015/05/how-to-download-all-gazebo-models.html)
 
-## TODO:
+# TODO:
 + Modify mass of cone
 + Add terrain model
 + Figure out model coloring
@@ -72,4 +72,5 @@ https://github.com/tu-darmstadt-ros-pkg/hector_gazebo (maybe, not be necessary)
 + Add sensor meshes
 + Add localization to launch
 + Rename sensor links to match
++ How to have optional launch file?
 
