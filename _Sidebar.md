@@ -1,25 +1,42 @@
 ## Table of Contents
 [Home Page](https://github.com/olinrobotics/gravl/wiki)
 ### General
-- [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)
-- [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)
-- [Parking Lot](https://github.com/olinrobotics/gravl/wiki/Parking-Lot)
+[Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)  
+[Parking Lot](https://github.com/olinrobotics/gravl/wiki/Parking-Lot)  
+[Robotics Concepts]()  
+- [Ackermann Steering](https://github.com/olinrobotics/gravl/wiki/Kubo:-Ackermann-Steering)  
+- [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)  
+
+[Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)  
+
 ### Getting Started
-- [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)
-### Concepts
-- [Ackermann Steering](https://github.com/olinrobotics/gravl/wiki/Kubo:-Ackermann-Steering)
-- [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
+[Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)  
+
 ### Platforms
-- [Kubo: Autonomous Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)
-  - [Hardware](https://github.com/olinrobotics/gravl/wiki/Kubo:-Current-Hardware)
-  - [Electrical]()
-  - [Software]()
-- [SnowCat: Autonomous Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)
-- [Koda: Autonomous RockCrawler](https://github.com/olinrobotics/crawler)
+[Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
+[Kubo: Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)  
+- [Electrical](https://github.com/olinrobotics/gravl/wiki/Kubo:-Current-Hardware)  
+- [Software]()  
+
+[SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
+
 ### Electronics
-- [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller#Overview)
-- [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
-- [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)
-### Simulation
-- [Simulation Overview](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)
-- [Inserting Objects into Gazebo](https://github.com/olinrobotics/gravl/wiki/Simulation-Objects)
+[Computational Hardware]()  
+- [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller)  
+- [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)  
+- [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)  
+
+[Sensor Hardware]()  
+
+### Software
+[Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
+- [Adding Gazebo Models](https://github.com/olinrobotics/gravl/wiki/Simulation-Objects)  
+
+[Brain Structure]() 
+- [Fore-Brain]()  
+  - [Mission Planner]()  
+ 
+- [Mid-Brain]()  
+  - [State Controller]()  
+ 
+- [Hind Brain]()  
