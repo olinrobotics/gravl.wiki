@@ -6,6 +6,30 @@ The GPS unit has a custom communication protocol. The Swift binary protocol (SBP
 
 Official documentation is located on the ROS wiki page for swiftnav_ros ([link](http://wiki.ros.org/swiftnav_ros))
 
+Instructions based on [this page](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration)
+
+0. If you still have the deprecated `swiftnav_ros` package installed, make sure to delete it first
+1. Navigate to catkin workspace source directory (e.g. `cd ~/catkin_ws/src`)
+2. `git clone https://github.com/ethz-asl/ethz_piksi_ros.git`
+3. cd ethz_piksi_ros/piksi_multi_rtk_ros
+4. source install/install_piksi_multi.sh
+5. Build the package and source the workspace (e.g. cd ~/catkin_ws/ && catkin_make && source devel/setup.bash)
+
+## Setup - Base Station
+TODO: Add photos here
+Make sure the GPS units are outdoors
+
+1. Plug in the GPS to power
+2. Screw in the antenna
+3. Plug in the USB cable to the base station laptop
+4. Run `roslaunch piksi_multi_rtk_ros piksi_multi_base_station.launch`
+5. If you run `rostopic echo /piksi_multi_base_station/enu_pose_best_fix` in another terminal, you should see the position of the base station print at a regular frequency.
+
+Troubleshooting notes:
+If you get a serial port error, try modifying the default serial port setting in `ethz_piksi_ros/piksi_multi_rtk_ros/cfg/piksi_multi_driver_settings.yaml`
+(e.g. change serial_port: '/dev/ttyUSB0' to serial_port: '/dev/ttyACM0’)
+
+# Deprecated Instructions
 ### Swiftnav SBP library
 ```
 cd Downloads/
