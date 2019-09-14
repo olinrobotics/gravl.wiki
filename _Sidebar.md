@@ -27,6 +27,7 @@
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)  
 
 [Sensor Hardware]()  
+- [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
 
 ### Software
 [Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
