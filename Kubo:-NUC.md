@@ -42,5 +42,30 @@ The key's randomart image is:
 5. Input the password on the NUC
 6. Congrats! You have set up ssh keys on the NUC
 
+### Pushing code to the NUC
+While code can be edited using vim over ssh, it is preferred to develop instead on a development laptop with software-in-loop testing before testing on hardware. To do this, the NUC will be set up as a secondary git server for the git repository.
+
+##### Setting up the NUC git repository
+```bash
+mkdir /path/to/repo
+cd /path/to/repo
+# Replace the URL with the git repository that is being used
+git clone git@github.com:olinrobotics/gravl .
+git config --local receive.denyCurrentBranch updateInstead
+```
+
+##### Setting up development repository
+```bash
+mkdir /path/to/repo
+cd /path/to/repo
+git clone git@github.com:olinrobotics/gravl .
+git remote add nuc kubo@192.168.1.2:/path/to/remote/repo
+git push -u nuc master
+```
+
+After the first push, pushing can be done with `git push nuc`.
+
+Note that it is important to not edit the code on the NUC directly once this is set up. If the code is edited upstream, the upstream repository will no longer accept new commits until the edits are reset.
+
 # Troubleshooting
 If anything goes wrong with SSH, it is possible that openssh-server is not installed anymore for some reason. Connect the NUC to a monitor and keyboard, and `sudo apt install openssh-server` to install the server. To make it launch at startup, run `sudo systemctl enable ssh`.
