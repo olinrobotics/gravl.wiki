@@ -43,6 +43,7 @@
 - [Hemisphere GPS](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS)
 - [Cameras](https://github.com/olinrobotics/gravl/wiki/Kubo:-Cameras)
 - [Lidar](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR)
+- [Pointgrey Camera](https://github.com/olinrobotics/gravl/wiki/Point-Grey-Camera)
 
 ### Software
 [Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
