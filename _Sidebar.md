@@ -12,6 +12,7 @@
 [Working with ROS]()
 - [Dependencies in ROS](https://github.com/olinrobotics/gravl/wiki/Dependencies)
 - [Modeling in RVIZ](https://github.com/olinrobotics/gravl/wiki/Modeling-Robots-in-Rviz)
+- [Playing back a rosbag](https://github.com/olinrobotics/gravl/wiki/Playing-a-rosbag)
 
 [Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)
 
