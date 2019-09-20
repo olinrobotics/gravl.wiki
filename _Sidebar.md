@@ -7,6 +7,7 @@
 - [Ackermann Steering](https://github.com/olinrobotics/gravl/wiki/Kubo:-Ackermann-Steering)  
 - [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)  
 - [Transforms](https://github.com/olinrobotics/gravl/wiki/Kubo:-Transforms)
+- [Vehicle Safety](https://github.com/olinrobotics/gravl/wiki/Vehicle-Safety)
 
 [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)  
 [Working with ROS]()
