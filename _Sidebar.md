@@ -11,6 +11,7 @@
 [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)  
 [Working with ROS]()
 - [Dependencies in ROS](https://github.com/olinrobotics/gravl/wiki/Dependencies)
+- [Modeling in RVIZ](https://github.com/olinrobotics/gravl/wiki/Modeling-Robots-in-Rviz)
 
 [Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)
 
