@@ -10,7 +10,8 @@
 [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)  
 
 ### Getting Started
-[Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)  
+[Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup) 
+[Arduino Teensy Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup) 
 
 ### Platforms
 [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
