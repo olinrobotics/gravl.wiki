@@ -51,6 +51,6 @@
   - [Mission Planner]()  
  
 - [Mid-Brain]()  
-  - [State Controller]()  
+  - [State Controller](https://github.com/olinrobotics/gravl/wiki/Main-State-Controller)  
  
 - [Hind Brain]()  
