@@ -8,6 +8,11 @@
 - [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)  
 
 [Working with Git](https://github.com/olinrobotics/gravl/wiki/Managing-your-work-on-Git)  
+[Working with ROS]()
+- [Dependencies in ROS](https://github.com/olinrobotics/gravl/wiki/Dependencies)
+
+[Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)
+
 
 ### Getting Started
 [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup) 
@@ -30,6 +35,11 @@
 
 [Sensor Hardware]()  
 - [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
+- [Phidgets IMU](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU)
+- [Encoders](https://github.com/olinrobotics/gravl/wiki/Encoders)
+- [Hemisphere GPS](https://github.com/olinrobotics/gravl/wiki/Hemisphere-Vector-GPS)
+- [Cameras](https://github.com/olinrobotics/gravl/wiki/Kubo:-Cameras)
+- [Lidar](https://github.com/olinrobotics/gravl/wiki/Kubo:-LiDAR)
 
 ### Software
 [Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
