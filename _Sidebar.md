@@ -25,6 +25,7 @@
 ### Platforms
 [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
 - [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
+
 [Kubo: Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)  
 - [Electrical](https://github.com/olinrobotics/gravl/wiki/Kubo:-Current-Hardware)  
 - [Software]()  
