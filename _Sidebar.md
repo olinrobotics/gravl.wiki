@@ -57,3 +57,6 @@
   - [State Controller](https://github.com/olinrobotics/gravl/wiki/Main-State-Controller)  
  
 - [Hind Brain]()  
+
+### Cut Mission
+- [Prior Research](https://github.com/olinrobotics/gravl/wiki/Research:-Autonomous-Road-Repair)
