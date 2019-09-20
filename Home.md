@@ -13,4 +13,18 @@ For some examples of previous robotic work performed by the lab, see these links
 + "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
 + "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) 
 
+## Repositories
+The following repositories are used and maintained by GRAVL:
++ [gravl](https://github.com/olinrobotics/gravl) - Low-level firmware and software for running Kubo, our full-scale tractor
++ [crawler](https://github.com/olinrobotics/crawler) - Low-level firmware and software for running Koda, our sub-scale tractor
++ [tractor_sim](https://github.com/olinrobotics/tractor_sim) - Simulated tractor for testing, equivalent to virtual low-level firmware and software
++ [state_controller](https://github.com/olinrobotics/state_controller) - High-level software for switching between tractor states and behaviors using a gamepad
++ [cut_mission](https://github.com/olinrobotics/cut_mission) - High-level software for autonomous road grading behavior
++ [blade_nav](https://github.com/olinrobotics/blade_nav) - High-level software for converting measurements to hitch commands
+
+The following repositories were created but are not currently maintained by GRAVL:
++ [tractor_sim_packages](https://github.com/olinrobotics/tractor_sim_packages) - A collection of packages for pointcloud generation
++ [dozer](https://github.com/olinrobotics/dozer) - Repository containing code for tutorial platform
++ [indoor_localization](https://github.com/olinrobotics/indoor_localization) - Repository containing code for an "indoor GPS" using april tags mounted to the ceiling with a upwards-facing camera on the platform. Designed for Koda
+
 For more information, continue browsing this wiki, or contact project leader Connor Novak at connor@students.olin.edu.
