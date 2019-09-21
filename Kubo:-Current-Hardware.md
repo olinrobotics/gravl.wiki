@@ -36,8 +36,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 | <img src="https://a.pololu-files.com/picture/0J5851.600x480.jpg?d7ecfd2d1dd922f537ce44c02e13305b" width=150> <br/>                    | 5V 5A Step Down Voltage Regulator            | ([reference](https://www.pololu.com/product/2851/specs))                                                                                                                                             |
 | <img src="https://cdn.solarbotics.com/products/photos/a17920c511c2a41e109d2dd3608f669c/50225-top-img_3262.JPG?w=800" width=150> <br/> | AnyVolt Micro - Dimension Engineering        | ([reference](https://www.dimensionengineering.com/products/anyvolt-micro))                                                                                                                           |
 | <img src="http://resources.mini-box.com/online/PWR-DCDC-NUC/moreimages/Mini-Box-DCDC-NUC-b4.jpg" width=150> <br/>                     | Mini-box DCDC-NUC Power Supply               | ([reference](http://www.mini-box.com/DCDC-NUC))                                                                                                                                                      |
-| <img src="https://www.power-sonic.com/wp-content/uploads/2018/12/PDC-12350.jpg" width=150> <br/>
-| Power Sonic PDC-12350nb                      | ([reference](https://www.power-sonic.com/product/pdc-12350/))
+| <img src="https://www.power-sonic.com/wp-content/uploads/2018/12/PDC-12350.jpg" width=150> <br/>  | Power Sonic PDC-12350nb                      | ([reference](https://www.power-sonic.com/product/pdc-12350/))
 
 ### Actuation Hardware
 
