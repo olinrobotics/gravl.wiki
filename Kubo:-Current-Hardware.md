@@ -37,6 +37,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 | <img src="https://cdn.solarbotics.com/products/photos/a17920c511c2a41e109d2dd3608f669c/50225-top-img_3262.JPG?w=800" width=150> <br/> | AnyVolt Micro - Dimension Engineering        | ([reference](https://www.dimensionengineering.com/products/anyvolt-micro))                                                                                                                           |
 | <img src="http://resources.mini-box.com/online/PWR-DCDC-NUC/moreimages/Mini-Box-DCDC-NUC-b4.jpg" width=150> <br/>                     | Mini-box DCDC-NUC Power Supply               | ([reference](http://www.mini-box.com/DCDC-NUC))                                                                                                                                                      |
 | <img src="https://www.power-sonic.com/wp-content/uploads/2018/12/PDC-12350.jpg" width=150> <br/>  | Power Sonic PDC-12350nb                      | ([reference](https://www.power-sonic.com/product/pdc-12350/))
+| <img src="https://en.cosel.co.jp/tool/tag/pic/pba600f.jpg" width=150> <br/>    | Cosel PBA600F-12     | ([reference](https://en.cosel.co.jp/product/powersupply/PBA/PBA600F/PBA600F-12/))
 
 ### Actuation Hardware
 
