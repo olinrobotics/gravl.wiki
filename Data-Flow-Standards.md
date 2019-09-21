@@ -1,5 +1,7 @@
 This page describes at how all platforms and high-level software are standardized in the way they handle information. This is important for code re-usability between platforms
 
+TODO: Add standard limits to each of the topics
+
 
 ## Standard Command Topics
 + `cmd_vel` - All commands sent here are sent directly to the platform (i.e. the platform will move if it physically can). These are ackermann commands for most of our platforms
@@ -25,3 +27,5 @@ Each platform should have a `bringup.launch` file that initializes all sensors a
    + GPS
    + Lidar
    + IMU
+
+Each platform should also have it's own firmware that is loaded on the platform to convert from the standard commands to platform-specific commands
