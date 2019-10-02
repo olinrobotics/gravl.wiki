@@ -22,6 +22,7 @@ The Roboclaw is a motor controller intended for varied and scaled control of mot
 # Wiring
 
 # Configuring
+To check your wiring setup and tune the PID values for the actuators, you first need to be in Windows. Get the BasicMicro Motion Studio [here](https://www.basicmicro.com/downloads). For reference, the use the RoboClaw 2x45A.
 
 # Programming
 
