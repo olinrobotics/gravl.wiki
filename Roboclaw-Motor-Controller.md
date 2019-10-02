@@ -26,6 +26,19 @@ To check your wiring setup and tune the PID values for the actuators, you first 
 
 # Programming
 
+### Arduino Library
+To obtain the RoboClaw API for Arduino, follow these steps:
+
+1. Navigate to the BasicMicro Downloads page [here](https://www.basicmicro.com/downloads) and download the `Arduino Library and Examples` from underneath the heading "RoboClaw General Downloads".
+
+2. Move the resulting `.zip` file from Downloads into the `/libraries` directory in your arduino folder.
+
+```
+cd /opt/<arduino-version-here>/libraries
+sudo mv ~/Downloads/arduino.zip .
+unzip arduino.zip
+```
+
 ### Encoders
 In the past, RoboClaws used by GRAVL have experienced difficulty with the ReadEncM1 and ReadEncM2 functions. While the functions throw no errors and return values, they have been shown to be unreliable. It is better to use the ReadEncoders function, as shown below:
 ```
