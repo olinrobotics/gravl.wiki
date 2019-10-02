@@ -6,8 +6,9 @@
 3. [__Wiring__](#wiring)
 4. [__Configuring__](#configuring)
 5. [__Programming__](#programming) <br/>
-  a. [Encoders](#encoders) <br/>
-  b. [Buffer](#buffer)
+  a. [Arduino Library](#arduino-library) <br/>
+  b. [Encoders](#encoders) <br/>
+  c. [Buffer](#buffer)
 6. [__Example__](../wiki/Kubo:-Roboclaw-Setup)
 
 # Overview
