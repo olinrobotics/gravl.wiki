@@ -88,6 +88,9 @@ rm -rf ros_lib
 rosrun rosserial_arduino make_libraries.py .
 ```
 
+## Kubo Hindbrain Further Setup
+If you are setting up your system to be able to upload code to Kubo's hindbrain, you will need to download some other libraries. go to [The RoboClaw Wiki Page](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller#programming) for more info.
+
 ## Troubleshooting
 ERROR: Upon running Arduino IDE Step 3, got repeats of error: <br/>
  `touch: cannot touch '/home/cnovak/.local/share/icons/hicolor/.xdg-icon-resource-dummy': No such file or directory` <br/>
