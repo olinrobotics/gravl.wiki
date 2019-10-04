@@ -95,3 +95,9 @@ If you are setting up your system to be able to upload code to Kubo's hindbrain,
 ERROR: Upon running Arduino IDE Step 3, got repeats of error: <br/>
  `touch: cannot touch '/home/cnovak/.local/share/icons/hicolor/.xdg-icon-resource-dummy': No such file or directory` <br/>
 IDE works fine, not sure if this error is important.
+
+```
+Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with groovy Arduino
+```
+
+Solution: Change programmer to Arduino as ISP https://answers.ros.org/question/210875/arduino-rosserial-unable-to-sync-with-device/
