@@ -100,4 +100,7 @@ IDE works fine, not sure if this error is important.
 Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with groovy Arduino
 ```
 
-Solution: Change programmer to Arduino as ISP https://answers.ros.org/question/210875/arduino-rosserial-unable-to-sync-with-device/
+Solution 1: Change programmer to Arduino as ISP https://answers.ros.org/question/210875/arduino-rosserial-unable-to-sync-with-device/
+Solution 2: Update rosserial
+Solution 3: Check baud rates in launch file + arduino
+Solution 4: Lower baud rates
