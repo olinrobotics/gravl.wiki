@@ -5,6 +5,7 @@ Kubo's mid-brain computer is a NUC, a small form factor computer that is able to
 ## Connecting to the NUC
 1. To connect to the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC. The NUC is set up with a static IP address of 192.168.1.2
 2. Then open a terminal and type `ssh -Y kubo@192.168.1.2`
+- The `-Y` command connects the X11 server from the NUC to your local computer. Practically, this allows programs on the NUC to pull up GUIs on your computer. [(source)](http://linuxcommand.org/lc3_man_pages/ssh1.html)
 3. Enter the same password as earlier
 4. Congrats! You are connected!
 5. Type `xterm` to get a terminal that is more useful
