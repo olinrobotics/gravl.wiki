@@ -23,7 +23,14 @@ The Roboclaw is a motor controller intended for varied and scaled control of mot
 # Wiring
 
 # Configuring
-To check your wiring setup and tune the PID values for the actuators, you first need to be in Windows. Get the BasicMicro Motion Studio [here](https://www.basicmicro.com/downloads). For reference, the use the RoboClaw 2x45A.
+To check your wiring setup and tune the PID values for the actuators, you first need to be in Windows. Get the BasicMicro Motion Studio [here](https://www.basicmicro.com/downloads). For reference, the use the RoboClaw 2x30A.
+
+Although the full documentation can be found in the document linked above, here are some notable things to keep in mind when configuring the RoboClaw
+1. Under general settings, make sure the Control Mode is set to Packet Serial, the Packet Serial address is set to 128, and the baud rate is set to 38400. If you are tuning the hitch actuator, make sure the Encoder 2 Mode is set to Absolute.
+2. Under PWM Settings, move the sliding bar and verify the actuator moves. Move the sliding bar from one end to the other and take note of what the maximum encoder speed value is.
+3. Under velocity settings, put the maximum encoder value you noted into the qqps box. You could use the autotune, but we've found that it's not too great and sometimes crashes the program. I'd suggest manually tuning the PID constants. A good site for this can be found [here](https://robotics.stackexchange.com/questions/167/what-are-good-strategies-for-tuning-pid-loops)
+4. Move the actuator from one endpoint to the other, taking note of the min and max encoder values. Put these values in the PID position controller under the min and max pos boxes. Tune the PID constants for position following a similar procedure to the constants for velocity.
+5. When you are finished tuning, make sure you click Device > Write Settings before exiting
 
 # Programming
 
