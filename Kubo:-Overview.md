@@ -30,23 +30,17 @@ Speed max: ~1.3 mph
 - **LiDar Obstacle Avoidance** Uses LiDar data from Hokuyo to publish change in steering to avoid obstacles. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-LiDar))
 
 ## Running Teleop System
-1. Make sure the steering is straight, the brake is off, the RPM is set to the minimum, and the tractor is set to low gear.
-2. Remove pins
-3. Turn the tractor electronics on
-4. Plug controller and Teensy into your laptop
-5. Run roslaunch hindbrain_min.launch
-6. Add pins, start tractor, raise hitch
+1. **Start Tractor:** With the main electronics switch in the "OFF" position, start the tractor. Make sure the tires are steered straight, the parking brake is off, the engine RPM is as low as possible, and the tractor is in low gear.
+2. **Remove Pins:** Ensure that the pins on the steering and blade control actuators are removed, and the quick-link is detached from the velocity pedal.
+3. **Start Electronics:** Switch the main electronics switch into the "ON" position. Then, open the rear electronics box and start the NUC by pressing the power button on its face.
+4. **Connect to NUC:** Connect to the AGCO SCOPE router and ssh into the NUC (instructions). Open a new terminal and run the following commands [ros-remote-instructions](http://users.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote):
+```
+export ROS_MASTER_URI=http://192.168.1.2:11311
+export ROS_IP=192.168.1.3
+```
+5. **Start Tractor Code:** In the remote terminal, run `roslaunch gravl bringup.launch. Plug your controller into your laptop. In the local terminal, run `roslaunch gravl teleop.launch`.
+6. **Engage Tractor:** Reconnect pins for the steering and hitch actuators. Reconnect velocity pedal clip. Using the controller, raise the blade.
 
-1. Plug in the Logitech Gamepad F310. Then, in a new Terminal, execute `roslaunch gravl teleop.launch`.
-- _This launch file initializes the software necessary to read the controller and publish heading and velocity commands to `/teledrive`._
-2. In a new Terminal, execute `rosrun gravl DriveState DriveState.cpp`.
-- _This command starts the program that takes commands from either `/autodrive` or `/teledrive` and publishes them to `/drive`, to which the hind brain listens._
-3. Turn on the power to Kubo's electronics.
-4. Plug in the Tractor Teensie. Then, in a new Terminal, execute `rosrun rosserial_python serial_node.py _port:=[insert port here] _baud:=115200`. Test steering and velocity actuators BEFORE moving onto the next step.
-- _Example port: `/dev/ttyACM0`. Use Arduino IDE to see to which port the Teensy has connected._
-- _This command connects to the Teensie via rosserial. The port (usually in the form /dev/ttyACM#) can be found through the Arduino IDE by selecting "Tools", then mousing over "Ports". This command also specifies the baud rate of the connection._
-5. Turn Kubo's wheels to the straight position and install the steering column pin; Attach the actuator clip to the velocity pedal.
-6. Release the brakes; Verify that velocity pedal is released; Start the engine.
 
 | **Control**  | L. Joy Vert| R. Joy Horiz |    B Button   |  A Button   |
 |--------------|------------|--------------|---------------|-------------|
