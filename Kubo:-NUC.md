@@ -3,13 +3,24 @@
 Kubo's mid-brain computer is a NUC, a small form factor computer that is able to run ROS. The NUC currently contains Kubo's highest levels of autonomous functionality.
 
 ## Connecting to the NUC
-1. To connect to the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC. The NUC is set up with a static IP address of 192.168.1.2
+### SSHing into NUC
+1. To ssh into the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC. The NUC is set up with a static IP address of 192.168.1.2
 2. Then open a terminal and type `ssh -Y kubo@192.168.1.2`
 - The `-Y` command connects the X11 server from the NUC to your local computer. Practically, this allows programs on the NUC to pull up GUIs on your computer. [(source)](http://linuxcommand.org/lc3_man_pages/ssh1.html)
 3. Enter the same password as earlier
 4. Congrats! You are connected!
 5. Type `xterm` to get a terminal that is more useful
 7. For a proper shutdown, type `sudo systemctl poweroff`.
+
+### Connecting to NUC ROScore
+1. To connect ros nodes on your computer to a roscore running on the NUC, you first have to start a roscore on the NUC. SSH into the NUC following the above instructions, then run `roscore`
+2. On your local device, open a new Terminal and run the following commands:
+```
+export ROS_MASTER_URI=http://192.168.1.2:11311
+export ROS_IP=192.168.1.3
+```
+The first command points to the new ros master location, the second sets up the current static ros ip.
+3. Run whatever nodes you want, you should be able to echo any topics running on the NUC.
 
 ## Setting up SSH Keys
 This eliminates the need to put in a password when connecting to the NUC
