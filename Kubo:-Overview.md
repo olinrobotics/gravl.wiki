@@ -33,12 +33,13 @@ Speed max: ~1.3 mph
 1. **Start Tractor:** With the main electronics switch in the "OFF" position, start the tractor. Make sure the tires are steered straight, the parking brake is off, the engine RPM is as low as possible, and the tractor is in low gear.
 2. **Remove Pins:** Ensure that the pins on the steering and blade control actuators are removed, and the quick-link is detached from the velocity pedal.
 3. **Start Electronics:** Switch the main electronics switch into the "ON" position. Then, open the rear electronics box and start the NUC by pressing the power button on its face.
-4. **Connect to NUC:** Connect to the AGCO SCOPE router and ssh into the NUC (instructions). Open a new terminal and run the following commands [ros-remote-instructions](http://users.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote):
+4. **Connect to NUC:** Connect to the AGCO SCOPE router and ssh into the NUC ([instructions](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)). Open a new terminal and run the following commands [ros-remote-instructions](http://users.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote):
 ```
 export ROS_MASTER_URI=http://192.168.1.2:11311
 export ROS_IP=192.168.1.3
 ```
-5. **Start Tractor Code:** In the remote terminal, run `roslaunch gravl bringup.launch. Plug your controller into your laptop. In the local terminal, run `roslaunch gravl teleop.launch`.
+Note: After you do this, you won't be able to use ROS in that terminal on your own device. To switch back these settings, close and re-open the terminal.
+5. **Start Tractor Code:** In the remote terminal, run `roslaunch gravl bringup.launch`. Plug your controller into your laptop. In the local terminal, run `roslaunch gravl teleop.launch`.
 6. **Engage Tractor:** Reconnect pins for the steering and hitch actuators. Reconnect velocity pedal clip. Using the controller, raise the blade.
 
 
