@@ -91,11 +91,20 @@ rosrun rosserial_arduino make_libraries.py .
 ## Kubo Hindbrain Further Setup
 If you are setting up your system to be able to upload code to Kubo's hindbrain, you will need to download some other libraries. go to [The RoboClaw Wiki Page](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller#programming) for more info.
 
+## Uploading code using the NUC
+
+#### References 
++ https://arduino.stackexchange.com/questions/15893/how-to-compile-upload-and-monitor-via-the-linux-command-line
++ https://github.com/arduino/Arduino/blob/master/build/shared/manpage.adoc
+
 ## Troubleshooting
+#### Error 1:
 ERROR: Upon running Arduino IDE Step 3, got repeats of error: <br/>
  `touch: cannot touch '/home/cnovak/.local/share/icons/hicolor/.xdg-icon-resource-dummy': No such file or directory` <br/>
 IDE works fine, not sure if this error is important.
 
+
+#### Error 2:
 ```
 Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with groovy Arduino
 ```
@@ -104,3 +113,4 @@ Solution 1: Change programmer to Arduino as ISP https://answers.ros.org/question
 Solution 2: Update rosserial
 Solution 3: Check baud rates in launch file + arduino
 Solution 4: Lower baud rates
+Note: Still unsolved - only Nathan's computer works
