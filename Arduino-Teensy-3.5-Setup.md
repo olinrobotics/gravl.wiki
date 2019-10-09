@@ -31,7 +31,7 @@ chmod +x TeensyduinoInstall.linux64
 4. Upon being asked the location for install, select your newly installed arduino folder /opt/arduino-#.#.#:
 5. Go into teensy_patch (a folder in the gravl repository) and copy the resulting files into /opt/<arduino>/hardware/teensy/avr/cores/teensy3/
 ```
-cd catkin_ws/src/gravl/teensy_patch
+cd ~/catkin_ws/src/gravl/teensy_patch
 cp * /opt/arduino-#.#.#/hardware/teensy/avr/cores/teensy3/
 ```
 6. Go into udev_rules and copy the resulting files into /etc/udev/rules.d/
