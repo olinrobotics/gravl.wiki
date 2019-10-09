@@ -36,7 +36,7 @@ cp * /opt/arduino-#.#.#/hardware/teensy/avr/cores/teensy3/
 ```
 6. Go into udev_rules and copy the resulting files into /etc/udev/rules.d/
 ```
-cd catkin_ws/src/gravl/udev_rules
+cd ~/catkin_ws/src/gravl/udev_rules
 sudo cp * /etc/udev/rules.d/
 ```
 
