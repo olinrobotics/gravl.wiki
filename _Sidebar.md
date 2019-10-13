@@ -1,6 +1,7 @@
 ## Table of Contents
-+ [Home Page](https://github.com/olinrobotics/gravl/wiki)
-+ [Search This Wiki](https://github.com/search?l=&q=tractor++repo%3Aolinrobotics%2Fgravl&type=Wikis)
+[Home Page](https://github.com/olinrobotics/gravl/wiki)   
+[Search This Wiki](https://github.com/search?l=&q=tractor++repo%3Aolinrobotics%2Fgravl&type=Wikis)
+
 ### General
 [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)  
 [Parking Lot](https://github.com/olinrobotics/gravl/wiki/Parking-Lot)  
