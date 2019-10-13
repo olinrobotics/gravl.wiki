@@ -2,7 +2,7 @@
 # Overview
 Kubo's mid-brain computer is a NUC, a small form factor computer that is able to run ROS. The NUC currently contains Kubo's highest levels of autonomous functionality.
 
-## Connecting to the NUC
+# Connecting to the NUC
 ### SSHing into NUC
 1. To ssh into the NUC, you first have to connect to the Tractor's Wifi network _AGCO SCOPE_. The password for this network is printed on a label the NUC. The NUC is set up with a static IP address of 192.168.1.2
 2. Then open a terminal and type `ssh -Y kubo@192.168.1.2`
@@ -80,8 +80,44 @@ After the first push, pushing can be done with `git push nuc`.
 Note that it is important to not edit the code on the NUC directly once this is set up. If the code is edited upstream, the upstream repository will no longer accept new commits until the edits are reset.
 
 
-### Connecting the NUC to the internet
+# Connecting the NUC to the internet
 To get wifi on the NUC (for installations and updates), plug in the blue Ethernet cable into the yellow port on the router. The NUC will then be connected to Olin's Network. This will also allow your laptop to be connected to the internet if you are connected to the router.
+
+# Uploading code to the teensy from the NUC
+Right now, the process for deploying code happens in two steps: pushing high level controller code to the NUC (SSH over wifi) and pushing low level controller code to the Teensy (through USB). To simplify the deployment process, there should only be one step that deploys the code to both places at once
+
+
+## Prerequisites:
++ Arduino IDE
+`sudo apt-get install arduino` Note: This installs arduino version 1.8.5 instead of 1.8.9 - we’re not sure if this works, so if you run into issues, install 1.8.9 from the website instead of this command
+
++ Arduino makefile (https://github.com/sudar/Arduino-Makefile)
+Don’t use `sudo apt-get install arduino-mk`, it installs an old version of arduino-mk that doesn’t find `boards.txt`. To install, use the following process:
+    + `cd ~/dev/` (this is specified by the ARDMK_DIR) (if you get an error “No such file or directory,” first run `mkdir ~/dev`)
+    + `git clone https://github.com/olinrobotics/Arduino-Makefile.git`
+We forked it because originally we thought we would need to patch the searching for boards.txt issue, but that was just a problem with versioning. For now, we'll just keep the fork in case we want to make changes in the future
+
++ Pyserial `sudo apt-get install python-serial` or `sudo pip install pyserial`
+> It may be useful to add `pyserial` to the `requirements.txt` file
+
++ TeensyDuino - Follow the instructions listed here: 
+https://www.pjrc.com/teensy/teensyduino.html
+    + Also make sure you copy the Teensy patch from GRAVL and the udev rules as noted [here](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
+
+## Setting the user library path
+To make the makefile version agnostic, we need to set up a symlink to the arduino folder. Within the makefile, we refer to `/opt/arduino/`, but that location typically doesn't exist by default. To create the symlink, run `sudo ln -s /opt/arduino-#.#.#/ /opt/arduino/`
+
+## Library Setup
+#### Roboclaw Library Setup
+Download the Arduino Library and Examples from this website
+https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html
+
+`sudo mv RoboClaw /opt/arduino-#.#.#/libraries`
+
+#### ros_lib Setup
+As noted in [this page](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
+make sure you setup the ros_lib library in the correct location. Instructions are under the "Setting up Rosserial" heading.
+
 
 # Troubleshooting
 If anything goes wrong with SSH, it is possible that openssh-server is not installed anymore for some reason. Connect the NUC to a monitor and keyboard, and `sudo apt install openssh-server` to install the server. To make it launch at startup, run `sudo systemctl enable ssh`.
