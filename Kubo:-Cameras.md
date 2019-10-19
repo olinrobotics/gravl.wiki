@@ -10,8 +10,9 @@ Kubo has two cameras: 1 PointGrey color camera, 1 FLIR thermal camera. The goal 
 
 ## PointGrey Camera
 ### Computer Setup
-1. Install and set up the Pointgrey Camera Driver using the instructions on the ROS pointgrey_camera_driver page ([link](http://wiki.ros.org/pointgrey_camera_driver))
-- Install command: `sudo apt-get install ros-kinetic-pointgrey-camera-driver`
+0. Install flycapture by installing the requirements listed on this repository and running the install script https://github.com/RhobanDeps/flycapture
+1. In you src folder run `git clone https://github.com/ros-drivers/pointgrey_camera_driver` and catkin_make your workspace
+- (DEPRECATED INSTRUCTIONS: Install and set up the Pointgrey Camera Driver using the instructions on the ROS pointgrey_camera_driver page ([link](http://wiki.ros.org/pointgrey_camera_driver))) Install command: `sudo apt-get install ros-kinetic-pointgrey-camera-driver`
 2. Navigate to your Network Settings, choose your wired connection, and click options. Change your IPv4 settings to match those in the image below: <br/>
 ![Screenshot of proper settings for poolcam](https://github.com/olinrobotics/orcas/blob/master/images/171001_Error3Image7.png)
 3. Disable your Ubuntu firewall while using the camera
