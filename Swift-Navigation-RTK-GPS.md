@@ -1,12 +1,42 @@
-# Overview
-The RTK GPS is a GPS system that can operate independently or in coordination with a base station. If the unit operates independently, it is susceptible to the same error other GPS/GNSS systems have. When the unit operates in coordination with a surveyed base station, it gets significantly more accurate. For more information, see Swift Navigation's informational page. ([link](https://support.swiftnav.com/customer/en/portal/articles/2492803-understanding-gps-gnss-rtk-technology))
+# Contents
+* __Overview__
+* __Using the System__
+* __Initial System Setup__
 
-## Software setup
+# Overview
+The RTK GPS is a system of radios, circuit boards, and multiple recievers that are able to collectively localize position on the globe to a much more exact degree than single reciever systems are able to determine.The piksi multi board and reciever pair on Kubo can operate as a single unit, providing an accuracy equal to that of standard GPS/GNSS systems. When the rover unit operates in coordination with a surveyed base station, it gets significantly more accurate.  
+### Sources
+* Swift Navigation: [Understanding GPS/GNSS RTK Technology](https://support.swiftnav.com/customer/en/portal/articles/2492803-understanding-gps-gnss-rtk-technology)
+* Wikipedia: [Real-time kinematic](https://en.wikipedia.org/wiki/Real-time_kinematic)
+
+# Using the System
+### Standard GPS Mode (without Base Station)
+- Power up the tractor
+- Plug the GPS USB connector into your computer
+- Run `roscore`
+- In a separate terminal, run `roslaunch swiftnav_ros swiftnav_ros.launch`
+- In a separate terminal, run `rostopic echo /diagnostics`
+- Drive the tractor around outside until you get a satellite fix and the GPS starts publishing data
+
+### RTK GPS Node (with Base Station)
+- Set up base station following the instructions at the page below: 
+Swift Navigation: [GNSS Antenna Placement Guides](https://support.swiftnav.com/customer/en/portal/articles/2770372)
+- See Piksi Multi Setup above
+
+# Initial Setup
+
+### Piksi Multi Setup
+Follow the instructions at the page below:  
+Swift Navigation: [Piksi Multi - GNSS RTK Position with Stationary Base](https://support.swiftnav.com/customer/en/portal/articles/2771177)
+
+### ROS Driver
 The GPS unit has a custom communication protocol. The Swift binary protocol (SBP) library has to be installed before installing the ros driver.
 
-Official documentation is located on the ROS wiki page for swiftnav_ros ([link](http://wiki.ros.org/swiftnav_ros))
+Follow the instructions at the page below:  
+ROS Wiki: [swiftnav_ros](http://wiki.ros.org/swiftnav_ros)
 
-Instructions based on [this page](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration)
+The following instructions are based on the page below:  
+Github: [ethz_piksi_ros/piksi_multi_rtk_ros](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration)
 
 0. If you still have the deprecated `swiftnav_ros` package installed, make sure to delete it first
 1. Navigate to catkin workspace source directory (e.g. `cd ~/catkin_ws/src`)
@@ -62,15 +92,3 @@ To setup the system for a base station and a rover, see Swift Navigation's docum
 
 ### Piksi Multi Setup for Ardupilot
 The setup for using the Piksi Multi with drones is [here](https://support.swiftnav.com/customer/en/portal/articles/2803651-piksi-multi-ardupilot-integration-guide)
-
-## Running the GPS
-### Without Base Station
-- Power up the tractor
-- Plug the GPS USB connector into your computer
-- Run `roscore`
-- In a separate terminal, run `roslaunch swiftnav_ros swiftnav_ros.launch`
-- In a separate terminal, run `rostopic echo /diagnostics`
-- Drive the tractor around outside until you get a satellite fix and the GPS starts publishing data
-### With Base Station
-- Follow Swift Navigation instructions for base station placement ([link](https://support.swiftnav.com/customer/en/portal/articles/2770372))
-- See Piksi Multi Setup above
