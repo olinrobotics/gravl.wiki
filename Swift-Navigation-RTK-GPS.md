@@ -32,13 +32,10 @@ Swift Navigation: [Piksi Multi - GNSS RTK Position with Stationary Base](https:/
 ### ROS Driver
 The GPS unit has a custom communication protocol. The Swift binary protocol (SBP) library has to be installed before installing the ros driver.
 
-Follow the instructions at the page below:  
-ROS Wiki: [swiftnav_ros](http://wiki.ros.org/swiftnav_ros)
-
 The following instructions are based on the page below:  
 Github: [ethz_piksi_ros/piksi_multi_rtk_ros](https://github.com/ethz-asl/ethz_piksi_ros/tree/master/piksi_multi_rtk_ros#installation-and-configuration)
 
-0. If you still have the deprecated `swiftnav_ros` package installed, make sure to delete it first
+0. If you still have the deprecated `swiftnav_ros` package installed ([link](http://wiki.ros.org/swiftnav_ros)), make sure to delete it first
 1. Navigate to catkin workspace source directory (e.g. `cd ~/catkin_ws/src`)
 2. `git clone https://github.com/ethz-asl/ethz_piksi_ros.git`
 3. cd ethz_piksi_ros/piksi_multi_rtk_ros
