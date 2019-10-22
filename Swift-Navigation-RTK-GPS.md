@@ -56,27 +56,6 @@ Troubleshooting notes:
 If you get a serial port error, try modifying the default serial port setting in `ethz_piksi_ros/piksi_multi_rtk_ros/cfg/piksi_multi_driver_settings.yaml`
 (e.g. change serial_port: '/dev/ttyUSB0' to serial_port: '/dev/ttyACM0’)
 
-# Deprecated Instructions
-### Swiftnav SBP library
-```
-cd Downloads/
-git clone https://github.com/swift-nav/libsbp
-cd libsbp/c/
-mkdir build
-cd build/
-cmake ../
-make
-sudo make install
-```
-
-### Swiftnav ROS driver
-```
-cd catkin_ws/src
-git clone https://github.com/swift-nav/swiftnav_ros
-cd ..
-catkin_make
-```
-
 ## Hardware setup
 The GPS units and radios can be reconfigured. Below is some useful configuration documentation
 
