@@ -43,6 +43,9 @@ sudo sh sudo sh install_flycapture.sh
 ```
 sudo apt -f install
 ```
+
+- the official documentation is [here](https://www.flir.com/support-center/iis/machine-vision/application-note/getting-started-with-flycapture-2.x-and-linux/)
+
 ### Pointgrey Camera Driver
 1. Clone the git repository for the driver into your `~/catkin_ws/src` directory
 ```
