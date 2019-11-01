@@ -41,7 +41,7 @@ sudo sh sudo sh install_flycapture.sh
 ```
 4. If there are dependency errors in any code block above, run this command to fix dependencies and try again
 ```
-sudo apt -f install
+sudo apt-get -f install
 ```
 
 - the official documentation is [here](https://www.flir.com/support-center/iis/machine-vision/application-note/getting-started-with-flycapture-2.x-and-linux/)
