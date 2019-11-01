@@ -24,3 +24,15 @@ The CAD for the camera mount is [here](https://cad.onshape.com/documents/1ea0df5
 Things to remember when collecting data:
 - Focus the camera
 - run test_pointgrey.py while recording to check on what is being picked up real time.
+
+### Troubleshooting
+
+### FlyCapture SDK
+
+1. Run this command to install the dependencies
+```
+sudo apt-get install libraw1394-11 libgtkmm-2.4-1v5 libglademm-2.4-1v5 libgtkglextmm-x11-1.2-dev libgtkglextmm-x11-1.2 libusb-1.0-0
+```
+2. The FlyCapture SDK (a .tar.gz) can be downloaded [here](https://flir.app.boxcn.net/v/Flycapture2SDK/file/434084773799)
+
+3. Extract the file above (using `tar -xvzf <filename` or a folder extractor)
