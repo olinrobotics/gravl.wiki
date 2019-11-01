@@ -35,7 +35,7 @@ sudo apt-get install libraw1394-11 libgtkmm-2.4-1v5 libglademm-2.4-1v5 libgtkgle
 ```
 2. The FlyCapture SDK (a .tar.gz) can be downloaded [here](https://flir.app.boxcn.net/v/Flycapture2SDK/file/434084773799)
 
-3. Extract the file above (using `tar -xvzf <filename` or a folder extractor) and run this command in the folder
+3. Extract the file above (using `tar -xvzf <filename>` or a folder extractor) and run this command in the folder
 ```
 sudo sh sudo sh install_flycapture.sh
 ```
