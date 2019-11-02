@@ -19,15 +19,15 @@ roslaunch pointgrey_camera_driver camera.launch
 
 ### Installation V2
 ```
-apt install -y libraw1394-11
-apt install -y libgtkmm-2.4-dev
-apt install -y libglademm-2.4-dev
-apt install -y libgtkglextmm-x11-1.2-dev
-apt install -y libusb-1.0-0
+sudo apt install -y libraw1394-11
+sudo apt install -y libgtkmm-2.4-dev
+sudo apt install -y libglademm-2.4-dev
+sudo apt install -y libgtkglextmm-x11-1.2-dev
+sudo apt install -y libusb-1.0-0
 
 git clone https://github.com/RhobanDeps/flycapture
 cd flycapture
-yes | sh install_flycapture.sh
+yes | sudo sh install_flycapture.sh
 
 cd ~/catkin_ws/src
 git clone https://github.com/ros-drivers/pointgrey_camera_driver.git
