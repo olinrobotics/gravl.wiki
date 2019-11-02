@@ -17,6 +17,24 @@ roslaunch pointgrey_camera_driver camera.launch
 
 - The official documentation is [here](http://wiki.ros.org/pointgrey_camera_driver#Usage)
 
+### Installation V2
+```
+apt install -y libraw1394-11
+apt install -y libgtkmm-2.4-dev
+apt install -y libglademm-2.4-dev
+apt install -y libgtkglextmm-x11-1.2-dev
+apt install -y libusb-1.0-0
+
+git clone https://github.com/RhobanDeps/flycapture
+cd flycapture
+yes | sh install_flycapture.sh
+
+cd ~/catkin_ws/src
+git clone https://github.com/ros-drivers/pointgrey_camera_driver.git
+cd ..
+catkin_make
+```
+
 ### Mount
 The CAD for the camera mount is [here](https://cad.onshape.com/documents/1ea0df5da3a2caa6c4a83b51/w/2f6814a1da3bb7b362a1108d/e/4a40f00c464d7fee068a540e)
 
