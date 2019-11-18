@@ -1,3 +1,5 @@
+#WARNING: THESE SETTINGS ARE NO LONGER CORRECT
+
 ## Introduction
 Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator and a DC motor, and set up another Roboclaw Motor Controller to drive a second linear actuator. On the first Roboclaw, the linear actuator (M1) controls the velocity pedal of the tractor, while the dc motor (M2) controls the steering wheel. The Roboclaw will in turn be sent position commands for M1 and M2 by the Arduino Teensie on serial port 1. On the second Roboclaw, the linear actuator (M2) controls the lever to raise and lower the hitch on the back of the tractor. This Roboclaw will be sent position commands for M2 by the Teensie on serial port 2.
 ## Parts
