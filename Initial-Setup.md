@@ -44,6 +44,8 @@ catkin_make
 ```
 cd ~/catkin_ws/src/
 git clone https://github.com/olinrobotics/gravl.git
+cd ~/catkin_ws/src/gravl
+sudo ./setup.sh
 cd ~/catkin_ws/
 rosdep install -iry --from-paths src
 catkin_make
