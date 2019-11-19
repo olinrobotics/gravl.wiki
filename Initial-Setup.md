@@ -44,7 +44,7 @@ catkin_make
 ```
 cd ~/catkin_ws/src/
 git clone https://github.com/olinrobotics/gravl.git
-rosinstall ~/catkin_ws/src ~/catkin_ws/src/gravl/gravl.rosinstall
+rosinstall ~/catkin_ws/src https://github.com/olinrobotics/gravl/gravl.rosinstall
 cd ~/catkin_ws/src/gravl
 sudo ./setup.sh
 cd ~/catkin_ws/
