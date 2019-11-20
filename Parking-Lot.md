@@ -18,22 +18,21 @@ Implement visual odometry system for tractor using ROS-based algorithm based on 
 
 
 ## Hardware Projects
-
-## Integration Projects
-+ Giant antenna
-
-## Other Projects
-+ Add waterproof connectors
-+ Redo base station gps
-+ Print keyboard holder
-+ Fix seat headrest
-+ Add grip tape to foot rests
-+ Add foam seat to 2nd seat
-+ Make board to carry gps without trailer
 + Mill out hitch actuator part
 + Waterproofing
 + Encoder mounts
 + Re-do steering system
+## Integration Projects
++ Giant antenna
++ Make board to carry gps without trailer
++ Redo base station gps
+
+## Other Projects
++ Add waterproof connectors
++ Print keyboard holder
++ Fix seat headrest
++ Add grip tape to foot rests
++ Add foam seat to 2nd seat
 + Backup camera
 + Tractor demo behaviors (follow, hand gestures, face detection)
 + Label everything
