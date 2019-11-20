@@ -22,11 +22,11 @@ Implement visual odometry system for tractor using ROS-based algorithm based on 
 + Waterproofing
 + Encoder mounts
 + Re-do steering system
++ Redo base station gps
 
 ## Integration Projects
 + Giant antenna
 + Make board to carry gps without trailer
-+ Redo base station gps
 
 ## Other Projects
 + Add waterproof connectors
@@ -42,3 +42,4 @@ Implement visual odometry system for tractor using ROS-based algorithm based on 
 + Clone wiki locally on Toughbook
 + Label everything
 + Print out team photos for trailer
++ Properly mount NUC screen
