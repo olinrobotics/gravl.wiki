@@ -43,7 +43,10 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
 
 ## Frames
 + Tractor north is -y axis, tractor east is -x axis, and elevation is +z axis (RH coordinate system)
-+ RH coordinate system => left is positive, right is negative
++ RH coordinate system => left is positive, right is negative (for both /cmd_twist and /cmd_vel)
+    + /cmd_twist: -1 max right, 1 max left
+    + /cmd_vel: -45 max right, 45 max left
+
 
 ## Troubleshooting
 #### ERROR 1: 
