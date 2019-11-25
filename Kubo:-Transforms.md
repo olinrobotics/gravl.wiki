@@ -40,6 +40,11 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
   - The origin is assumed to be centered on top of the case.
   - Position: (,,)
   - Heading: (,,)
+
+## Frames
++ Tractor north is -y axis, tractor east is -x axis, and elevation is +z axis (RH coordinate system)
++ RH coordinate system => left is positive, right is negative
+
 ## Troubleshooting
 #### ERROR 1: 
 When launching `localization.launch`, got error `ERROR: cannot launch node of type [robot_localization/ekf_localization_node]: robot_localization`
