@@ -19,6 +19,7 @@ The Roboclaw is a motor controller intended for varied and scaled control of mot
   - *Instructions for wiring, configuring, and programming RoboClaws*
 - RoboClaw Downloads Page: [(link)](http://www.basicmicro.com/downloads)
   - *Links to datasheets, API libraries, CAD, Drivers, etc.*
+- Kubo 1.0 Roboclaw Tuning Documentation: [(link)](https://github.com/olinrobotics/gravl/wiki/(Outdated)-Kubo-Roboclaw-Setup-1.0)
 
 # Wiring
 
