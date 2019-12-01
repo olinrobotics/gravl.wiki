@@ -1,30 +1,36 @@
-#WARNING: THESE SETTINGS ARE NO LONGER CORRECT
 
 ## Introduction
 Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator and a DC motor, and set up another Roboclaw Motor Controller to drive a second linear actuator. On the first Roboclaw, the linear actuator (M1) controls the velocity pedal of the tractor, while the dc motor (M2) controls the steering wheel. The Roboclaw will in turn be sent position commands for M1 and M2 by the Arduino Teensie on serial port 1. On the second Roboclaw, the linear actuator (M2) controls the lever to raise and lower the hitch on the back of the tractor. This Roboclaw will be sent position commands for M2 by the Teensie on serial port 2.
 ## Parts
 *For specific information on these parts, please see the Kubo hardware documentation.* ([documentation](https://github.com/olinrobotics/Tractor/wiki/Kubo:-Current-Hardware))
-- 2X45 RoboClaw Motor Controller
-- Linear Actuator
+
+#### Front Box:
+- 2X45 RoboClaw Motor Controller ([reference](https://www.servocity.com/roboclaw-2x45a-motor-controller))
+- DC Motor
+- Velocity Pedal 10k Potentiometer (from You-Do-It)
 - Steering Actuator
-- Steering Potentiometer
+- Steering 10k Potentiometer (from You-Do-It)
+
+#### Back Box:
+- 2X30 RoboClaw Motor Controller ([reference](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
+- 6in Stroke Length Linear Actuator ([reference](https://www.servocity.com/hda6-2))
 
 ## Procedure
 ### Initial Setup of RoboClaw
 1. Check that stall current of motors can be handled by RoboClaw
-  - Stall current of velocity actuator: 15A
+  - Stall current of velocity actuator: <!--TODO-->
   - Stall current of steering actuator: 44.4A
   - Stall current of hitch actuator: 5A
   - Peak current (per channel) of 2X45 RoboClaw: 60A
 
-2. Install Ion Studio from ION Motion Control website Downloads page ([link](http://www.ionmc.com/downloads))
+2. Install BasicMicro Motion Studio from this website ([link](https://www.basicmicro.com/downloads))
   - Windows throws lots of virus warnings; ignore them, file is safe
 
 3. Wire 12V source to +/- on the main screw terminal 
   - **DOUBLE-CHECK THIS, OTHERWISE YOU KILL THE ROBOCLAW**
   - **MAKE SURE YOUR POWER SUPPLY CAN SOURCE OPERATING CURRENT!** A lead-acid battery is a good choice.
 
-4. Plug RoboClaw into computer via microUSB-USB and update firmware through Ion Studio
+4. Plug RoboClaw into computer via microUSB-USB and update firmware through Basic Micro
 
 ### Setup and Tuning of Potentiometers
 1. Choose resistors for potentiometers in actuators (see p. 81 of RoboClaw User Manual) ([link](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf))
@@ -33,6 +39,9 @@ Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator an
   - **10K Hitch Potentiometer**: In-line resistor value 15K
 
 2. Solder resistors in-line with 5VDC POT line (see next step for identification tables)
+
+TODO
+<!--
 3. Plug encoders and motors into RoboClaw as shown on p. 81 of RoboClaw User Manual
   - **RoboClaw PowerWerx Connectors**: (see image 1 below)
 
@@ -142,4 +151,4 @@ If the encoders are switched, check the box in the "General Settings" window lab
 
 6. Useful link: https://www.pjrc.com/teensy/td_uart.html
 
-*Connor Novak last edited on 17/09/21* <br/>
+-->
