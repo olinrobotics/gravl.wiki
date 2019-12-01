@@ -39,10 +39,10 @@
 ### Electronics
 [Computational Hardware]()  
 - [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller)  
-- [Roboclaw: Setup] https://github.com/olinrobotics/gravl/wiki/RoboClaw-Setup-V2.0  
+- [Roboclaw: Setup](https://github.com/olinrobotics/gravl/wiki/RoboClaw-Setup-V2.0)  
 - [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)  
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)  
-- [Toughbook: Field Laptop](https://github.com/olinrobotics/gravl/wiki/Toughbook)
+- [Toughbook: Field Laptop](https://github.com/olinrobotics/gravl/wiki/Toughbook)  
 
 [Sensor Hardware]()  
 - [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
