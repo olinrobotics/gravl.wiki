@@ -1,6 +1,10 @@
 # Overview
 Because GRAVL aims to create undergraduate research platforms capable of supporting a wide variety of projects, the team always has more projects than directed student-hours in a semester. This page serves as a parking lot for project ideas that can be tackled by future student teams, along with possible resources for those projects. These ideas can be developed into project proposals for upcoming semesters as necessary.
 
+## Priority Projects
+- Electrical e-stop (cut off motor power with current E-stop system)
+- Electrical motor shutoff (if potentiometer resistance gets too low or too high, motor power is disconnected)
+
 ## Software Projects
 - Lightweight Visual Odometry for Mobile Robots: 
 Implement visual odometry system for tractor using ROS-based algorithm based on paper from Rawashdeh Research Group ([link](http://sar-lab.net/2018/09/27/lightweight-visual-tracking-lvt-source-code-and-paper-published/))  
