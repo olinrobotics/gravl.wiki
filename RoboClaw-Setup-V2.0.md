@@ -52,6 +52,11 @@ Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator an
 ### Position Settings page
 <img src="https://lh3.googleusercontent.com/M36yfL15_IIb6w-iUqsPUR5rUfUWdGDJH8ITo5NqUjjqKw6sbArMlnDQK06MTQipWJuAk80xmnUTqLB_7KtMPc4hYt3hpbTQeuckDci4XXqLnOlCF6JYzGYDxCxkmoskg6VEdUW5vHL5uLtrTkX37S-NWyUE1FHX4fzUkkCzyC8LxJXaArhIZFssTaCAglM7Jb833W34GAu39Sb5CQkY8TNaIRwI4q0Miz2qxCKQw6m1wRV-ECf8eC8Upg8FBkeZ1mubA4z0FIS9hGY6jTa4kVqrsQHweFrH24zVecRmAUsamJ07ZfsVZncoMmlnt4CQ4pMz5M3E7gWP0iYOvZTeZqb160dLsubrWclYLJpCaAZooiE42VQaTnVvApjz6X_WAghXz0fGUYmpMcOp2-v2v8hfAFz9t3ahsNB8HFI8Vd0J7miArk1nL-EPjR6sx9hcCqCX0k4zvv9Q71EHA286retmtmtVt56ygagnF3vQ-lYf2Q-eUwbvsSNYceYeJvNYSocyYPTRD2zD9twOO8FWK3FKThmLBci29oo3qUqG9gzdDsJ4tZwvBqrjuDzg1_nT9N6i2_8hzqaxN0DCawkyhow7jQe4Agw_-xTyo2BRXxi9SxNyIr5iH5eVb1yb1W-OzM65kNzQSiPosctwZR5_2nbqZF0nIWCs8I2Gjlb2xVAmerwlBjsQdgY=w512-h349-no" width="700">
 
+## Misc Notes
++ Potentiometers are susceptible to noise, deadzone in RoboClaw changes measurement sensitivity
++ Full potentiometer range in the RoboClaw is 0 to ~1750, we further limit the range in firmware to prevent breaking it. If you get readings outside that range, the potentiometer is probably broken
++ Current values that we use for the potentiometer can be found in the hindbrain.h file
+
 <!--
 3. Plug encoders and motors into RoboClaw as shown on p. 81 of RoboClaw User Manual
   - **RoboClaw PowerWerx Connectors**: (see image 1 below)
