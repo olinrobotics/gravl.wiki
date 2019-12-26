@@ -19,6 +19,7 @@ Speed max: ~1.3 mph
 - NUC: Documentation on Kubo's mid-brain, its interface, and how to use it. ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-NUC))
 - Roboclaw Setup: Steps taken to set up Roboclaw Motor Controller for Kubo hind-brain ([documentation](https://github.com/olinrobotics/tractor/wiki/Kubo:-Roboclaw-Setup))
 - TF Transforms: Documentation of coordinate frames and references for Kubo and its sensors. ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-Transforms))
+- Mechanical: Documentation of mechanical systems on Kubo. ([documentation](https://github.com/olinrobotics/gravl/wiki/Kubo:-Mechanical))
 
 ## Missions
 - **IMPACT-HCP**: Developing an autonomous supply chain for the army's front-line using autonomous ground and air vehicles to transport goods.
