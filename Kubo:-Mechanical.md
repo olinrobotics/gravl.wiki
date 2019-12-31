@@ -1,9 +1,9 @@
 ## Velocity Actuation System
-###Overview
+### Overview
 This system serves the purpose of controlling the tractor's velocity by setting the heights of the velocity and reverse pedals. Remember that there is a pedal that controls the tractor's velocity rather than acceleration and a separate pedal that puts you in reverse. The two pedals are connected and rotate around the same axle. However, the radius each turns around is different. The radius of the reverse pedal is less than that of the velocity pedal. Besides that obstacle, this system needs to be designed so that one can remove the system with some ease and drive the tractor like a normal tractor. 
-###Past System
+### Past System
 The previous design was a pulley cable connected to a linear actuator and the velocity pedal. There were a few problems with this design. Since it was a cable, it could only pull the pedal, but not push. This meant we could not actuate the reverse pedal. Additionally, it was quite bulky, so much so that the tire would bump into the box that held the linear actuator while turning. This meant that the right turning radius suffered. Adding another linear actuator and pulley cable on the reverse pedal would overconstrain the system. It would also add more unnecessary bulk to the area.
-###Current System
+### Current System
 The current system is a chain actuated system. There is a sprocket on a motor and another free-spinning sprocket to reach the reverse pedal. When the sprocket would spin clockwise, it would pull the velocity pedal down and the reverse pedal up, and when it would spin counter-clockwise it would pull the reverse pedal down and velocity pedal up.
 
 1. Motor: I specced a motor by determining the force required to push the pedal down using a scale. I also wanted the motor to have an encoder attached to it to keep track of how many turns it has made (necessary for programming the system). The current motor is a [118 RPM HD Premium Planetary Gear Motor w/Encoder](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor-w-encoder) from ServoCity.
