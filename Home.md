@@ -13,6 +13,9 @@ For some examples of previous robotic work performed by the lab, see these links
 + "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
 + "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) 
 
+## Projects
++ [[Spring 2020 Projects]]
+
 ## Repositories
 The following repositories are used and maintained by GRAVL:
 + [gravl](https://github.com/olinrobotics/gravl) - Low-level firmware and software for running Kubo, our full-scale tractor
