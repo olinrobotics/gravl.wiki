@@ -14,6 +14,7 @@ The current RTK GPS base station is neither well designed nor waterproof. The pr
 - All connectors on board accessible for cables
 - Enclosure is rated to IP65 ([IP Rating Chart](http://www.dsmt.com/resources/ip-rating-chart/))
 - Box has no pass-through wires (all connections have ports externally to the box
+- Can fully set up GPS without opening the enclosure
 
 # Steps
 1. Replicate or download the following parts in CAD:
@@ -36,7 +37,8 @@ The current RTK GPS base station is neither well designed nor waterproof. The pr
   - _Fan intake and output should be on the bottom of the box to protect from inclement weather, stand-offs to allow for proper airflow_
 - Breakout LEDs
   - _Quick diagnostics of salient settings on the boards through breaking out LEDs to outer surface of enclosure_
-
+- Breakout reset button
+  - _Ability to press board reset button without opening enclosure._
 # Images
 
 TODO Insert images of current components here  
