@@ -1,4 +1,5 @@
 # Overview
+<Insert current image here>
 The current RTK GPS base station is neither well designed nor waterproof. The project would consist of specing and installing waterproof connectors for the side of the box, mounting all the IC boards rigidly within the box, and mounting the radio antenna.
 
 # Skills
@@ -33,3 +34,11 @@ The current RTK GPS base station is neither well designed nor waterproof. The pr
   - _Fan intake and output should be on the bottom of the box to protect from inclement weather, stand-offs to allow for proper airflow_
 - Breakout LEDs
   - _Quick diagnostics of salient settings on the boards through breaking out LEDs to outer surface of enclosure_
+
+# Images
+<Insert images of current components here>
+
+- Enclosure  
+- Connectors  
+- Boards  
+- Open side plate  
