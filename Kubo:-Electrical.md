@@ -1,0 +1,36 @@
+# Overview
+This page documents the tractor's electrical systems, and is divided into the following sections:
+- **Tractor Electronics**: All information about and modifications to the electrical system
+- **Vehicle Control**: Dashboard Motor Control Unit, manages velocity and steering
+- **Hitch Control**: Rear Motor Control Unit, manages height and pitch of 3-point hitch
+- **Power Distribution**: Batteries, Fuses, Regulators
+- **Computation**: High level Sensors, Communication Hardware, Computers
+- **Safety System**: E-Stop, Tractor Safety Switches
+
+# EStop System
+
+### Tractor Safety System
+The original B7510 platform on which Kubo is built has built-in systems to ensure that the driver never activates or operates the vehicle in an unsafe state. This system consists of a set of safety switches that sense the state of the vehicle, relays that control the electrical transfer from the battery to various components that start or run the tractor, and an integrated circuit known as the Operator Presence Controller (OPC). For more information, please consult the B7510 Workshop Manual (NOT the Operator's Manual).
+
+(Imsert opc image here)
+
+Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor ([source](https://www.tractorbynet.com/forums/owning-operating/262010-tractor-acronyms-2.html)). As such, in the diagram below, see the right hand dotted panel for the switches installed on Kubo. There is no Mid PTO Switch, due to the lack of bucket attachment capability.
+
+(Insert wiring image here)
+
+**Switches**  
++ Rear PTO Switch: The Power Take-Off switch on the left hand side of the seat is connected - ensures that the Power Take-Off does not start spinning when the tractor starts.
++ Seat Switch 1: Seat Switch 1 underneath the seat is connected - ensures that the operator is sitting the seat when the tractor starts.  
+  + *Note: this switch has been bypassed with a jumper so that the tractor will start without an operator in the seat.*
++ Seat Switch 2: Seat Switch 2 underneath the front lip of the seat is disconnected - ensures that the seat is not tipped forward when the tractor starts.
++ HST Pedal Switch: Hydrostatic Transmission Pedal Switch near the velocity pedal is connected - ensures that the pedal is in the neutral position when the tractor starts.
++ !!! Clutch Pedal Switch: Clutch Pedal Switch underneath left side of the tractor is connected - ensures that the clutch pedal is pressed when starting the tractor.  
+  + *Note: this switch is on the output of the OPC rather than the input, which means that the OPC can output a "start" signal, but if the clutch is not depressed, the Engine Stop Solenoid will allow the engine to start, but the Starter will not receive power to start the tractor.*
+
+**Controls**
++ Key Stop Relay (KSR): KSR connects battery power to the Engine Stop Solenoid when it is activated by the OPC.
++ Starter: Starter turns over the engine the first few times to get the enginer started when it is provided power by the OPC.
+  + *Note: the Clutch Pedal Switch must be depressed*
+
+### Emergency Stop (EStop) System
+Kubo has multiple EStop buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series.
