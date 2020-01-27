@@ -5,11 +5,11 @@ This page documents the tractor's electrical systems, and is divided into the fo
 - **Hitch Control**: Rear Motor Control Unit, manages height and pitch of 3-point hitch
 - **Power Distribution**: Batteries, Fuses, Regulators
 - **Computation**: High level Sensors, Communication Hardware, Computers
-- **Safety System**: E-Stop, Tractor Safety Switches
+- **[Safety System](#safety-system)**: [OPC System](#opc-system), [EStop Circuit](#emergency-stop-system)
 
-# EStop System
+# Safety System
 
-### Tractor Safety System
+### OPC System
 The original B7510 platform on which Kubo is built has built-in systems to ensure that the driver never activates or operates the vehicle in an unsafe state. This system consists of a set of safety switches that sense the state of the vehicle, relays that control the electrical transfer from the battery to various components that start or run the tractor, and an integrated circuit known as the Operator Presence Controller (OPC). For more information, please consult the B7510 Workshop Manual (NOT the Operator's Manual).
 
 (Imsert opc image here)
@@ -32,5 +32,7 @@ Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor 
 + Starter: Starter turns over the engine the first few times to get the enginer started when it is provided power by the OPC.
   + *Note: the Clutch Pedal Switch must be depressed*
 
-### Emergency Stop (EStop) System
-Kubo has multiple EStop buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series.
+### Emergency Stop System
+Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series. This circuit is intended to perform two functions:  
+1. Cut power to the Engine Stop Solenoid when an EStop is pressed, shutting off the engine and bringing the tractor to a halt.
+2. Cut power to Kubo's hindbrain and actuators when an EStop is pressed.
