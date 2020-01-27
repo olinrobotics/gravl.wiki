@@ -27,12 +27,15 @@
 [Arduino Teensy Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup) 
 
 ### Platforms
-[Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
-- [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
 
 [Kubo: Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)  
-- [Electrical](https://github.com/olinrobotics/gravl/wiki/Kubo:-Current-Hardware)  
-- [Software]()  
+- [[Electrical|Kubo: Electrical]]
+- [[Mechanical|Kubo: Mechanical]]
+- [[Hardware|Kubo: Hardware]]
+- [Software]() 
+
+[Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
+- [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
 
 [SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
 
