@@ -12,11 +12,11 @@ This page documents the tractor's electrical systems, and is divided into the fo
 ### OPC System
 The original B7510 platform on which Kubo is built has built-in systems to ensure that the driver never activates or operates the vehicle in an unsafe state. This system consists of a set of safety switches that sense the state of the vehicle, relays that control the electrical transfer from the battery to various components that start or run the tractor, and an integrated circuit known as the Operator Presence Controller (OPC). For more information, please consult the B7510 Workshop Manual (NOT the Operator's Manual).
 
-(Imsert opc image here)
+_The following image shows the schematic for the OPC circuit from the aforementioned manual:_
 
-Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor ([source](https://www.tractorbynet.com/forums/owning-operating/262010-tractor-acronyms-2.html)). As such, in the diagram below, see the right hand dotted panel for the switches installed on Kubo. There is no Mid PTO Switch, due to the lack of bucket attachment capability.
+[[images/200126_gravl_opc-wiring-diagram.jpg]]
 
-(Insert wiring image here)
+Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor ([source](https://www.tractorbynet.com/forums/owning-operating/262010-tractor-acronyms-2.html)). As such, in the diagram above, there is no Mid PTO Switch (10) due to the lack of bucket attachment capability.
 
 **Switches**  
 + Rear PTO Switch: The Power Take-Off switch on the left hand side of the seat is connected - ensures that the Power Take-Off does not start spinning when the tractor starts.
@@ -31,6 +31,11 @@ Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor 
 + Key Stop Relay (KSR): KSR connects battery power to the Engine Stop Solenoid when it is activated by the OPC.
 + Starter: Starter turns over the engine the first few times to get the enginer started when it is provided power by the OPC.
   + *Note: the Clutch Pedal Switch must be depressed*
+
+
+_The following image shows the location of the OPC and Key Stop Relay (KSR):_
+
+[[images/200126_gravl_opc-dashboard-diagram.jpg]]
 
 ### Emergency Stop System
 Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series. This circuit is intended to perform two functions:  
