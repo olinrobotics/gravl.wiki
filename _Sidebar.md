@@ -28,16 +28,16 @@
 
 ### Platforms
 
-[Kubo: Tractor](https://github.com/olinrobotics/tractor/wiki/Kubo:-Overview)  
+##### [[Kubo: Tractor|Kubo: Overview]]  
 - [[Electrical|Kubo: Electrical]]
 - [[Mechanical|Kubo: Mechanical]]
 - [[Hardware|Kubo: Hardware]]
 - [Software]() 
 
-[Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
+##### [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
 - [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
 
-[SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
+##### [SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
 
 ### Electronics
 [Computational Hardware]()  
