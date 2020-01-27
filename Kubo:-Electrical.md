@@ -42,9 +42,11 @@ Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations 
 1. Cut power to the Engine Stop Solenoid when an EStop is pressed, shutting off the engine and bringing the tractor to a halt.
 2. Cut power to Kubo's hindbrain and actuators when an EStop is pressed.
 
-_The following image shows the modifications to the OPC circuit to integrate the Estop System:_
-
-[[images/200127_gravl_safety-wiring-diagram.png]]
-
 - (15) Ice Cube Relay (TODO add specs)
 - (16) Latching EStop (TODO add link to specs)
+
+To determine an appropriate circuit design that would allow for these two functions while minizing the current draw of the circuit, the following experiment was conducted: [[Safety System Electrical Experiments]]
+
+_THIS IMAGE IS OUT OF DATE, AND DOESN'T TAKE INTO ACCOUNT EXPERIMENTS FROM 2020-01-27!:_
+
+[[images/200127_gravl_safety-wiring-diagram.png]]
