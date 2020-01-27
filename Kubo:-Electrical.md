@@ -41,3 +41,10 @@ _The following image shows the location of the OPC and Key Stop Relay (KSR):_
 Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series. This circuit is intended to perform two functions:  
 1. Cut power to the Engine Stop Solenoid when an EStop is pressed, shutting off the engine and bringing the tractor to a halt.
 2. Cut power to Kubo's hindbrain and actuators when an EStop is pressed.
+
+_The following image shows the modifications to the OPC circuit to integrate the Estop System:_
+
+[[images/200127_gravl_safety-wiring-diagram.png]]
+
+- (15) Ice Cube Relay (TODO add specs)
+- (16) Latching EStop (TODO add link to specs)
