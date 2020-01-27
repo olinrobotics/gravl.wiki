@@ -15,7 +15,7 @@ Ice Cube Relay coil was connected to a power supply at a given voltage, and curr
 ### Experiment B: Current draw from 2 Relays in Series
 Ice Cube Relay coils in series was connected to a power supply at a given voltage, and current limit was increased until both relays audibly clicked.
 
-__The following image displays the circuit diagram:__
+_The following image displays the circuit diagram:_
 
 [[images/200127_gravl_relay-series-diagram.png]]
 
@@ -32,7 +32,7 @@ __The following image displays the circuit diagram:__
 ### Experiment C: Current draw from 2 Relays in Parallel
 Ice Cube Relay coils in parallel were connected to a power supply at a given voltage, and current limit was increased until both relays audibly clicked.
 
-__The following image displays the circuit diagram:__
+_The following image displays the circuit diagram:_
 
 [[images/200127_gravl_relay-parallel-diagram.png]]
 
