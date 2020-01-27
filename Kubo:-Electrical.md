@@ -14,7 +14,7 @@ The original B7510 platform on which Kubo is built has built-in systems to ensur
 
 _The following image shows the schematic for the OPC circuit from the aforementioned manual:_
 
-[[200126_gravl_opc-wiring-diagram.jpg]]
+[[images/200126_gravl_opc-wiring-diagram.jpg]]
 
 Kubo is a B7510DTN, which stands for Dual Tractor 4wd, Narrow Specialty Tractor ([source](https://www.tractorbynet.com/forums/owning-operating/262010-tractor-acronyms-2.html)). As such, in the diagram above, there is no Mid PTO Switch (10) due to the lack of bucket attachment capability.
 
