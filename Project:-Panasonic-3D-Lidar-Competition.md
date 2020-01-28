@@ -1,0 +1,25 @@
+# Overview
+
+# Fall 2019
+
+# Spring 2020
+
+## Main Steps
+### Priority: HIGH
+- [ ] Fix OPC & Safety System
+- [ ] Train ML Algorithms on new data collected from Waymo-OD
+- [ ] Update Panasonic Lidar transform
+- [ ] Update person-follow node to follow point in 2D space
+- [ ] Write Panasonic Lidar node to output person location as point in 2D space
+- [ ] Test batching algorithm on simulated data
+
+### Priority: MEDIUM
+- [ ] Write script to generate training data from Panasonic Lidar
+- [ ] Collect training data of cones to augment Waymo Dataset
+- [ ] Retrain ML Algorithms on additional cone data
+
+### Priority: LOW
+
+# Extensions
+- Combine with CV algorithm to resolve multi-person confusion
+- Set type of object to follow, allow tractor to follow vehicles
