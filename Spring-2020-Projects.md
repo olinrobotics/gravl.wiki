@@ -8,4 +8,4 @@ The following page documents the projects being worked on during the Spring 2020
 - [[Project: RTK GPS Base Station Enclosure Design]]
 
 ### Sensors
-- [Blade Sensors](https://github.com/olinrobotics/gravl/wiki/Blade-Sensors)
+- [Project: Blade Sensors](https://github.com/olinrobotics/gravl/wiki/Blade-Sensors)
