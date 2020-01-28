@@ -42,11 +42,13 @@ Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations 
 1. Cut power to the Engine Stop Solenoid when an EStop is pressed, shutting off the engine and bringing the tractor to a halt.
 2. Cut power to Kubo's hindbrain and actuators when an EStop is pressed.
 
-- (15) Ice Cube Relay (TODO add specs)
-- (16) Latching EStop (TODO add link to specs)
+- (15) [Ice Cube Relay](https://www.parts-express.com/12-vdc-automotive-5-pin-relay-spdt-30-40a-bosch-type--330-073)
+- (16) [Latching EStop](TODO add link to specs)
 
-To determine an appropriate circuit design that would allow for these two functions while minizing the current draw of the circuit, the following experiment was conducted: [[Safety System Electrical Experiments]]
+To determine an appropriate circuit design that would allow for these two functions while minizing the current draw of the circuit, the following experiment was conducted: [[Safety System Electrical Experiments]]. The results from this experiment demonstrated two conclusions:
+1. The relays must be installed in parallel to ensure that sufficient current is supplied for switching.
+2. When the relays are installed in parallel, a sufficient margin of resistance exists to account for the resistance of the estop wiring circuit.
 
-_THIS IMAGE IS OUT OF DATE, AND DOESN'T TAKE INTO ACCOUNT EXPERIMENTS FROM 2020-01-27!:_
+_The following image shows additional proposed wiring in black, and current wiring in grey:_
 
 [[images/200127_gravl_safety-wiring-diagram.png]]
