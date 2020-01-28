@@ -1,5 +1,5 @@
 ## Overview
-Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
+Documentation of autonomous hardware mounted on Kubo as of 2020/01/27.
 
 ### Computational Hardware
 
@@ -45,7 +45,7 @@ Documentation of autonomous hardware mounted on Kubo as of 18/10/26.
 | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/h/d/hda4_2.jpg" width="150"> <br/> | 4" Stroke 25 lb Thrust Linear Actuator | ([reference](https://www.servocity.com/hda4-2)) |
 | <img src="https://www.actuatorzone.com/media/catalog/product/cache/1/thumbnail/9df78eab33525d08d6e5fb8d27136e95/p/a/pa-14p-3.png" width="150"> | 6" Stroke 35 lb Thrust Linear Actuator | ([reference](https://www.progressiveautomations.com/linear-actuator-with-potentiometer)) ([documentation](https://www.progressiveautomations.com/media/catalog/pdf/Linear_Actuator_with_Potentiometer_PA-14P.pdf)) |
 
-### Safety System ([[documentation|Safety System Electrical Experiments]])
+### Safety System ([[documentation|Kubo: Electrical]])
 
 | Image | Hardware | Links |
 |-------|----------|-------|
