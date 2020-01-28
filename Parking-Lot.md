@@ -6,8 +6,7 @@ Because GRAVL aims to create undergraduate research platforms capable of support
 - Electrical motor shutoff (if potentiometer resistance gets too low or too high, motor power is disconnected)
 
 ## Software Projects
-- Lightweight Visual Odometry for Mobile Robots: 
-Implement visual odometry system for tractor using ROS-based algorithm based on paper from Rawashdeh Research Group ([link](http://sar-lab.net/2018/09/27/lightweight-visual-tracking-lvt-source-code-and-paper-published/))  
++ Lightweight Visual Odometry for Mobile Robots: _Implement visual odometry system for tractor using ROS-based algorithm based on paper from Rawashdeh Research Group ([link](http://sar-lab.net/2018/09/27/lightweight-visual-tracking-lvt-source-code-and-paper-published/))_
 
 + Slip detection 
 + Obstacle detection and avoidance
@@ -22,9 +21,10 @@ Implement visual odometry system for tractor using ROS-based algorithm based on 
 ## Hardware Projects
 + Mill out hitch actuator part
 + Waterproofing
-+ Encoder mounts
++ [[Steering Angle Sensor|Project: Direct Operator Control Measurement]]: _Design and mount a sensing system to directly measure the tractor's steering angle._
++ [[Velocity Pedal Sensor|Project: Direct Operator Control Measurement]]: _Design and mount a sensing system to directly measure the tractor's velocity pedal angle._
 + Re-do steering system
-+ Redo base station gps
++ [[Project: RTK GPS Base Station Enclosure Design]]
 
 ## Integration Projects
 + Giant antenna
