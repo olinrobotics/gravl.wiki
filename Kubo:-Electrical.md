@@ -38,17 +38,14 @@ _The following image shows the location of the OPC and Key Stop Relay (KSR):_
 [[images/200126_gravl_opc-dashboard-diagram.jpg]]
 
 ### Emergency Stop System
-Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series. This circuit is intended to perform two functions:  
+Kubo has multiple Emergency Stop (EStop) buttons placed in accessible locations throughout the vehicle. all of these buttons are latching switches that break a circuit when pressed, and are all connected in series. This circuit is intended to perform two functions:
 1. Cut power to the Engine Stop Solenoid when an EStop is pressed, shutting off the engine and bringing the tractor to a halt.
 2. Cut power to Kubo's hindbrain and actuators when an EStop is pressed.
-
-- (15) [Ice Cube Relay](https://www.parts-express.com/12-vdc-automotive-5-pin-relay-spdt-30-40a-bosch-type--330-073)
-- (16) [Latching EStop](TODO add link to specs)
 
 To determine an appropriate circuit design that would allow for these two functions while minizing the current draw of the circuit, the following experiment was conducted: [[Safety System Electrical Experiments]]. The results from this experiment demonstrated two conclusions:
 1. The relays must be installed in parallel to ensure that sufficient current is supplied for switching.
 2. When the relays are installed in parallel, a sufficient margin of resistance exists to account for the resistance of the estop wiring circuit.
 
-_The following image shows additional proposed wiring in black, and current wiring in grey:_
+_The following image shows additional proposed wiring in black, and current wiring in grey. The new hardware shown below is listed on the wiki page [[Kubo: Hardware]]:_
 
 [[images/200127_gravl_safety-wiring-diagram.png]]
