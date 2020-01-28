@@ -1,0 +1,1 @@
+The blade sensors are ultrasonic sensors that sense the amount of dirt accumulated in the bucket.
