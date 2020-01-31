@@ -2,13 +2,15 @@
 
 import matplotlib.pyplot as plt
 import numpy as np
+import pdb
 import sys
 
 # Measured Values
-R1 = 90 # Coil resistance of 1st Relay
-R2 = 90 # Coil resistance of 2nd Relay
+Rmeasured = 43.5 # Measured resistance of entire Estop circuit
+R1 = 92 # Coil resistance of 1st Relay
+R2 = 83 # Coil resistance of 2nd Relay
 R3 = 20 # Adjustable resistance
-IMin = 0.08 # Minimum switching current of relays, Amps
+IMin = 0.1 # Minimum switching current of relays, Amps
 V = np.arange(11.5, 13.1, 0.1) # Predicted Battery Voltages
 
 def get_current(v, r1, r2, r3=0, config='series'):
@@ -41,6 +43,7 @@ def get_current(v, r1, r2, r3=0, config='series'):
 
     return out
 
+
 def plot_current_over_voltage(v, r1, r2, r3, imin, config='series'):
     """Plots current in both relays through a range of voltages.
 
@@ -69,6 +72,44 @@ def plot_current_over_voltage(v, r1, r2, r3, imin, config='series'):
         'Relay 2 Current', 'Total Current'])
     plt.show()
 
+
+def get_r3_given_current(v, i_min, r1, r2=None, config='parallel'):
+    """Chooses an r3 for a given min current.
+
+    Given a minimum current for both relays, chooses an r3 such that
+    the highest resistance relay has at least imin current at the lowest v.
+    if in series mode, populate r1 and not r2.
+
+    """
+    # pdb.set_trace()
+    if config == 'parallel':
+        i_relay = min(get_current(v[0], r1, r2, config=config))
+        if i_relay < i_min:
+            raise ValueError(
+                "Relay parallel resistance brings current lower than i_min!")
+        else:
+            v1 = i_min * max(r1, r2)
+            i_min2 = v1 / min(r1, r2)
+            i_total = i_min + i_min2
+            rout = (v[0] - v1)/i_total
+
+    elif config == 'series':
+        i_relay = v[0]/r1
+        if i_relay < i_min:
+            raise ValueError(
+                "Relay series resistance brings current lower than i_min!")
+        else:
+            v1 = i_min * r1
+            rout = (v[0] - v1)/i_relay
+
+    return rout
+
+
 if __name__ == "__main__":
-    plot_current_over_voltage(V, R1, R2, R3, IMin, 'series')
-    plot_current_over_voltage(V, R1, R2, R3, IMin, 'parallel')
+    # plot_current_over_voltage(V, R1, R2, R3, IMin, 'series')
+    r3 = get_r3_given_current(V, IMin, R1, R2, 'parallel')
+    print(f"Optimal 3rd resistance (calculated): {r3}")
+    r3 = get_r3_given_current(V, IMin, Rmeasured, config='series')
+    print(f"Optimal 3rd resistance (measured): {r3}")
+    # plot_current_over_voltage(V, Rmeasured, r3, IMin, 'series')
+    plot_current_over_voltage(V, R1, R2, 10, IMin, 'parallel')
