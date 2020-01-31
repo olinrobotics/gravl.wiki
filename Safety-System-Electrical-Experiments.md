@@ -1,5 +1,6 @@
 # Overview
-The following document shows the experiments and calculations run to determine current draw for the safety systems. Code for the calculation is located at [[scripts/relay_calc.py]].
+The following document shows the experiments and calculations run to determine current draw for the safety systems. Code for the calculation is located in the `wiki.gravl` repository under `scripts/relay_calc.py`.  
+_Note: This is NOT the `gravl` repository. Click "Clone this wiki locally" below the Table of Contents on the right hand side to access the `wiki.gravl` repository._
 
 # Experimental Results
 ### Experiment A: Current draw from 1 Relay
@@ -51,10 +52,15 @@ _The following image displays the circuit diagram:_
 | 13.0      | 200       | 280        |
 
 ### Calculation D: Current draw from 2 Relays in Parallel
-For Calculation D, the resistance of both relays was increased to 90 ohms to represent a worst case scenario. It was determined that adding 20 Ohms of resistance in series with the parallel pair of relays will keep the current in each relay above the minimum switching current. The resistance of the estop circuit should be beneath this threshold, preferably by a large factor of safety.
+For Calculation D, it was determined that adding 20 Ohms of resistance in series with the parallel pair of relays will keep the current in each relay above the minimum switching current. The resistance of the estop circuit should be beneath this threshold, preferably by a large factor of safety.
 
-[[images/200127_gravl_relay-parallel-current-plot2.png]]
+[[images/200131_gravl_relay-parallel-current-plot2.png]]
 
-- [ ] Calculate the actual resistance of the other things in the tractor's circuit
-- [ ] Update the graph above to represent it, and change the resistance of the relays to the 90/78 value
-- [ ] Explain where the relay calculation script is
+### Experiment D: Restance & Current Measurements Before & After R3 Installation
+
+| | Resistance | Current |
+|-|------------|---------|
+| __R3 = 0 Ohms__ | 43 Ohms | 270 mA |
+| __R3 = 10 Ohms__ | 53 Ohms | 230 mA |
+
+The final current of 230 mA is close to the total current shown in calculation D. It is on the higher side, which provides the circuit a factor of safety, since too low will fail to activate the relays.
