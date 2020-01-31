@@ -38,6 +38,15 @@ _The following image shows the location of the OPC and Key Stop Relay (KSR):_
 
 [[images/200126_gravl_opc-dashboard-diagram.jpg]]
 
+# System V1
+The original tractor Emergency Stop System documentation from the 2014 team consisted of a single email sent to the team from one of the prior scope members, Ken Berry, which read as follows:
+> I added a jumper in the wiring in the dash for you to hook up the E-stops. Currently there are two wires disconnected: a white-and-blue one coming from the wiring harness (with a spade connector on the end) and a red one coming out of the black key-stop relay (see picture below). When you turn the key to "RUN", the blue-and-white wire energizes that relay which in turn energizes the fuel shutoff solenoid. If you break the connection between that wire and the relay, the fuel shutoff solenoid closes and shuts off the engine. I removed the blue-and-white wire from the plug (that plugs into the relay) and put that red wire in where it was. If you wire your e-stops in series between the blue-and-white wire and the red wire, pushing any of the e-stops will kill the engine immediately. Additionally, it will prevent the engine from starting if one of the e-stops is engaged. That wire only supplies like .13A at 12V with the key on (I tested it), so it should work well with the small gauge wire y'all are using for your estops. My only request is that you not cut the blue-and-white wire. I want to avoid cutting the stock wiring harness as much as possible, which is why I set this up the way I did.  
+
+The following image accompanied the email:  
+[[images/140000_gravl_estop-documentation.jpeg]]
+
+The blue-and-white wire referred to by Ken Berry is the signal output from the OPC - severing this connection with the E-Stop buttons would prevent signals from the OPC from reaching the KSR. Experiments from Fall 2019 in preparation for editing the circuit found that as resistance was added to the line in question, the voltage held across the line dropped, warning of too much load on the line. When a relay was added in an effort to shut off the motor power with the estops, the coil resistance added to the line broke the OPC (Operator Presence Controller). System V2 was designed and implemented in Spring 2020 to fix this problem.
+
 # System V2
 
 ## Emergency Stop System Intent
