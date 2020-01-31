@@ -64,3 +64,6 @@ For Calculation D, it was determined that adding 20 Ohms of resistance in series
 | __R3 = 10 Ohms__ | 53 Ohms | 230 mA |
 
 The final current of 230 mA is close to the total current shown in calculation D. It is on the higher side, which provides the circuit a factor of safety, since too low will fail to activate the relays.
+
+# Navigation
+### Back to [[Kubo: Safety System]]
