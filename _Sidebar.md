@@ -5,7 +5,7 @@
 ### General
 [Documentation](https://github.com/olinrobotics/main/wiki/Documentation-Tutorial)  
 [Parking Lot](https://github.com/olinrobotics/gravl/wiki/Parking-Lot)  
-[Robotics Concepts]()  
+#### [Robotics Concepts]()  
 - [Data Flow Standards](https://github.com/olinrobotics/gravl/wiki/Data-Flow-Standards)
 - [Ackermann Steering](https://github.com/olinrobotics/gravl/wiki/Kubo:-Ackermann-Steering)  
 - [Kalman Filters](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)  
@@ -28,26 +28,26 @@
 
 ### Platforms
 
-##### [[Kubo: Tractor|Kubo: Overview]]  
+#### [[Kubo: Tractor|Kubo: Overview]]  
 - [[Electrical|Kubo: Electrical]]
 - [[Mechanical|Kubo: Mechanical]]
 - [[Hardware|Kubo: Hardware]]
 - [Software]() 
 
-##### [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
+#### [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
 - [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
 
-##### [SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
+#### [SnowCat: Micro Snowcat](https://github.com/olinrobotics/tractor/wiki/SnowCat:-Overview)  
 
 ### Electronics
-[Computational Hardware]()  
+#### Computational Hardware
 - [Roboclaw: Motor Controller](https://github.com/olinrobotics/gravl/wiki/Roboclaw-Motor-Controller)  
 - [Roboclaw: Setup](https://github.com/olinrobotics/gravl/wiki/RoboClaw-Setup-V2.0)  
 - [Arduino Teensy: Microcontroller](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)  
 - [NUC: Miniature PC](https://github.com/olinrobotics/gravl/wiki/Kubo:-NUC)  
 - [Toughbook: Field Laptop](https://github.com/olinrobotics/gravl/wiki/Toughbook)  
 
-[Sensor Hardware]()  
+#### Sensor Hardware
 - [Swift Navigation RTK GPS](https://github.com/olinrobotics/gravl/wiki/Swift-Navigation-RTK-GPS)
 - [Phidgets IMU](https://github.com/olinrobotics/gravl/wiki/Electronics:-IMU)
 - [Encoders](https://github.com/olinrobotics/gravl/wiki/Encoders)

@@ -54,3 +54,7 @@ _The following image displays the circuit diagram:_
 For Calculation D, the resistance of both relays was increased to 90 ohms to represent a worst case scenario. It was determined that adding 20 Ohms of resistance in series with the parallel pair of relays will keep the current in each relay above the minimum switching current. The resistance of the estop circuit should be beneath this threshold, preferably by a large factor of safety.
 
 [[images/200127_gravl_relay-parallel-current-plot2.png]]
+
+- [ ] Calculate the actual resistance of the other things in the tractor's circuit
+- [ ] Update the graph above to represent it, and change the resistance of the relays to the 90/78 value
+- [ ] Explain where the relay calculation script is

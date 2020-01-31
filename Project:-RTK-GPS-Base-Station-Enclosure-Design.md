@@ -17,18 +17,18 @@ The current RTK GPS base station is neither well designed nor waterproof. The pr
 - Can fully set up GPS without opening the enclosure
 
 # Steps
-1. Replicate or download the following parts in CAD:
+- [ ] Replicate or download the following parts in CAD:
   - Plastic enclosure
   - Base Station Electrical Components (See [[Swift Navigation RTK GPS]])
   - Necessary internal cables (just enough length to provide clearance; measure reasonable bend radius for wire)
   - Any other necessary parts
-2. Spec out necessary panel connectors
-3. Design cutout side of enclosure to accomodate panel connectors
-4. Install connecters and cutout side of enclosure
-5. IP65-test enclosure
-5. Design and manufacture internal IC framework
-6. Print and mount internal IC mount framework
-7. Install wiring and test unit
+- [ ] Spec out necessary panel connectors
+- [ ] Design cutout side of enclosure to accomodate panel connectors
+- [ ] Install connecters and cutout side of enclosure
+- [ ] IP65-test enclosure
+- [ ] Design and manufacture internal IC framework
+- [ ] Print and mount internal IC mount framework
+- [ ] Install wiring and test unit
 
 # Extensions
 - Printed instructions on inner lid
