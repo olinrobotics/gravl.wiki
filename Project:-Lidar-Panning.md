@@ -1,3 +1,6 @@
+# To Do
+- [ ] Add image(s) of initial hardware system
+- [ ] Add project overview section
 # Mechanical
 
 # Electrical
