@@ -32,7 +32,7 @@
 - [[Electrical|Kubo: Electrical]]
 - [[Mechanical|Kubo: Mechanical]]
 - [[Hardware|Kubo: Hardware]]
-- [Software]() 
+- [[Software|Kubo: Software]]
 
 #### [Koda: Micro Rock Crawler](https://github.com/olinrobotics/crawler)  
 - [Electrical](https://github.com/olinrobotics/gravl/wiki/RockCrawler:-Electronics)
