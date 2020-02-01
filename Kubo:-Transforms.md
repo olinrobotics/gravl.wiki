@@ -32,8 +32,8 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
 - Tractor base and sensor mounts assumed level
 
 # Sensor Origin Points
-- **Hemisphere GPS:**
-  - Hemisphere data is assumed by us to be beneath the 4-sided divot on the unit and on the level where the black plastic joins with the white plastic.
+
+## Current
 - **Hokuyo Lidar:**
   - Sensor origin assumed to be located at back of viewing glass, halfway up the panel.
 - **PointGrey Camera**
@@ -42,6 +42,10 @@ The point at which Kubo's base_link frame is defined is a point on the ground ce
   - The origin is assumed to be above the center of the base of the antenna on the level of the grey dividing line.
 - **Phidget IMU:**
   - The origin is assumed to be centered on top of the case.
+
+## Deprecated
+- **Hemisphere GPS:**
+  - Hemisphere data is assumed by us to be beneath the 4-sided divot on the unit and on the level where the black plastic joins with the white plastic.
 
 # Frames
 + Tractor north is -y axis, tractor east is -x axis, and elevation is +z axis (RH coordinate system)
