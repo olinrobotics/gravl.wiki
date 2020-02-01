@@ -1,7 +1,7 @@
 ## Overview
 &nbsp;&nbsp;&nbsp;&nbsp;Kubo drives via Ackermann Steering, controlled via a linear actuator on the velocity pedal and a rotational actuator on the steering wheel. The basic concept behind Ackermann steering is that the inner wheel in a turn turns a greater angle than the outer wheel to prevent excess wear and increase steering effectiveness. For more on Ackermann steering, read the following RcTek article ([link](http://www.rctek.com/technical/handling/ackerman_steering_principle.html)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ackermann steered vehicles function differently from differential-driver vehicles in that they cannot instantly reach a given heading, and must instead approach a heading by turning the wheels, driving forward for a certain period of time, then straightening the wheels. The OAK ([documentation](https://github.com/olinrobotics/oak/wiki)) hind-brain deals with Ackermann steering by taking in a ROS Ackermann steering message ([reference](http://docs.ros.org/api/ackermann_msgs/html/msg/AckermannDrive.html))
+&nbsp;&nbsp;&nbsp;&nbsp;Ackermann steered vehicles function differently from differential-driver vehicles in that they cannot instantly reach a given heading, and must instead approach a heading by turning the wheels, driving forward for a certain period of time, then straightening the wheels. The hind-brain deals with Ackermann steering by taking in a ROS Ackermann steering message ([reference](http://docs.ros.org/api/ackermann_msgs/html/msg/AckermannDrive.html))
 
 ## Setup for Ackermann Steering Class
 
