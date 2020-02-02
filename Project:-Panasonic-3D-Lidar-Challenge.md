@@ -6,7 +6,7 @@
 
 ## Main Steps
 ### Priority: HIGH
-- [ ] Fix OPC & Safety System
+- [x] Fix OPC & Safety System
 - [ ] Train ML Algorithms on new data collected from Waymo-OD
 - [ ] Update Panasonic Lidar transform
 - [ ] Update person-follow node to follow point in 2D space

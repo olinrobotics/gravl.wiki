@@ -3,6 +3,7 @@ The following page documents the projects being worked on during the Spring 2020
 
 ### Software
 - [[Project: Panasonic 3D Lidar Challenge]]
+- [[Project: CV Operator Tracking]]
 
 ### Mechanical
 - [[Project: RTK GPS Base Station Enclosure Design]]
