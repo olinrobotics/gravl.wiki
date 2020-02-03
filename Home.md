@@ -7,11 +7,10 @@ GRAVL is an undergraduate research team within the Olin Robotics Lab working on 
 
 For a video introduction to the Olin Robotics Lab, see "An Introduction to the Olin Robotics Lab" ([link](https://www.youtube.com/watch?v=-J0MoXCDtEY))
 
-For some examples of previous robotic work performed by the lab, see these links:
-+ "GRAVL Spring 2018" ([link](https://www.youtube.com/watch?v=rLdPoTPenYo))
-+ "GRAVL Fall 2017" ([link](https://www.youtube.com/watch?v=e5cIqTJsXIo&t=1s))
-+ "Olin Robot Program 2014" ([link](https://www.youtube.com/watch?v=xcroK9PNyRA))
-+ "Olin Robots 2011-2012" ([link](https://www.youtube.com/watch?v=JCF7bRnT5vc)) 
+## Videos
+[[[images/180500_gravl_demo-video.png]]](https://www.youtube.com/watch?v=rLdPoTPenYo)
+[[[images/171200_gravl_impact-hcp-demo-video.png]]](https://www.youtube.com/watch?v=e5cIqTJsXIo)
+[[[images/170700_gravl_impact-hcp-demo-video.png]]](https://www.youtube.com/watch?v=K46BHT-7SUI) 
 
 ## Projects
 + [[Spring 2020 Projects]]
@@ -30,4 +29,4 @@ The following repositories were created but are not currently maintained by GRAV
 + [dozer](https://github.com/olinrobotics/dozer) - Repository containing code for tutorial platform
 + [indoor_localization](https://github.com/olinrobotics/indoor_localization) - Repository containing code for an "indoor GPS" using april tags mounted to the ceiling with a upwards-facing camera on the platform. Designed for Koda
 
-For more information, continue browsing this wiki, or contact project leader Connor Novak at connor@students.olin.edu.
+For more information, continue browsing this wiki, or contact project leaders Connor Novak at cnovak@olin.edu or Amy Phung at aphung@olin.edu.
