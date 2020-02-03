@@ -3,12 +3,12 @@
 # Fall 2019
 
 # Spring 2020
-
-## Main Steps
+## Tasks 
 ### Priority: HIGH
-- [x] Fix OPC & Safety System
+- [x] [[Fix OPC & Safety System|Kubo: Safety System]]
+- [ ] Verify & Re-tune Teleoperative Capability
 - [ ] Train ML Algorithms on new data collected from Waymo-OD
-- [ ] Update Panasonic Lidar transform
+- [x] [[Update Panasonic Lidar transform|Kubo: Transforms]]
 - [ ] Update person-follow node to follow point in 2D space
 - [ ] Write Panasonic Lidar node to output person location as point in 2D space
 - [ ] Test batching algorithm on simulated data
