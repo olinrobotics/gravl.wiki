@@ -9,7 +9,7 @@
 - [ ] Verify & Re-tune Teleoperative Capability
 - [ ] Train ML Algorithms on new data collected from Waymo-OD
 - [x] [[Update Panasonic Lidar transform|Kubo: Transforms]]
-- [x] [[Update person-follow node to follow point in 2D space]]
+- [x] [[Update person-follow node to|follow point in 2D space]]
 - [ ] Write Panasonic Lidar node to output person location as point in 2D space
 - [ ] Test batching algorithm on simulated data
 - [ ] Using 3D Lidar to detect road height
