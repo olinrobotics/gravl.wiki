@@ -109,8 +109,34 @@ IDE works fine, not sure if this error is important.
 Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with groovy Arduino
 ```
 
-Solution 1: Change programmer to Arduino as ISP https://answers.ros.org/question/210875/arduino-rosserial-unable-to-sync-with-device/
-Solution 2: Update rosserial
-Solution 3: Check baud rates in launch file + arduino
-Solution 4: Lower baud rates
+Solution 1: Change programmer to Arduino as ISP https://answers.ros.org/question/210875/arduino-rosserial-unable-to-sync-with-device/  ## 
+Solution 2: Update rosserial  
+Solution 3: Check baud rates in launch file + arduino  
+Solution 4: Lower baud rates  
 Note: Still unsolved - only Nathan's computer works
+
+#### Error 3:
+```
+stat /home/cnovak/Workspaces/catkin_ws/src/gravl/src/hind_brain/lib: no such file or directory
+
+Error compiling for board Teensy 3.5.
+```
+This error is due to the broken symlink `lib`. The Arduino compiler is attempting to access the `libraries/` folder of your arduino install and failing because the symlink no longer points to the correct location. to see where the symlink points, navigate to `gravl/src/hind_brain` and run the following command:
+```
+ls -l lib
+```
+_This command lists the files in the directory, the `-l` means to use longlisting format, and using `lib` specifies the symlink._
+
+The path on the right hand side of the `->` arrow shows where the symlink points, a location that most likely doesn't exist. Mine was `/opt/arduino/libraries`. It didn't exist because I had updated my IDE, and that folder was now located at `/lot/arduino-1.8.9/libraries`.
+
+Solution 1: 
+Update the symlink `lib`:  
+1. Remove current symlink:
+```
+rm lib
+```
+2. Create new updated symlink (use the path to your arduino `libraries/` directory here):
+```
+ln -s /opt/arduino-1.8.9/libraries lib
+```
+_This command creates a new link called `lib` that points to the specified location. The `-s` arg means that the link will be symbolic, which holds arbitrary text and points to a location, rather than a specific file ([more info here](https://www.makeuseof.com/tag/what-is-a-symbolic-link-what-are-its-uses-makeuseof-explains/))._
