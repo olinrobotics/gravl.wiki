@@ -2,6 +2,10 @@
 - [ ] Add image(s) of initial hardware system
 - [ ] Add project overview section
 # Mechanical
+servo: Hitec Standard sized servos fit in the tilt system 
+> 125oz-in at minimum
+
+
 
 # Electrical
 
