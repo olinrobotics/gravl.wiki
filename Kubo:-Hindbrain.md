@@ -5,6 +5,13 @@ Kubo's hindbrain is made up of a [[Teensy 3.5|Arduino Teensy 3.5 Setup]] and its
 - Read current tractor state from sensor values and send that data to the midbrain.
 - Monitor link between self and midbrain for connectivity
 
+# Table of Contents
+- [Overview](#overview)
+- [Firmware](#firmware)
+  - [OAK Classes](#oak-classes)
+    - __[Estop](#estop):__ [The Code](#the-code) | [The Code Explained](#the-code-explained)
+    - __[SoftSwitch](#softswitch):__ [The Code](#the-code) | [The Code Explained](#the-code-explained)
+  - [Main Script](#main-script)
 # Firmware
 The hindbrain firmware is (currently) composed of six files contained in [`gravl/src/hindBrain`](https://github.com/olinrobotics/gravl/tree/master/src/hind_brain). These files are comprised of the main hindbrain script `hindBrain.ino` and corresponding header file `hindBrain.h`, as well as two OAK classes for an eStop and a softSwitch.
 
@@ -18,6 +25,7 @@ The OAK Estop class is designed to monitor both a hardware pin and a ROS topic `
 - If the hardware pin is pulled low, the class registers a "Hardware Estop" and calls the OnStop() function.
 - Any state changes are published to the `/hardestop` topic.
 
+___
 #### The Code
 Creating an eStop to manage a vehicle safety system is done using the Estop::Estop class. A short example is shown below:  
 _Note: This code is non-functional, and is solely intended to provide a reference example. For a working example, please see Kubo's hindbrain code._
@@ -64,6 +72,7 @@ void eStartVehicle() {
 }
 ```
 
+___
 #### The Code Explained
 ```
 #include "estop.h"
@@ -113,3 +122,65 @@ void eStartVehicle() {
 Lastly, the functions for `onStart()` and `onStop()` need to be defined. The `onStop()` function should set any estop-related variables to the estopped state and perform any operations needed to emergency stop the vehicle. This may include turning on warning lights, shutting off the engine, and moving actuators to stopped positions.
 
 The `onStart()` function should set any estop-related variables to the normal state and perform any operations needed to restart the vehicle, This may include starting the engine, turning on running lights, etc.
+
+### SoftSwitch
+The OAK SoftSwitch class is designed to monitor a ROS topic and update a corresponding hardware pin based on received messages.
+- If bool `True` is published to `/<topic>`, the class pulls the pin HIGH.
+- If bool `False` is published to `/<topic>`, the class pulls the pin LOW.
+
+#### The Code
+Creating an softSwitch to manage a DigitalPin is done using the OAKSoftSwitch::OAKSoftSwitch class. A short example is shown below:  
+_Note: This code is non-functional, and is solely intended to provide a reference example. For a working example, please see Kubo's hindbrain code._
+```
+#include "soft_switch.h"
+#include <ros.h>
+
+OAKSoftSwitch *switch;
+ros::NodeHandle nh;
+const byte SWITCH_PIN = 1;
+#define SERIAL_BAUD_RATE 115200      // hz
+
+
+void setup() {
+  switch = new OAKSoftSwitch(&nh, "/switch", SWITCH_PIN);
+
+  nh.getHardware()->setBaud(SERIAL_BAUD_RATE);
+  nh.initNode();
+}
+
+
+void loop() {
+  // Vehicle runtime code
+}
+```
+
+___
+#### The Code Explained
+```
+#include "estop.h"
+#include <ros.h>
+```
+In order to use the softSwitch class, it must be added to the local directory and included. Using quotation marks tells the Arduino compiler to check the local directory, then the system library directory. In addition, the Arduino ros library needs to be included in order to create a NodeHandle and generally set a Rosserial environment.
+```
+OAKSoftSwitch *switch;
+ros::NodeHandle nh;
+const byte SWITCH_PIN = 1;
+#define SERIAL_BAUD_RATE 115200      // hz
+```
+Outside of either the `setup()` or `loop()` functions, the nodehandle and the softSwitch need to be defined. Additionally, constants for the pin number and the baud rate for the serial communication between the hindbrain and the midbrain are all defined.
+```
+void setup() {
+  switch = new OAKSoftSwitch(&nh, "/switch", SWITCH_PIN);
+
+  nh.getHardware()->setBaud(SERIAL_BAUD_RATE);
+  nh.initNode();
+}
+
+
+void loop() {
+  // Vehicle runtime code
+}
+```
+Once the softSwitch class is setup in the `setup()` function, no work need be done in the `loop()` function for it to continue functioning. First step is to instantiate the class with the address of the nodehandle (which is why the ampersand is used), the name of the topic for subscription, and the pin number. Finally, the NodeHandle needs to be initialized to begin the serial communication to the midbrain.
+
+## Main Script
