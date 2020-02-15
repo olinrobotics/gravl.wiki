@@ -1,24 +1,29 @@
-# Overview
+# 0. Table of Contents
+- [Overview](#1-overview)
+- [Firmware](#2-firmware)
+  - [OAK Classes](#20-oak-classes)
+    - __[Estop](#200-estop):__ [The Code](#2001-the-code) | [The Code Explained](#2002-the-code-explained)
+    - __[SoftSwitch](#201-softswitch):__ [The Code](#2011-the-code) | [The Code Explained](#2012-the-code-explained)
+  - [Main Script](#21main-script)
+
+_________________________________________________________________________________________________________________
+
+# 1. Overview
 Kubo's hindbrain is made up of a [[Teensy 3.5|Arduino Teensy 3.5 Setup]] and its associated [[Roboclaw motor controllers|Roboclaw Motor Controller]], sensors, and safety systems. The hindbrain has several functions:
 - Monitor safety system in real time, stop the tractor if the system is activated.
 - Receive commands from the midbrain, translate them, and forward them to the motor controllers.
 - Read current tractor state from sensor values and send that data to the midbrain.
 - Monitor link between self and midbrain for connectivity
 
-# Table of Contents
-- [Overview](#overview)
-- [Firmware](#firmware)
-  - [OAK Classes](#oak-classes)
-    - __[Estop](#estop):__ [The Code](#the-code) | [The Code Explained](#the-code-explained)
-    - __[SoftSwitch](#softswitch):__ [The Code](#the-code) | [The Code Explained](#the-code-explained)
-  - [Main Script](#main-script)
-# Firmware
+_________________________________________________________________________________________________________________
+
+# 2. Firmware
 The hindbrain firmware is (currently) composed of six files contained in [`gravl/src/hindBrain`](https://github.com/olinrobotics/gravl/tree/master/src/hind_brain). These files are comprised of the main hindbrain script `hindBrain.ino` and corresponding header file `hindBrain.h`, as well as two OAK classes for an eStop and a softSwitch.
 
-## OAK Classes
+## 2.0 OAK Classes
 The eStop and softSwitch classes were born from an old lab project attempting to created a generalized framework for ROS robots at Olin. Each class consists of a `.cpp` file, which contains the implementation of the class, and a `.h` file which should be included in any script using the class.
 
-### Estop
+### 2.0.0 Estop
 The OAK Estop class is designed to monitor both a hardware pin and a ROS topic `/softestop`, and stop the tractor if it receives an estop state.
 - If bool `True` is published to `/softestop`, the class registers a "Software Estop" and calls the attached OnStop() function.
 - If bool `False` is published to `softestop`, the class calls the attached OnStart() function. 
@@ -26,7 +31,7 @@ The OAK Estop class is designed to monitor both a hardware pin and a ROS topic `
 - Any state changes are published to the `/hardestop` topic.
 
 ___
-#### The Code
+#### 2.0.0.1 The Code
 Creating an eStop to manage a vehicle safety system is done using the Estop::Estop class. A short example is shown below:  
 _Note: This code is non-functional, and is solely intended to provide a reference example. For a working example, please see Kubo's hindbrain code._
 ```
@@ -73,7 +78,7 @@ void eStartVehicle() {
 ```
 
 ___
-#### The Code Explained
+#### 2.0.0.2 The Code Explained
 ```
 #include "estop.h"
 #include <ros.h>
@@ -123,12 +128,12 @@ Lastly, the functions for `onStart()` and `onStop()` need to be defined. The `on
 
 The `onStart()` function should set any estop-related variables to the normal state and perform any operations needed to restart the vehicle, This may include starting the engine, turning on running lights, etc.
 
-### SoftSwitch
+### 2.0.1 SoftSwitch
 The OAK SoftSwitch class is designed to monitor a ROS topic and update a corresponding hardware pin based on received messages.
 - If bool `True` is published to `/<topic>`, the class pulls the pin HIGH.
 - If bool `False` is published to `/<topic>`, the class pulls the pin LOW.
 
-#### The Code
+#### 2.0.1.0 The Code
 Creating an softSwitch to manage a DigitalPin is done using the OAKSoftSwitch::OAKSoftSwitch class. A short example is shown below:  
 _Note: This code is non-functional, and is solely intended to provide a reference example. For a working example, please see Kubo's hindbrain code._
 ```
@@ -153,9 +158,7 @@ void loop() {
   // Vehicle runtime code
 }
 ```
-
-___
-#### The Code Explained
+#### 2.0.1.1 The Code Explained
 ```
 #include "estop.h"
 #include <ros.h>
@@ -183,4 +186,4 @@ void loop() {
 ```
 Once the softSwitch class is setup in the `setup()` function, no work need be done in the `loop()` function for it to continue functioning. First step is to instantiate the class with the address of the nodehandle (which is why the ampersand is used), the name of the topic for subscription, and the pin number. Finally, the NodeHandle needs to be initialized to begin the serial communication to the midbrain.
 
-## Main Script
+## 2.1 Main Script
