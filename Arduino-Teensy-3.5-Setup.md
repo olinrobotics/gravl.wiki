@@ -140,3 +140,7 @@ rm lib
 ln -s /opt/arduino-1.8.9/libraries lib
 ```
 _This command creates a new link called `lib` that points to the specified location. The `-s` arg means that the link will be symbolic, which holds arbitrary text and points to a location, rather than a specific file ([more info here](https://www.makeuseof.com/tag/what-is-a-symbolic-link-what-are-its-uses-makeuseof-explains/))._
+
+- https://www.baldengineer.com/difference-between-programming-and-native-ports.html
+
+- 
