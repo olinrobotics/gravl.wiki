@@ -3,7 +3,7 @@
 - [Firmware](#2-firmware)
   - [OAK Classes](#20-oak-classes)
     - __[Estop](#200-estop):__ [The Code](#2001-the-code) | [The Code Explained](#2002-the-code-explained)
-    - __[SoftSwitch](#201-softswitch):__ [The Code](#2011-the-code) | [The Code Explained](#2012-the-code-explained)
+    - __[SoftSwitch](#201-softswitch):__ [The Code](#2010-the-code) | [The Code Explained](#2011-the-code-explained)
   - [Main Script](#21main-script)
 
 _________________________________________________________________________________________________________________
