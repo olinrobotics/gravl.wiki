@@ -107,6 +107,22 @@ https://www.pjrc.com/teensy/teensyduino.html
 ## Setting the user library path
 To make the makefile version agnostic, we need to set up a symlink to the arduino folder. Within the makefile, we refer to `/opt/arduino/`, but that location typically doesn't exist by default. To create the symlink, run `sudo ln -s /opt/arduino-#.#.#/ /opt/arduino/`
 
+## Uploading code
+
+From the `hind_brain/` directory:
+
+1. Compile the arduino code:
+
+```bash
+make
+```
+
+2. Upload the arduino code:
+
+```bash
+make upload
+```
+
 ## Library Setup
 #### Roboclaw Library Setup
 Download the Arduino Library and Examples from this website
