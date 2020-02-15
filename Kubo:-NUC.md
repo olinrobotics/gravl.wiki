@@ -123,6 +123,17 @@ make
 make upload
 ```
 
+## Troubleshooting
+### Error 1: Unable to find Teensy Loader
+```
+Unable find Teensy Loader.  (r)  Is the Teensy Loader application running?
+/home/kubo/dev/Arduino-Makefile/Arduino.mk:1736: recipe for target 'reset' failed
+make[1]: *** [reset] Error 1
+make[1]: Leaving directory '/home/kubo/catkin_ws/src/gravl/src/HindBrain'
+/home/kubo/dev/Arduino-Makefile/Arduino.mk:1694: recipe for target 'upload' failed
+make: *** [upload] Error 2
+```
+
 ## Library Setup
 #### Roboclaw Library Setup
 Download the Arduino Library and Examples from this website
