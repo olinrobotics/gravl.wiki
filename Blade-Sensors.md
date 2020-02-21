@@ -1,4 +1,4 @@
-The blade sensors are ultrasonic sensors that sense the amount of dirt accumulated in the bucket.
+The blade sensors are ultrasonic sensors that sense the amount of dirt accumulated in the box blade. The box blade is 1.54 meters in width and 0.61 meters in length. 
 
 ### Entire System Schematic
 ![](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/blade_sensor_diagram.jpeg)
