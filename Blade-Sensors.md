@@ -18,4 +18,4 @@ The measurements of the box blade are as follows:
 Box Blade - 1.54m (W) x 0.61m (L)
 
 We will use [80x20 bars with an edge length of 1.5 inches](https://8020.net/1515.html). The longest 80x20 (1.5 in) bar that we currently have is 2.4m long.
-As most connectors require drilled holes, we are considering using [https://8020.net/33440.html](90 degree hidden corner connectors).
+As most connectors require drilled holes, we are considering using [https://8020.net/33440.html](90 degree hidden corner connectors) (other 90 degree corner connector options are [https://8020.net/33490.html](this one), or [https://8020.net/40-3368.html](that one))
