@@ -13,3 +13,8 @@ _The blox blade fills up with dirt during the process of evening out the ground 
 ## Mechanical
 Originally, we sought to fabricate the sensor mounts by water-jet-cutting sheet metal and bending it into the shapes shown below. Upon further exploration, however, we decided to discard the sheet metal design and use 80/20 bars instead. An 80/20 frame will come in very handy as it will allow us to slide the sensors along the tractors x and y-axis.
 ![](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/Bucket_Sensor_Old_Mounts.jpg)
+
+The measurements of the box blade are as follows:
+Box Blade - 1.54m (W) x 0.61m (L)
+
+We will use 80x20 bars with an edge length of 3.8cm. The longest 80x20 (2.8cm) bar that we currently have is 2.4m long.
