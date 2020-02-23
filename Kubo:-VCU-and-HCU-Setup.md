@@ -1,7 +1,7 @@
-# 0 Table of Contents
+# 0. Table of Contents
 TODO
 
-# 1 Introduction
+# 1. Introduction
 __Goal:__ Setup Roboclaw software environment and tune the Roboclaw motor controller units in the Vehicle Control Unit (VCU) and Hitch Control Unit (HCU).
 
 __VCU:__ receives position commands from the Hindbrain on Serial port S1. It controls the following: 
@@ -17,7 +17,7 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
 | M2 | Linear Actuator | Internal Potentiometer | Hitch Height Lever |
 
 
-# 2 Preparation
+# 2. Preparation
 1. Check that stall current of motors can be handled by RoboClaw
   - Peak current (per channel) of 2X45 RoboClaw: 60A
 
@@ -31,7 +31,7 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
 4. Plug RoboClaw into computer via microUSB-USB and update firmware through Basic Micro
 
 
-# 4 HCU
+# 4. HCU
 ## 4.0 Hardware
 - 2X30 RoboClaw Motor Controller ([reference](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
 - 6in Stroke Length Linear Actuator ([reference](https://www.servocity.com/hda6-2))
@@ -41,9 +41,10 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
   - Stall current of steering actuator: 44.4A
 
 
-# 3 VCU
+# 3. VCU
 [[images/vcu-hcu/200218_gravl_vcu.JPG]]
-## 3.0 Hardware
+
+## 3.0. Hardware
 *For specific information on these parts, please see the Kubo hardware documentation.* ([documentation](https://github.com/olinrobotics/Tractor/wiki/Kubo:-Current-Hardware))
 - 2X45 RoboClaw Motor Controller ([reference](https://www.servocity.com/roboclaw-2x45a-motor-controller))
 - DC Motor
@@ -51,8 +52,23 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
 - Steering Actuator
 - Steering 10k Potentiometer (from You-Do-It)
 
-## 3.1 General Settings
-__Insert image of general settings here__
+## 3.1. Get Pot Limits
+Determine the Roboclaw readings for the max and min positions of the potentiometer. This step is important because if the potentiometer is pushed past these readings for any reason, it will be permanently ruined.
+1. Remove potentiometer from mount, but keep it wired to the Roboclaw.
+2. Spin potentiometer clockwise with gentle pressure until it stops. Record the M# encoder value in Motion Studio software.
+3. Repeat for the counter-clockwise direction.
+4. Repeat for the other potentiometers
+
+| Potentiometer | CW Max Reading | CCW Max Reading | Roboclaw Max Reading | Roboclaw Min Reading | Center Reading |
+|---------------|----------------|-----------------|----------------------|----------------------|----------------|
+| Velocity | 217 | 2037 | 1900 | 1020 | 1127 |
+| Steering | 210 | 2037 | (R) 1670 | (L) 660 | 1170 |
+
+## 3.1. General Settings
+__Insert image of general settings here__  
+Setup appropriate values for the "General Settings" page. See the boxed values in the image above for the important values to check.
+- Control Mode: Set Roboclaw mode for external control. Use Packet Serial to allow the Teensy to communicate over a serial connection.
+- C
   - Stall current of hitch actuator: 5A
 
 
