@@ -1,9 +1,3 @@
-# 0. Table of Contents
-TODO
-
-# 1. Introduction
-__Goal:__ Setup Roboclaw software environment and tune the Roboclaw motor controller units in the Vehicle Control Unit (VCU) and Hitch Control Unit (HCU).
-
 __VCU:__ receives position commands from the Hindbrain on Serial port S1. It controls the following: 
 | M# | Actuator Type | Sensor Type | Control Surface |
 |----|---------------|-------------|-----------------|
@@ -16,20 +10,13 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
 | _M1_ | _Linear Actuator_ | _Internal Potentiometer_ | _Hitch Pitch Lever (Coming Soon!)_ |
 | M2 | Linear Actuator | Internal Potentiometer | Hitch Height Lever |
 
-
 # 2. Preparation
 1. Check that stall current of motors can be handled by RoboClaw
   - Peak current (per channel) of 2X45 RoboClaw: 60A
 
-2. Install BasicMicro Motion Studio from this website ([link](https://www.basicmicro.com/downloads))
-  - Windows throws lots of virus warnings; ignore them, file is safe
-
 3. Wire 12V source to +/- on the main screw terminal 
   - **DOUBLE-CHECK THIS, OTHERWISE YOU KILL THE ROBOCLAW**
   - **MAKE SURE YOUR POWER SUPPLY CAN SOURCE OPERATING CURRENT!** A lead-acid battery is a good choice.
-
-4. Plug RoboClaw into computer via microUSB-USB and update firmware through Basic Micro
-
 
 # 4. HCU
 ## 4.0 Hardware
@@ -39,7 +26,6 @@ __HCU:__ receies position commands from the Hindbrain on Serial port S1. It cont
 ## 4.1 General Settings
   - Stall current of velocity actuator: <!--TODO-->
   - Stall current of steering actuator: 44.4A
-
 
 # 3. VCU
 [[images/vcu-hcu/200218_gravl_vcu.JPG]]
@@ -59,10 +45,7 @@ Determine the Roboclaw readings for the max and min positions of the potentiomet
 3. Repeat for the counter-clockwise direction.
 4. Repeat for the other potentiometers
 
-| Potentiometer | CW Max Reading | CCW Max Reading | Roboclaw Max Reading | Roboclaw Min Reading | Center Reading |
-|---------------|----------------|-----------------|----------------------|----------------------|----------------|
-| Velocity | 217 | 2037 | 1900 | 1020 | 1127 |
-| Steering | 210 | 2037 | (R) 1670 | (L) 660 | 1170 |
+
 
 ## 3.1. General Settings
 __Insert image of general settings here__  
