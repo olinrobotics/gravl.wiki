@@ -1,36 +1,59 @@
+__VCU:__ receives position commands from the Hindbrain on Serial port S1. It controls the following: 
+| M# | Actuator Type | Sensor Type | Control Surface |
+|----|---------------|-------------|-----------------|
+| M1 | DC Motor | 10K Potentiometer | Velocity Pedal |
+| M2 | DC Motor | 10K Potentiometer | Steering Wheel |
 
-## Introduction
-Goal: Set up one Roboclaw Motor Controller on Kubo to drive a linear actuator and a DC motor, and set up another Roboclaw Motor Controller to drive a second linear actuator. On the first Roboclaw, the linear actuator (M1) controls the velocity pedal of the tractor, while the dc motor (M2) controls the steering wheel. The Roboclaw will in turn be sent position commands for M1 and M2 by the Arduino Teensie on serial port 1. On the second Roboclaw, the linear actuator (M2) controls the lever to raise and lower the hitch on the back of the tractor. This Roboclaw will be sent position commands for M2 by the Teensie on serial port 2.
-## Parts
+__HCU:__ receies position commands from the Hindbrain on Serial port S1. It controls the following:
+| M# | Actuator Type | Sensor Type | Control Surface |
+|----|---------------|-------------|-----------------|
+| _M1_ | _Linear Actuator_ | _Internal Potentiometer_ | _Hitch Pitch Lever (Coming Soon!)_ |
+| M2 | Linear Actuator | Internal Potentiometer | Hitch Height Lever |
+
+# 2. Preparation
+1. Check that stall current of motors can be handled by RoboClaw
+  - Peak current (per channel) of 2X45 RoboClaw: 60A
+
+3. Wire 12V source to +/- on the main screw terminal 
+  - **DOUBLE-CHECK THIS, OTHERWISE YOU KILL THE ROBOCLAW**
+  - **MAKE SURE YOUR POWER SUPPLY CAN SOURCE OPERATING CURRENT!** A lead-acid battery is a good choice.
+
+# 4. HCU
+## 4.0 Hardware
+- 2X30 RoboClaw Motor Controller ([reference](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
+- 6in Stroke Length Linear Actuator ([reference](https://www.servocity.com/hda6-2))
+
+## 4.1 General Settings
+  - Stall current of velocity actuator: <!--TODO-->
+  - Stall current of steering actuator: 44.4A
+
+# 3. VCU
+[[images/vcu-hcu/200218_gravl_vcu.JPG]]
+
+## 3.0. Hardware
 *For specific information on these parts, please see the Kubo hardware documentation.* ([documentation](https://github.com/olinrobotics/Tractor/wiki/Kubo:-Current-Hardware))
-
-#### Front Box:
 - 2X45 RoboClaw Motor Controller ([reference](https://www.servocity.com/roboclaw-2x45a-motor-controller))
 - DC Motor
 - Velocity Pedal 10k Potentiometer (from You-Do-It)
 - Steering Actuator
 - Steering 10k Potentiometer (from You-Do-It)
 
-#### Back Box:
-- 2X30 RoboClaw Motor Controller ([reference](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
-- 6in Stroke Length Linear Actuator ([reference](https://www.servocity.com/hda6-2))
+## 3.1. Get Pot Limits
+Determine the Roboclaw readings for the max and min positions of the potentiometer. This step is important because if the potentiometer is pushed past these readings for any reason, it will be permanently ruined.
+1. Remove potentiometer from mount, but keep it wired to the Roboclaw.
+2. Spin potentiometer clockwise with gentle pressure until it stops. Record the M# encoder value in Motion Studio software.
+3. Repeat for the counter-clockwise direction.
+4. Repeat for the other potentiometers
 
-## Procedure
-### Initial Setup of RoboClaw
-1. Check that stall current of motors can be handled by RoboClaw
-  - Stall current of velocity actuator: <!--TODO-->
-  - Stall current of steering actuator: 44.4A
+
+
+## 3.1. General Settings
+__Insert image of general settings here__  
+Setup appropriate values for the "General Settings" page. See the boxed values in the image above for the important values to check.
+- Control Mode: Set Roboclaw mode for external control. Use Packet Serial to allow the Teensy to communicate over a serial connection.
+- C
   - Stall current of hitch actuator: 5A
-  - Peak current (per channel) of 2X45 RoboClaw: 60A
 
-2. Install BasicMicro Motion Studio from this website ([link](https://www.basicmicro.com/downloads))
-  - Windows throws lots of virus warnings; ignore them, file is safe
-
-3. Wire 12V source to +/- on the main screw terminal 
-  - **DOUBLE-CHECK THIS, OTHERWISE YOU KILL THE ROBOCLAW**
-  - **MAKE SURE YOUR POWER SUPPLY CAN SOURCE OPERATING CURRENT!** A lead-acid battery is a good choice.
-
-4. Plug RoboClaw into computer via microUSB-USB and update firmware through Basic Micro
 
 ### Setup and Tuning of Potentiometers
 1. Choose resistors for potentiometers in actuators (see p. 81 of RoboClaw User Manual) ([link](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf))
