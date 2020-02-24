@@ -20,7 +20,9 @@ Notable information not covered on this page: _TODO add links to appropriate loc
   - _It is worth plugging one or both batteries into a charger while this process goes on, and plugging the tractor's AC converter into an AC outlet to provide separate power._
 3. Plug USB debug cable from VCU|HCU into computer
 4. Start Motion Studio; when the unit shows up in the left hand list, select "Connect Unit"
-
+| [[images/vcu-hcu/200224_gravl_ionmc-connect]] |
+|-----------------------------------------------|
+| IonMC Attached Devices Window |
 
 # 3. VCU
 [[images/vcu-hcu/200218_gravl_vcu.JPG]]
