@@ -38,7 +38,7 @@ Before tuning the system, determine the extreme sensor values for the potentiome
 | Potentiometer | CW Max Reading | CCW Max Reading |
 |---------------|----------------|-----------------|
 | Velocity | 217 | 2037 |
-| Steering | 210 | 2037 |
+| Steering | 210 | 2042 |
 
 ## 3.2 Velocity PID Tuning
 In order for the motor controller to be able to control motor position, it first must be able to control motor velocity. A P-controller is sufficient for this purpose.
