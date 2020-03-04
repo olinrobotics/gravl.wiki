@@ -58,7 +58,9 @@ An appropriate circuit design would perform these two functions while optimizing
 1. Draw a minimal amount of additional current
 2. Maintain a factor of safety such that the tractor starts across a wide range of battery voltages
 
-Experiments and calculations were performed to design this circuit: [[Safety System Electrical Experiments]]. The results from this work demonstrated three conclusions:
+Experiments and calculations were performed to design this circuit: [Safety System Electrical Experiments](https://github.com/olinrobotics/gravl_experiments/wiki/Kubo:-Safety-System-Electrical-Experiments). 
+The results from this work demonstrated three conclusions:
+
 1. The relays must be installed in parallel to ensure that sufficient current is supplied for switching.
 2. When the relays are installed in parallel, a sufficient margin of resistance exists to account for the resistance of the estop wiring circuit.
 3. The minimal resistance of the estop wiring circuit requires an additional 10 Ohm resistor to be installed to follow Constraint 1.
