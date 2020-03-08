@@ -15,7 +15,7 @@
 The Roboclaw is a motor controller intended for varied and scaled control of motors at varied scales. GRAVL uses Roboclaws because they are available in numerous sizes and current load ratings, allowing a standardized motor controller for both small and large vehicles. These motor controllers have a number of useful features, including tune-able internal PID loops and an Arduino API library.
 
 # Documentation
-- RoboClaw User Manual: [(link)](http://downloads.ionmc.com/docs/roboclaw_user_manual.pdf)
+- RoboClaw User Manual: [(link)](http://downloads.basicmicro.com/docs/roboclaw_user_manual.pdf)
   - *Instructions for wiring, configuring, and programming RoboClaws*
 - RoboClaw Downloads Page: [(link)](http://www.basicmicro.com/downloads)
   - *Links to datasheets, API libraries, CAD, Drivers, etc.*
