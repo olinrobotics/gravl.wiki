@@ -8,6 +8,14 @@ GRAVL is an undergraduate research team within the Olin Robotics Lab working on 
 For a video introduction to the Olin Robotics Lab, see "An Introduction to the Olin Robotics Lab" ([link](https://www.youtube.com/watch?v=-J0MoXCDtEY))
 
 ## Videos
+
+<div align="center">
+<iframe width="420" height="315" src="https://www.youtube.com/watch?v=sytteTSZ4Ug"> </iframe>
+</div>
+
+
+
+
 + [Fall 2019](https://www.youtube.com/watch?v=sytteTSZ4Ug)
 + [Spring 2019](https://www.youtube.com/watch?v=raW6wDYDRLI)
 + [Following Tractor-Lidar Test](https://www.youtube.com/watch?v=BqNUnh9JLGM)
