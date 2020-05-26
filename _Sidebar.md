@@ -22,8 +22,7 @@
 
 
 ### Getting Started
-[Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup) 
-
+[Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)    
 [Arduino Teensy Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup) 
 
 ### Platforms
@@ -57,17 +56,14 @@
 - [Pointgrey Camera](https://github.com/olinrobotics/gravl/wiki/Point-Grey-Camera)
 
 ### Software
-[Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
-- [Adding Gazebo Models](https://github.com/olinrobotics/gravl/wiki/Simulation-Objects)  
-
-[Brain Structure]() 
-- [Fore-Brain]()  
-  - [Mission Planner]()  
- 
-- [Mid-Brain]()  
-  - [State Controller](https://github.com/olinrobotics/state_controller/blob/master/README.md)  
- 
-- [Hind Brain]()  
+- [Simulation](https://github.com/olinrobotics/gravl/wiki/Gazebo-Simulation)  
+  - [Adding Gazebo Models](https://github.com/olinrobotics/gravl/wiki/Simulation-Objects)  
+- [Brain Structure]() 
+  - [Fore-Brain]()  
+    - [Mission Planner]()  
+  - [Mid-Brain]()  
+    - [State Controller](https://github.com/olinrobotics/state_controller/blob/master/README.md)    
+  - [Hind Brain]()  
 
 ### Cut Mission
 - [Prior Research](https://github.com/olinrobotics/gravl/wiki/Research:-Autonomous-Road-Repair)
