@@ -55,7 +55,7 @@ $ sudo docker run hello-world
 To use Docker to test your build locally, first navigate to where you have the gravl package saved, then run docker. Docker will then use the `Dockerfile` to know how to set up the docker container. 
 ```
 $ cd ~/catkin_ws/src/gravl
-$ docker build .
+$ sudo docker build .
 ```
 If all goes well, the last line of the build should say `Done. Your build exited with 0.`
 
