@@ -23,3 +23,8 @@ $ sudo apt-get install python-catkin-tools
 
 ### Workspace
 catkin build
+
+
+## TODO
++ Add state controller to gravl build
++ make dockerfile for state_controller
