@@ -49,6 +49,12 @@ http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install#Alternativeinstall
 using alt instructions
 gazebo9 instead of 11
 
+
+gazebo: symbol lookup error: /usr/lib/x86_64-linux-gnu/libgazebo_common.so.9: undefined symbol: _ZN8ignition10fuel_tools12ClientConfig12SetUserAgentERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+https://answers.ros.org/question/327766/i-installed-ros-melodic-for-my-1804-unbuntu-but-i-couldnt-launch-gazebo-with-the-gazebo-command/
+sudo apt upgrade libignition-math2
+
+
 ## TODO
 + Add state controller to gravl build
 + make dockerfile for state_controller
