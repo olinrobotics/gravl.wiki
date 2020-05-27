@@ -54,6 +54,11 @@ gazebo: symbol lookup error: /usr/lib/x86_64-linux-gnu/libgazebo_common.so.9: un
 https://answers.ros.org/question/327766/i-installed-ros-melodic-for-my-1804-unbuntu-but-i-couldnt-launch-gazebo-with-the-gazebo-command/
 sudo apt upgrade libignition-math2
 
+[gazebo-2] process has died [pid 22599, exit code 255, cmd /opt/ros/melodic/lib/gazebo_ros/gzserver -e ode /home/amy/catkin_ws/src/tractor_sim/tractor_sim_gazebo/worlds/lpb.world __name:=gazebo __log:=/home/amy/.ros/log/c3c5c3e6-a02b-11ea-8dbd-f85971c60976/gazebo-2.log].
+log file: /home/amy/.ros/log/c3c5c3e6-a02b-11ea-8dbd-f85971c60976/gazebo-2*.log
+Try re-running. If still not working, make sure gazebo isn't running
+killall -9 gzserver gzclient
+
 
 ## TODO
 + Add state controller to gravl build
