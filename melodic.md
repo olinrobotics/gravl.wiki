@@ -59,6 +59,11 @@ log file: /home/amy/.ros/log/c3c5c3e6-a02b-11ea-8dbd-f85971c60976/gazebo-2*.log
 Try re-running. If still not working, make sure gazebo isn't running
 killall -9 gzserver gzclient
 
+catkin build
+Errors     << tractor_sim_gazebo:make /home/amy/catkin_ws/logs/tractor_sim_gazebo/build.make.009.log
+make[2]: *** No rule to make target '/usr/lib/x86_64-linux-gnu/libignition-common1.so.1.0.1', needed by '/home/amy/catkin_ws/devel/.private/tractor_sim_gazebo/lib/libhitch_plugin.so'.  Stop.
+sudo apt install libignition-common
+
 
 ## TODO
 + Add state controller to gravl build
