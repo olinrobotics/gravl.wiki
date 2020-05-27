@@ -39,6 +39,16 @@ catkin build
 ### Our Code
 Follow instructions on each repository
 
+### Troubleshooting
+roslaunch tractor_sim_gazebo bringup.launch 
+
+[Err] [REST.cc:205] Error in REST request
+
+Update gazebo
+http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install#Alternativeinstallation:step-by-step
+using alt instructions
+gazebo9 instead of 11
+
 ## TODO
 + Add state controller to gravl build
 + make dockerfile for state_controller
