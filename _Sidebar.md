@@ -25,6 +25,7 @@
 ### Getting Started
 [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)    
 [Arduino Teensy Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup) 
+[Tutorials](https://github.com/olinrobotics/gravl/wiki/Tutorials)
 
 ### Platforms
 
