@@ -20,8 +20,7 @@
 
 [Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)  
 [Working with Arduino](https://github.com/olinrobotics/gravl/wiki/Arduino)  
-- [Compile & Upload Arduino Code  
- From the Command Line](https://github.com/olinrobotics/gravl/wiki/Arduino-Upload)  
+- [Compile & Upload Arduino Code From the Command Line](https://github.com/olinrobotics/gravl/wiki/Arduino-Upload)  
 
 ### Getting Started
 [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)    
