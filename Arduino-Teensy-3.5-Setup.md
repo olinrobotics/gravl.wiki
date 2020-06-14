@@ -14,7 +14,7 @@ sudo mv arduino-#.#.# /opt
 3. Run the install.sh executable inside the arduino folder: 
 ```
 cd /opt/arduino-#.#.#/
-./install.sh
+sudo ./install.sh
 ```
 
 ## Setting up for the Teensy
