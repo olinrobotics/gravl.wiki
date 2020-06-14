@@ -1,0 +1,2 @@
+Hopefully, by now you have your setup all complete and ready-to-go! (Woohoo!) So now, you're probably wondering, what's next? Everyone comes in with really different backgrounds and interests when it comes to this stuff, so feel free to cherry-pick resources from this page based on whatever looks interesting to you. In this page, we'll attempt to organize and distill some of the documentation we've found to be helpful.
+
