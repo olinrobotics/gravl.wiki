@@ -23,6 +23,7 @@
 - [Compile & Upload Arduino Code From the Command Line](https://github.com/olinrobotics/gravl/wiki/Arduino-Upload)  
 
 ### Getting Started
+[2-minute Project Overview](https://github.com/olinrobotics/gravl/wiki/Overview)
 [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)    
 [Arduino Teensy Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)  
 [Tutorials](https://github.com/olinrobotics/gravl/wiki/Tutorials)  
