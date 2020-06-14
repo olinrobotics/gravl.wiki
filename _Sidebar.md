@@ -18,8 +18,10 @@
 - [Modeling in RVIZ](https://github.com/olinrobotics/gravl/wiki/Modeling-Robots-in-Rviz)
 - [Playing back a rosbag](https://github.com/olinrobotics/gravl/wiki/Playing-a-rosbag)
 
-[Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)
-
+[Working with Docker](https://github.com/olinrobotics/gravl/wiki/Docker)  
+[Working with Arduino](https://github.com/olinrobotics/gravl/wiki/Arduino)  
+- [Compile & Upload Arduino Code  
+ From the Command Line](https://github.com/olinrobotics/gravl/wiki/Arduino)  
 
 ### Getting Started
 [Initial Setup](https://github.com/olinrobotics/gravl/wiki/Initial-Setup)    
