@@ -54,8 +54,8 @@ source ~/.bashrc
 ```
 
 ## Arduino Setup - Everyone planning on working with firmware for the tractor should do this!
+### 2020 Update: Since it'll all be virtual, it's best to skip this step for now.
 Follow [Arduino Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
-2020 Update: Since it'll all be virtual, it's best to skip this step for now.
 
 ## Simulation Setup - Everyone planning on working on software and testing it off-board the tractor should do this!
 Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
