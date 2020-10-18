@@ -16,17 +16,15 @@ How to make an Ubuntu stick:
 
 **Helpful tip: Every time you restart your computer from now on, it will boot into Ubuntu after 10 seconds if you don't choose to boot into Windows. This can get frustrating rather quickly! To disable this, see this ([link](https://github.com/olinrobotics/main/wiki/Ubuntu-Dual-Boot-Tutorial))**
 
-## Install ROS Kinetic - Everyone planning on working with ROS should do this!
-These instructions are based on the ones at this link. If issues arise, see this link for details: http://wiki.ros.org/kinetic/Installation/Ubuntu
+## Install ROS Noetic - Everyone planning on working with ROS should do this!
+These instructions are based on the ones at this link. If issues arise, see this link for details: http://wiki.ros.org/noetic/Installation/Ubuntu
 
 ```
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
 sudo apt-get update
-sudo apt-get install ros-kinetic-desktop-full
-sudo rosdep init
-rosdep update
-echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
+sudo apt-get install ros-noetic-desktop-full
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential
 ```
@@ -57,6 +55,7 @@ source ~/.bashrc
 
 ## Arduino Setup - Everyone planning on working with firmware for the tractor should do this!
 Follow [Arduino Setup](https://github.com/olinrobotics/gravl/wiki/Arduino-Teensy-3.5-Setup)
+2020 Update: Since it'll all be virtual, it's best to skip this step for now.
 
 ## Simulation Setup - Everyone planning on working on software and testing it off-board the tractor should do this!
 Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
