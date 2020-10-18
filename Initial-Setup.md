@@ -85,4 +85,5 @@ sudo apt install ros-noetic-ackermann-msgs
 sudo apt install ros-noetic-mavros
 sudo apt install ros-noetic-joy
 ```
-- 
+- When running catkin_make, if it says something along the lines of "you don't have gps_common", clone [this repo](https://github.com/olinrobotics/gps_common) into ~/catkin_ws/src/
+- In the same vein, but for state_controller, clone [this repo](https://github.com/olinrobotics/state_controller) into ~/catkin_ws/src
