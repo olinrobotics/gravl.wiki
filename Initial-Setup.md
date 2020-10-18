@@ -1,5 +1,5 @@
 # Initial Setup
-## If you ever get an error, look at the troubleshooting section first. Then message Nathan or Amy.
+## If you ever get an error, look at the troubleshooting section at the bottom first. Then message Nathan or Amy.
 ## Install Ubuntu - Tutorial with pictures [here](https://drive.google.com/open?id=1HbHwX07CvmeAqpGupTOpLBbR2Ibs6CeA) - Everyone planning on working with software should do this!
 **If you have an Ubuntu stick, skip these instructions**
 How to make an Ubuntu stick:
@@ -69,3 +69,20 @@ Follow the README in this [repo](https://github.com/olinrobotics/tractor_sim)
 ## ROS Packages - Only do this if you need these
 - [[Point Grey Camera setup|Point-Grey-Camera#installation]]
 - [[Swiftnav RTK GPS setup|Swift-Navigation-RTK-GPS#software-setup]]
+
+## Troubleshooting
+- If you run catkin_make, and it says something along the lines of "you don't have [insert thing here] package", try 
+```
+sudo apt search [insert thing here]
+```
+If you find a listing that is something like "ros-noetic-[insert thing here]", run 
+```
+sudo apt install ros-noetic-[insert thing here]
+```
+Examples I had to run
+```
+sudo apt install ros-noetic-ackermann-msgs
+sudo apt install ros-noetic-mavros
+sudo apt install ros-noetic-joy
+```
+- 
