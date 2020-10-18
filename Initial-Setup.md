@@ -38,6 +38,7 @@ mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
 catkin_make
 ```
+Ideally, catkin_make will count to 100% and then finish. If not, refer to the troubleshooting section below.
 
 ## Set up this Repo - Everyone planning on working with software for the tractor should do this!
 ```
@@ -79,6 +80,7 @@ If you find a listing that is something like "ros-noetic-[insert thing here]", r
 ```
 sudo apt install ros-noetic-[insert thing here]
 ```
+If you don't find a listing, read below or message Nathan.
 Examples I had to run
 ```
 sudo apt install ros-noetic-ackermann-msgs
