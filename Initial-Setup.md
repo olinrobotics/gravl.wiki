@@ -1,4 +1,5 @@
 # Initial Setup
+## If you ever get an error, look at the troubleshooting section first. Then message Nathan or Amy.
 ## Install Ubuntu - Tutorial with pictures [here](https://drive.google.com/open?id=1HbHwX07CvmeAqpGupTOpLBbR2Ibs6CeA) - Everyone planning on working with software should do this!
 **If you have an Ubuntu stick, skip these instructions**
 How to make an Ubuntu stick:
